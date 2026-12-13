@@ -1,17 +1,17 @@
 {
-  "asOf": "2026-12-13T22:19:50+05:30",
-  "note": "YouTube’s public video list is fetched every 6 hours (public channel, 13 Dec, 10:19 pm). This run found 22 videos and 1,422 views on them. Instagram’s 30-day dashboard was checked at 13 Dec, 10:19 pm. Facebook’s view totals were read at 13 Dec, 10:19 pm. YouTube Studio’s 28-day views, 48-hour views (727), watch time, and audience were read at 13 Dec, 10:19 pm. Watch time and the Instagram and Facebook 30-day views are not on a public page, so a signed-in token would be required to refresh those on the schedule. None is stored in this public site. A view is not the same thing on each app, and the same film can be listed more than once. Earnings are not shown.",
+  "asOf": "2026-12-14T00:56:08+05:30",
+  "note": "YouTube’s public video list is fetched every 6 hours (public channel, 14 Dec, 12:56 am). This run found 24 videos and 1,903 views on them. Instagram’s 30-day dashboard was checked at 13 Dec, 10:19 pm. Facebook’s view totals were read at 13 Dec, 10:19 pm. YouTube Studio’s 28-day views, 48-hour views (727), watch time, and audience were read at 13 Dec, 10:19 pm. Watch time and the Instagram and Facebook 30-day views are not on a public page, so a signed-in token would be required to refresh those on the schedule. None is stored in this public site. A view is not the same thing on each app, and the same film can be listed more than once. Earnings are not shown.",
   "instagramNote": "Instagram’s top reels by views, last 30 days, read 13 Dec, 10:19 pm from the signed-in dashboard. The dashboard did not show titles: 195, 147, 145, 126, 117.",
   "totals": [
     {
       "label": "Followers",
-      "value": "2",
-      "detail": "YouTube 1 + Instagram 1 + Facebook 0"
+      "value": "3",
+      "detail": "YouTube 2 + Instagram 1 + Facebook 0"
     },
     {
       "label": "Views",
-      "value": "3,157",
-      "detail": "YouTube 1,422 on 22 public videos + Instagram 974 (30 days, 13 Dec, 10:19 pm) + Facebook 761 (30 days, 13 Dec, 10:19 pm)"
+      "value": "3,638",
+      "detail": "YouTube 1,903 on 24 public videos + Instagram 974 (30 days, 13 Dec, 10:19 pm) + Facebook 761 (30 days, 13 Dec, 10:19 pm)"
     },
     {
       "label": "Interactions",
@@ -20,8 +20,8 @@
     },
     {
       "label": "Listings",
-      "value": "63",
-      "detail": "YouTube 22 + Instagram 16 posts + Facebook publishing activity 25"
+      "value": "65",
+      "detail": "YouTube 24 + Instagram 16 posts + Facebook publishing activity 25"
     },
     {
       "label": "Watch time",
@@ -35,11 +35,11 @@
       "rows": [
         {
           "label": "Followers, all three",
-          "value": "2"
+          "value": "3"
         },
         {
           "label": "YouTube subscribers",
-          "value": "1"
+          "value": "2"
         },
         {
           "label": "YouTube monthly audience",
@@ -184,19 +184,19 @@
       "stats": [
         {
           "label": "Subscribers",
-          "value": "1"
+          "value": "2"
         },
         {
           "label": "Views on published videos",
-          "value": "1,422"
+          "value": "1,903"
         },
         {
           "label": "Videos listed",
-          "value": "22"
+          "value": "24"
         },
         {
           "label": "Shorts",
-          "value": "19"
+          "value": "21"
         },
         {
           "label": "Full videos",
@@ -329,7 +329,12 @@
     {
       "title": "Mango Shake vs Ganna Juice 🥭😎 Thanda Thanda Mango Shake | Bhuvan Bam #shorts",
       "kind": "Short",
-      "views": 625
+      "views": 626
+    },
+    {
+      "title": "Aries weekly horoscope #shorts",
+      "kind": "Short",
+      "views": 332
     },
     {
       "title": "She said \"just friends\"… he found happiness in her no 🤍 #shorts",
@@ -337,14 +342,19 @@
       "views": 175
     },
     {
-      "title": "\"Sheher mein hoon main tere\" 💌 drawn on paper #shorts",
+      "title": "Leo weekly horoscope #shorts",
       "kind": "Short",
-      "views": 137
+      "views": 156
     },
     {
-      "title": "Aries weekly horoscope #shorts",
+      "title": "Taurus weekly horoscope #shorts",
       "kind": "Short",
-      "views": 134
+      "views": 148
+    },
+    {
+      "title": "\"Sheher mein hoon main tere\" 💌 drawn on paper #shorts",
+      "kind": "Short",
+      "views": 138
     },
     {
       "title": "All bacteria stacked = 10 billion light-years #shorts",
@@ -357,14 +367,19 @@
       "views": 69
     },
     {
-      "title": "Taurus weekly horoscope #shorts",
-      "kind": "Short",
-      "views": 55
-    },
-    {
       "title": "Newborns see some colour, esp. red #shorts",
       "kind": "Short",
-      "views": 51
+      "views": 59
+    },
+    {
+      "title": "Gemini weekly horoscope #shorts",
+      "kind": "Short",
+      "views": 21
+    },
+    {
+      "title": "Tie cuts brain blood flow 7.5% #shorts",
+      "kind": "Short",
+      "views": 21
     },
     {
       "title": "कर्म करो, फल की चिंता मत करो | आज का गीता ज्ञान #1 #shorts",
@@ -372,24 +387,24 @@
       "views": 21
     },
     {
-      "title": "Tie cuts brain blood flow 7.5% #shorts",
-      "kind": "Short",
-      "views": 17
-    },
-    {
       "title": "Draupadi ka prashn 🪷 #shorts",
-      "kind": "Short",
-      "views": 16
-    },
-    {
-      "title": "A dark lamp. Then it shines. #shorts",
       "kind": "Short",
       "views": 12
     },
     {
+      "title": "A dark lamp. Then it shines. #shorts",
+      "kind": "Short",
+      "views": 11
+    },
+    {
       "title": "Bewajah (Full Song) | KhoslaRaghu",
       "kind": "Video",
-      "views": 6
+      "views": 7
+    },
+    {
+      "title": "Cancer weekly horoscope #shorts",
+      "kind": "Short",
+      "views": 5
     },
     {
       "title": "Jab Zid Pe Aa Gayi Parvati | Cute Shiv Parvati Animation (Full Song) 🔱",
@@ -402,11 +417,6 @@
       "views": 5
     },
     {
-      "title": "Cancer weekly horoscope #shorts",
-      "kind": "Short",
-      "views": 3
-    },
-    {
       "title": "Ganga on his head, a snake round his neck… Bholenath 🔱 #shorts",
       "kind": "Short",
       "views": 2
@@ -417,13 +427,13 @@
       "views": 2
     },
     {
-      "title": "Empty first. Then it bloomed. #shorts",
-      "kind": "Short",
-      "views": 0
-    },
-    {
       "title": "Rangrez Mere (Full Song) | Tanu Weds Manu",
       "kind": "Video",
+      "views": 1
+    },
+    {
+      "title": "Empty first. Then it bloomed. #shorts",
+      "kind": "Short",
       "views": 0
     },
     {
@@ -590,14 +600,14 @@
       "subscribers": 1
     },
     "youtube": {
-      "updatedAt": "2026-12-13T22:19:50+05:30",
+      "updatedAt": "2026-12-14T00:56:08+05:30",
       "method": "public channel",
-      "subscribers": 1,
+      "subscribers": 2,
       "subscribersShown": true,
-      "listed": 22,
-      "shorts": 19,
+      "listed": 24,
+      "shorts": 21,
       "fullVideos": 3,
-      "views": 1422
+      "views": 1903
     }
   }
 }
