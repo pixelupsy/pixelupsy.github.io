@@ -1,6 +1,66 @@
 {
-  "asOf": "2026-12-13T19:40:00+05:30",
-  "note": "Public snapshot read from the logged-in channel pages. YouTube's 28-day view total is the rounded figure Studio shows, not an exact lifetime count. This page does not show earnings.",
+  "asOf": "2026-12-13T20:10:00+05:30",
+  "note": "Read from the logged-in YouTube Studio, Instagram professional dashboard, and Facebook professional dashboard. YouTube views below are the exact counters on each video. Instagram and Facebook views are their last-30-day totals. A view is not the same thing on each app. The same film can appear on more than one platform, so content totals count listings, not unique films. Earnings are not shown.",
+  "totals": [
+    { "label": "Followers", "value": "1", "detail": "YouTube 0 + Instagram 1 + Facebook 0" },
+    { "label": "Views", "value": "2,945", "detail": "YouTube 1,210 on the 20 published videos + Instagram 974 (30 days) + Facebook 761 (30 days)" },
+    { "label": "Interactions", "value": "71", "detail": "YouTube 10 comments + Instagram 45 interactions + Facebook 16 (4 reactions, 11 comments, 0 shares). YouTube did not list likes on the content table." },
+    { "label": "Listings", "value": "61", "detail": "YouTube 20 + Instagram 16 posts + Facebook publishing activity 25" },
+    { "label": "Watch time", "value": "1 hour 42 min", "detail": "YouTube 1.2 hours + Facebook 30 min 1 sec. Instagram did not show watch time." }
+  ],
+  "angles": [
+    {
+      "title": "Audience",
+      "rows": [
+        { "label": "Followers, all three", "value": "1" },
+        { "label": "YouTube subscribers", "value": "0" },
+        { "label": "YouTube monthly audience", "value": "172" },
+        { "label": "YouTube new viewers", "value": "99%" },
+        { "label": "YouTube casual viewers", "value": "0%" },
+        { "label": "YouTube regular viewers", "value": "0%" },
+        { "label": "Instagram followers", "value": "1" },
+        { "label": "Instagram viewers, 30 days", "value": "846" },
+        { "label": "Facebook followers", "value": "0" },
+        { "label": "Facebook page visits, 30 days", "value": "3" },
+        { "label": "YouTube top age and gender", "value": "Male, 25–34" }
+      ]
+    },
+    {
+      "title": "Who is watching",
+      "rows": [
+        { "label": "Instagram views from non-followers", "value": "100%" },
+        { "label": "Instagram views from followers", "value": "0%" },
+        { "label": "Facebook views from non-followers", "value": "100%" },
+        { "label": "Facebook views from followers", "value": "0%" },
+        { "label": "Facebook engagement from non-followers", "value": "100%" }
+      ]
+    },
+    {
+      "title": "How people arrive",
+      "rows": [
+        { "label": "YouTube suggested videos", "value": "90%" },
+        { "label": "YouTube browse features", "value": "10%" },
+        { "label": "YouTube direct or unknown", "value": "0%" },
+        { "label": "Facebook views from Reels", "value": "98.3%" },
+        { "label": "Facebook views from Other", "value": "1.6%" },
+        { "label": "Facebook views from Feed", "value": "0.1%" }
+      ]
+    },
+    {
+      "title": "Engagement mix",
+      "rows": [
+        { "label": "YouTube comments", "value": "10" },
+        { "label": "Instagram interactions", "value": "45" },
+        { "label": "Instagram accounts engaged", "value": "33" },
+        { "label": "Instagram profile visits", "value": "4" },
+        { "label": "Facebook reactions", "value": "4" },
+        { "label": "Facebook comments", "value": "11" },
+        { "label": "Facebook shares", "value": "0" },
+        { "label": "Facebook reactions share of engagement", "value": "26.7%" },
+        { "label": "Facebook comments share of engagement", "value": "73.3%" }
+      ]
+    }
+  ],
   "platforms": [
     {
       "id": "youtube",
@@ -9,13 +69,14 @@
       "url": "https://www.youtube.com/@Pixelupsy",
       "stats": [
         { "label": "Subscribers", "value": "0" },
-        { "label": "Views, last 28 days", "value": "1K" },
-        { "label": "Watch time, last 28 days", "value": "1.2 hours" }
-      ],
-      "highlights": [
-        { "label": "Mango Shake vs Ganna Juice", "value": "206 views in 48 hours" },
-        { "label": "All bacteria stacked = 10 billion light-years", "value": "87 views in 48 hours" },
-        { "label": "Newborns see some colour, esp. red", "value": "57 views in 48 hours" }
+        { "label": "Views on published videos", "value": "1,210" },
+        { "label": "Views, last 28 days", "value": "1.0K" },
+        { "label": "Views, last 48 hours", "value": "473" },
+        { "label": "Watch time, last 28 days", "value": "1.2 hours" },
+        { "label": "Monthly audience", "value": "172" },
+        { "label": "Shorts", "value": "17" },
+        { "label": "Full videos", "value": "3" },
+        { "label": "Comments", "value": "10" }
       ]
     },
     {
@@ -26,9 +87,14 @@
       "stats": [
         { "label": "Followers", "value": "1" },
         { "label": "Following", "value": "0" },
-        { "label": "Posts", "value": "16" }
-      ],
-      "highlights": []
+        { "label": "Posts", "value": "16" },
+        { "label": "Views, last 30 days", "value": "974" },
+        { "label": "Viewers, last 30 days", "value": "846" },
+        { "label": "Interactions, last 30 days", "value": "45" },
+        { "label": "Accounts engaged", "value": "33" },
+        { "label": "Profile visits", "value": "4" },
+        { "label": "Views from Reels", "value": "100%" }
+      ]
     },
     {
       "id": "facebook",
@@ -37,9 +103,51 @@
       "url": "https://www.facebook.com/profile.php?id=61597327864786",
       "stats": [
         { "label": "Followers", "value": "0" },
-        { "label": "Following", "value": "0" }
-      ],
-      "highlights": []
+        { "label": "Following", "value": "0" },
+        { "label": "Publishing activity, 30 days", "value": "25" },
+        { "label": "Views, last 30 days", "value": "761" },
+        { "label": "3-second views", "value": "119" },
+        { "label": "1-minute views", "value": "0" },
+        { "label": "Watch time", "value": "30 min 1 sec" },
+        { "label": "Page visits", "value": "3" },
+        { "label": "Engagement", "value": "16" },
+        { "label": "Reactions", "value": "4" },
+        { "label": "Comments", "value": "11" },
+        { "label": "Shares", "value": "0" }
+      ]
     }
-  ]
+  ],
+  "youtube": [
+    { "title": "Mango Shake vs Ganna Juice", "kind": "Short", "views": 621, "comments": 1 },
+    { "title": "She said just friends", "kind": "Short", "views": 175, "comments": 1 },
+    { "title": "Sheher mein hoon main tere", "kind": "Short", "views": 137, "comments": 1 },
+    { "title": "All bacteria stacked = 10 billion light-years", "kind": "Short", "views": 87, "comments": 0 },
+    { "title": "He melted the moon into earrings, yun hi", "kind": "Short", "views": 69, "comments": 1 },
+    { "title": "Newborns see some colour, esp. red", "kind": "Short", "views": 51, "comments": 0 },
+    { "title": "Gita gyan 1, karma", "kind": "Short", "views": 21, "comments": 1 },
+    { "title": "Tie cuts brain blood flow 7.5%", "kind": "Short", "views": 17, "comments": 0 },
+    { "title": "A dark lamp. Then it shines.", "kind": "Short", "views": 12, "comments": 1 },
+    { "title": "Bewajah full song", "kind": "Video", "views": 6, "comments": 0 },
+    { "title": "Jab Zid Pe Aa Gayi Parvati full song", "kind": "Video", "views": 5, "comments": 0 },
+    { "title": "Bewajah short", "kind": "Short", "views": 5, "comments": 1 },
+    { "title": "Three Little Pigs", "kind": "Short", "views": 2, "comments": 0 },
+    { "title": "Bholenath short", "kind": "Short", "views": 2, "comments": 1 },
+    { "title": "Aries weekly horoscope", "kind": "Short", "views": 0, "comments": 0 },
+    { "title": "Draupadi ka prashn", "kind": "Short", "views": 0, "comments": 0 },
+    { "title": "The Lion and the Mouse", "kind": "Short", "views": 0, "comments": 0 },
+    { "title": "The empty pond bloomed", "kind": "Short", "views": 0, "comments": 1 },
+    { "title": "Hanuman naam kaise pada", "kind": "Short", "views": 0, "comments": 1 },
+    { "title": "Rangrez Mere full song", "kind": "Video", "views": 0, "comments": 0 }
+  ],
+  "facebookPosts": [
+    { "when": "13 Dec, 12:32 pm", "views": 227, "engagement": 2 },
+    { "when": "12 Dec, 4:00 am", "views": 215, "engagement": 3 },
+    { "when": "12 Dec, 5:00 am", "views": 206, "engagement": 2 },
+    { "when": "12 Dec, 2:01 am", "views": 132, "engagement": 2 },
+    { "when": "12 Dec, 8:00 am", "views": 39, "engagement": 1 },
+    { "when": "11 Dec, 7:33 pm", "views": 21, "engagement": 1 },
+    { "when": "11 Dec, 11:11 am", "views": 7, "engagement": 1 },
+    { "when": "11 Dec, 1:11 pm", "views": 0, "engagement": 1 }
+  ],
+  "instagramTopViews": [195, 147, 145, 126, 117]
 }

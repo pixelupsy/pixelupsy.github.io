@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Pixelupsy analytics</title>
-  <meta name="description" content="Public snapshot of Pixelupsy on YouTube, Instagram, and Facebook.">
+  <meta name="description" content="Connected public counts for Pixelupsy on YouTube, Instagram, and Facebook, with totals.">
   <meta name="theme-color" content="#14214D">
   <meta name="color-scheme" content="dark">
   <link rel="canonical" href="https://pixelupsy.github.io/analytics.html">
@@ -14,17 +14,27 @@
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
   <style>
-    .analytics { max-width: 880px; margin: 0 auto; padding: 28px 16px 64px; }
+    .analytics { max-width: 980px; margin: 0 auto; padding: 28px 16px 72px; }
     .analytics h1 { margin: 8px 0 4px; font-size: clamp(2rem, 6vw, 3rem); }
     .asof, .note { color: var(--soft); }
     .note { font-size: 0.95rem; }
-    .cards { display: grid; gap: 16px; margin-top: 24px; }
-    .card { background: var(--tile); border: 1px solid var(--line); border-radius: 20px; padding: 18px 18px 8px; }
-    .card h2 { margin: 0; font-size: 1.4rem; }
+    .totals, .angles, .cards { display: grid; gap: 12px; margin-top: 22px; }
+    .totals { grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); }
+    .total, .card, .angle { background: var(--tile); border: 1px solid var(--line); border-radius: 20px; padding: 16px; }
+    .total strong { display: block; font-size: 1.8rem; font-variant-numeric: tabular-nums; }
+    .total span, .angle h2, .card h2 { margin: 0; }
+    .total p, .card p { margin: 6px 0 0; color: var(--soft); font-size: 0.9rem; }
+    .angles { grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+    .stats { list-style: none; padding: 0; margin: 12px 0 0; }
+    .stats li, .sheet td { border-top: 1px solid var(--line); }
+    .stats li { display: flex; justify-content: space-between; gap: 12px; padding: 8px 0; }
+    .stats strong, .sheet td:not(:first-child) { font-variant-numeric: tabular-nums; text-align: right; }
     .card a { color: var(--lime); font-weight: 700; }
-    .stats, .highlights { list-style: none; padding: 0; margin: 14px 0; }
-    .stats li, .highlights li { display: flex; justify-content: space-between; gap: 16px; padding: 10px 0; border-top: 1px solid var(--line); }
-    .stats strong, .highlights strong { font-variant-numeric: tabular-nums; }
+    .sheet-wrap { overflow-x: auto; margin-top: 22px; }
+    .sheet { width: 100%; border-collapse: collapse; }
+    .sheet th, .sheet td { padding: 8px 6px; text-align: left; }
+    .sheet th { color: var(--soft); font-size: 0.85rem; }
+    h2.section { margin: 28px 0 0; font-size: 1.35rem; }
     .back { display: inline-block; margin-top: 8px; color: var(--ink); font-weight: 800; }
   </style>
 </head>
@@ -33,14 +43,21 @@
   <div class="aurora" aria-hidden="true"></div>
   <main class="analytics" id="content" tabindex="-1">
     <a class="back" href="./">← Pixelupsy</a>
-    <h1>Public analytics</h1>
-    <p class="asof" id="asof">Loading the latest snapshot…</p>
+    <h1>YouTube + Instagram + Facebook</h1>
+    <p class="asof" id="asof">Loading the connected counts…</p>
     <p class="note" id="note"></p>
+    <div class="totals" id="totals"></div>
+    <h2 class="section">Each angle</h2>
+    <div class="angles" id="angles"></div>
+    <h2 class="section">Each platform</h2>
     <div class="cards" id="cards"></div>
+    <h2 class="section">Each YouTube video</h2>
+    <div class="sheet-wrap" id="youtube"></div>
+    <h2 class="section">Recent Facebook posts</h2>
+    <div class="sheet-wrap" id="facebook"></div>
   </main>
   <script>
     (function () {
-      var root = document.getElementById("cards");
       fetch(new URL("analytics.json", window.location.href), { cache: "no-store" })
         .then(function (response) { if (!response.ok) throw new Error("missing"); return response.json(); })
         .then(render)
@@ -50,38 +67,94 @@
 
       function render(data) {
         var when = new Date(data.asOf);
-        document.getElementById("asof").textContent = "Snapshot " + when.toLocaleString("en-IN", { timeZone: "Asia/Kolkata", dateStyle: "medium", timeStyle: "short" }) + " IST";
+        document.getElementById("asof").textContent = "Connected snapshot " + when.toLocaleString("en-IN", { timeZone: "Asia/Kolkata", dateStyle: "medium", timeStyle: "short" }) + " IST";
         document.getElementById("note").textContent = data.note || "";
-        (data.platforms || []).forEach(function (platform) {
-          var card = document.createElement("section");
-          card.className = "card";
-          var title = document.createElement("h2");
-          title.textContent = platform.name;
-          var handle = document.createElement("p");
-          var link = document.createElement("a");
-          link.href = platform.url;
-          link.textContent = platform.handle;
-          handle.append(link);
-          card.append(title, handle);
-          card.append(list(platform.stats));
-          if (platform.highlights && platform.highlights.length) card.append(list(platform.highlights));
-          root.append(card);
-        });
-      }
-
-      function list(items) {
-        var ul = document.createElement("ul");
-        ul.className = "stats";
-        (items || []).forEach(function (item) {
-          var li = document.createElement("li");
-          var name = document.createElement("span");
-          name.textContent = item.label;
+        (data.totals || []).forEach(function (item) {
+          var box = document.createElement("section");
+          box.className = "total";
           var value = document.createElement("strong");
           value.textContent = item.value;
-          li.append(name, value);
-          ul.append(li);
+          var label = document.createElement("span");
+          label.textContent = item.label;
+          box.append(value, label);
+          if (item.detail) {
+            var detail = document.createElement("p");
+            detail.textContent = item.detail;
+            box.append(detail);
+          }
+          document.getElementById("totals").append(box);
         });
-        return ul;
+        (data.angles || []).forEach(function (angle) {
+          document.getElementById("angles").append(card(angle.title, "", angle.rows));
+        });
+        (data.platforms || []).forEach(function (platform) {
+          var node = card(platform.name, platform.handle, platform.stats);
+          var link = node.querySelector("a");
+          if (link) link.href = platform.url;
+          document.getElementById("cards").append(node);
+        });
+        document.getElementById("youtube").append(table(
+          ["Video", "Kind", "Views", "Comments"],
+          (data.youtube || []).map(function (row) { return [row.title, row.kind, String(row.views), String(row.comments)]; })
+        ));
+        document.getElementById("facebook").append(table(
+          ["When", "Views", "Engagement"],
+          (data.facebookPosts || []).map(function (row) { return [row.when, String(row.views), String(row.engagement)]; })
+        ));
+        var ig = document.createElement("p");
+        ig.className = "note";
+        ig.textContent = "Instagram’s top reels by views, last 30 days, without titles on the dashboard: " + (data.instagramTopViews || []).join(", ") + ".";
+        document.getElementById("facebook").after(ig);
+      }
+
+      function card(title, handle, rows) {
+        var box = document.createElement("section");
+        box.className = "card";
+        var heading = document.createElement("h2");
+        heading.textContent = title;
+        box.append(heading);
+        if (handle) {
+          var line = document.createElement("p");
+          var link = document.createElement("a");
+          link.textContent = handle;
+          line.append(link);
+          box.append(line);
+        }
+        var list = document.createElement("ul");
+        list.className = "stats";
+        (rows || []).forEach(function (row) {
+          var li = document.createElement("li");
+          var name = document.createElement("span");
+          name.textContent = row.label;
+          var value = document.createElement("strong");
+          value.textContent = row.value;
+          li.append(name, value);
+          list.append(li);
+        });
+        box.append(list);
+        return box;
+      }
+
+      function table(headers, rows) {
+        var table = document.createElement("table");
+        table.className = "sheet";
+        var head = document.createElement("tr");
+        headers.forEach(function (header) {
+          var th = document.createElement("th");
+          th.textContent = header;
+          head.append(th);
+        });
+        table.append(head);
+        rows.forEach(function (row) {
+          var tr = document.createElement("tr");
+          row.forEach(function (cell) {
+            var td = document.createElement("td");
+            td.textContent = cell;
+            tr.append(td);
+          });
+          table.append(tr);
+        });
+        return table;
       }
     })();
   </script>
