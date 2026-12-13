@@ -1,32 +1,31 @@
 {
   "asOf": "2026-12-13T22:19:50+05:30",
-  "note": "YouTube’s public video list is fetched every 6 hours (public channel, 13 Dec, 10:19 pm). This run found 22 videos and 1,422 views on them. Instagram’s 30-day dashboard was checked at 13 Dec, 10:19 pm. Facebook’s view totals were read at 13 Dec, 10:19 pm. YouTube Studio’s 28-day views, 48-hour views (727), watch time, and audience were read at 13 Dec, 10:19 pm. Watch time and the Instagram and Facebook 30-day views are not on a public page, so a signed-in token would be required to refresh those on the schedule. None is stored in this public site. A view is not the same thing on each app, and the same film can be listed more than once. Earnings are not shown.",
-  "instagramNote": "Instagram’s top reels by views, last 30 days, read 13 Dec, 10:19 pm from the signed-in dashboard. The dashboard did not show titles: 195, 147, 145, 126, 117.",
+  "note": "YouTube’s public video list is fetched every 6 hours (public channel, 13 Dec, 10:19 pm). This run found 22 videos and 1,422 views on them. Facebook’s view totals were read at 13 Dec, 10:19 pm. YouTube Studio’s 28-day views, 48-hour views (727), watch time, and audience were read at 13 Dec, 10:19 pm. Watch time and the Facebook 30-day views are not on a public page, so a signed-in token would be required to refresh those on the schedule. None is stored in this public site. A view is not the same thing on each app, and the same film can be listed more than once. Earnings are not shown.",
   "totals": [
     {
       "label": "Followers",
-      "value": "2",
-      "detail": "YouTube 1 + Instagram 1 + Facebook 0"
+      "value": "1",
+      "detail": "YouTube 1 + Facebook 0"
     },
     {
       "label": "Views",
-      "value": "3,157",
-      "detail": "YouTube 1,422 on 22 public videos + Instagram 974 (30 days, 13 Dec, 10:19 pm) + Facebook 761 (30 days, 13 Dec, 10:19 pm)"
+      "value": "2,183",
+      "detail": "YouTube 1,422 on 22 public videos + Facebook 761 (30 days, 13 Dec, 10:19 pm)"
     },
     {
       "label": "Interactions",
-      "value": "71",
-      "detail": "YouTube 10 comments (Studio 13 Dec, 10:19 pm) + Instagram 45 + Facebook 16 (4 reactions, 11 comments, 0 shares)"
+      "value": "26",
+      "detail": "YouTube 10 comments (Studio 13 Dec, 10:19 pm) + Facebook 16 (4 reactions, 11 comments, 0 shares)"
     },
     {
       "label": "Listings",
-      "value": "63",
-      "detail": "YouTube 22 + Instagram 16 posts + Facebook publishing activity 25"
+      "value": "47",
+      "detail": "YouTube 22 + Facebook publishing activity 25"
     },
     {
       "label": "Watch time",
       "value": "1 hour 42 min",
-      "detail": "YouTube 1.2 hours (Studio 13 Dec, 10:19 pm) + Facebook 30 min 1 sec. Instagram did not show watch time."
+      "detail": "YouTube 1.2 hours (Studio 13 Dec, 10:19 pm) + Facebook 30 min 1 sec."
     }
   ],
   "angles": [
@@ -34,8 +33,8 @@
       "title": "Audience",
       "rows": [
         {
-          "label": "Followers, all three",
-          "value": "2"
+          "label": "Followers on YouTube and Facebook",
+          "value": "1"
         },
         {
           "label": "YouTube subscribers",
@@ -58,14 +57,6 @@
           "value": "0%"
         },
         {
-          "label": "Instagram followers",
-          "value": "1"
-        },
-        {
-          "label": "Instagram viewers, 30 days",
-          "value": "846"
-        },
-        {
           "label": "Facebook followers",
           "value": "0"
         },
@@ -82,14 +73,6 @@
     {
       "title": "Who is watching",
       "rows": [
-        {
-          "label": "Instagram views from non-followers",
-          "value": "100%"
-        },
-        {
-          "label": "Instagram views from followers",
-          "value": "0%"
-        },
         {
           "label": "Facebook views from non-followers",
           "value": "100%"
@@ -139,18 +122,6 @@
         {
           "label": "YouTube comments",
           "value": "10"
-        },
-        {
-          "label": "Instagram interactions",
-          "value": "45"
-        },
-        {
-          "label": "Instagram accounts engaged",
-          "value": "33"
-        },
-        {
-          "label": "Instagram profile visits",
-          "value": "4"
         },
         {
           "label": "Facebook reactions",
@@ -221,50 +192,6 @@
         {
           "label": "Comments",
           "value": "10"
-        }
-      ]
-    },
-    {
-      "id": "instagram",
-      "name": "Instagram",
-      "handle": "@pixel.upsy",
-      "url": "https://www.instagram.com/pixel.upsy/",
-      "stats": [
-        {
-          "label": "Followers",
-          "value": "1"
-        },
-        {
-          "label": "Following",
-          "value": "0"
-        },
-        {
-          "label": "Posts",
-          "value": "16"
-        },
-        {
-          "label": "Views, last 30 days",
-          "value": "974"
-        },
-        {
-          "label": "Viewers, last 30 days",
-          "value": "846"
-        },
-        {
-          "label": "Interactions, last 30 days",
-          "value": "45"
-        },
-        {
-          "label": "Accounts engaged",
-          "value": "33"
-        },
-        {
-          "label": "Profile visits",
-          "value": "4"
-        },
-        {
-          "label": "Views from Reels",
-          "value": "100%"
         }
       ]
     },
@@ -479,35 +406,7 @@
       "engagement": 1
     }
   ],
-  "instagramTopViews": [
-    195,
-    147,
-    145,
-    126,
-    117
-  ],
   "sources": {
-    "instagram": {
-      "readAt": "2026-12-13T22:19:50+05:30",
-      "method": "signed-in dashboard",
-      "followers": 1,
-      "following": 0,
-      "posts": 16,
-      "views30": 974,
-      "viewers30": 846,
-      "interactions30": 45,
-      "accountsEngaged": 33,
-      "profileVisits": 4,
-      "reelShare": "100%",
-      "nonFollowerViews": "100%",
-      "topViews": [
-        195,
-        147,
-        145,
-        126,
-        117
-      ]
-    },
     "facebook": {
       "readAt": "2026-12-13T22:19:50+05:30",
       "method": "signed-in dashboard",

@@ -182,6 +182,14 @@ h1:focus-visible {
   gap: 12px;
 }
 
+.channels {
+  grid-template-columns: 1fr;
+}
+
+.channels a {
+  height: 100%;
+}
+
 .channels a,
 .videos a,
 .action-row a,
@@ -203,12 +211,10 @@ h1:focus-visible {
 }
 
 .channel.youtube { background: var(--lime); }
-.channel.instagram { background: var(--pink); }
 .channel.facebook { background: var(--teal); }
 .channel.link { background: var(--ink); }
 
 .channel.youtube:hover { background: #c8f45e; }
-.channel.instagram:hover { background: #ff78b6; }
 .channel.facebook:hover { background: #3fd4cc; }
 .channel.link:hover { background: #ffffff; }
 
@@ -478,6 +484,12 @@ h2 {
   display: none;
 }
 
+@media (min-width: 640px) {
+  .channels {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
 @media (min-width: 720px) {
   .action-row {
     grid-template-columns: 0.8fr 1.2fr;
@@ -522,13 +534,8 @@ h2 {
     margin: 0;
   }
 
-  .channels,
   .videos {
     grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-
-  .channels {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 
   .pillars {

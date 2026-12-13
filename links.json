@@ -14,13 +14,6 @@
       "campaign": "youtube"
     },
     {
-      "id": "instagram",
-      "label": "Instagram",
-      "handle": "@pixel.upsy",
-      "url": "https://www.instagram.com/pixel.upsy/",
-      "campaign": "instagram"
-    },
-    {
       "id": "facebook",
       "label": "Facebook",
       "handle": "Pixelupsy",

@@ -12,7 +12,6 @@ const previous = JSON.parse(await readFile(analyticsPath, "utf8"));
 const now = istNow();
 const sources = previous.sources || seedSources(now);
 if (process.env.DASHBOARD_TOUCH === "1") {
-  sources.instagram.readAt = now;
   sources.facebook.readAt = now;
   sources.youtubeStudio.readAt = now;
   if (process.env.DASHBOARD_VIEWS48) sources.youtubeStudio.views48 = process.env.DASHBOARD_VIEWS48;
@@ -43,21 +42,6 @@ console.log(
 
 function seedSources(checkedAt) {
   return {
-    instagram: {
-      readAt: checkedAt,
-      method: "signed-in dashboard",
-      followers: 1,
-      following: 0,
-      posts: 16,
-      views30: 974,
-      viewers30: 846,
-      interactions30: 45,
-      accountsEngaged: 33,
-      profileVisits: 4,
-      reelShare: "100%",
-      nonFollowerViews: "100%",
-      topViews: [195, 147, 145, 126, 117],
-    },
     facebook: {
       readAt: "2026-12-13T20:10:00+05:30",
       method: "signed-in dashboard",
@@ -345,14 +329,18 @@ function parseViews(text) {
 }
 
 function build(previousDoc, sources, items, asOf) {
+  sources = {
+    youtube: sources.youtube,
+    facebook: sources.facebook,
+    youtubeStudio: sources.youtubeStudio,
+  };
   const youtube = sources.youtube;
   const studio = sources.youtubeStudio;
-  const instagram = sources.instagram;
   const facebook = sources.facebook;
-  const followers = youtube.subscribers + instagram.followers + facebook.followers;
-  const views = youtube.views + instagram.views30 + facebook.views30;
-  const interactions = studio.comments + instagram.interactions30 + facebook.engagement;
-  const listings = youtube.listed + instagram.posts + facebook.publishing30;
+  const followers = youtube.subscribers + facebook.followers;
+  const views = youtube.views + facebook.views30;
+  const interactions = studio.comments + facebook.engagement;
+  const listings = youtube.listed + facebook.publishing30;
   const subscriberLine = youtube.subscribersShown
     ? formatCount(youtube.subscribers)
     : "0";
@@ -367,26 +355,18 @@ function build(previousDoc, sources, items, asOf) {
       formatCount(youtube.listed) +
       " videos and " +
       formatCount(youtube.views) +
-      " views on them. Instagram’s 30-day dashboard was checked at " +
-      stamp(instagram.readAt) +
-      ". Facebook’s view totals were read at " +
+      " views on them. Facebook’s view totals were read at " +
       stamp(facebook.readAt) +
       ". YouTube Studio’s 28-day views, 48-hour views (" +
       studio.views48 +
       "), watch time, and audience were read at " +
       stamp(studio.readAt) +
-      ". Watch time and the Instagram and Facebook 30-day views are not on a public page, so a signed-in token would be required to refresh those on the schedule. None is stored in this public site. A view is not the same thing on each app, and the same film can be listed more than once. Earnings are not shown.",
-    instagramNote:
-      "Instagram’s top reels by views, last 30 days, read " +
-      stamp(instagram.readAt) +
-      " from the signed-in dashboard. The dashboard did not show titles: " +
-      instagram.topViews.join(", ") +
-      ".",
+      ". Watch time and the Facebook 30-day views are not on a public page, so a signed-in token would be required to refresh those on the schedule. None is stored in this public site. A view is not the same thing on each app, and the same film can be listed more than once. Earnings are not shown.",
     totals: [
       {
         label: "Followers",
         value: formatCount(followers),
-        detail: "YouTube " + subscriberLine + " + Instagram " + formatCount(instagram.followers) + " + Facebook " + formatCount(facebook.followers),
+        detail: "YouTube " + subscriberLine + " + Facebook " + formatCount(facebook.followers),
       },
       {
         label: "Views",
@@ -396,11 +376,7 @@ function build(previousDoc, sources, items, asOf) {
           formatCount(youtube.views) +
           " on " +
           formatCount(youtube.listed) +
-          " public videos + Instagram " +
-          formatCount(instagram.views30) +
-          " (30 days, " +
-          stamp(instagram.readAt) +
-          ") + Facebook " +
+          " public videos + Facebook " +
           formatCount(facebook.views30) +
           " (30 days, " +
           stamp(facebook.readAt) +
@@ -414,9 +390,7 @@ function build(previousDoc, sources, items, asOf) {
           formatCount(studio.comments) +
           " comments (Studio " +
           stamp(studio.readAt) +
-          ") + Instagram " +
-          formatCount(instagram.interactions30) +
-          " + Facebook " +
+          ") + Facebook " +
           formatCount(facebook.engagement) +
           " (" +
           formatCount(facebook.reactions) +
@@ -432,29 +406,25 @@ function build(previousDoc, sources, items, asOf) {
         detail:
           "YouTube " +
           formatCount(youtube.listed) +
-          " + Instagram " +
-          formatCount(instagram.posts) +
-          " posts + Facebook publishing activity " +
+          " + Facebook publishing activity " +
           formatCount(facebook.publishing30),
       },
       {
         label: "Watch time",
         value: "1 hour 42 min",
-        detail: "YouTube " + studio.watch + " (Studio " + stamp(studio.readAt) + ") + Facebook " + facebook.watch + ". Instagram did not show watch time.",
+        detail: "YouTube " + studio.watch + " (Studio " + stamp(studio.readAt) + ") + Facebook " + facebook.watch + ".",
       },
     ],
     angles: [
       {
         title: "Audience",
         rows: [
-          { label: "Followers, all three", value: formatCount(followers) },
+          { label: "Followers on YouTube and Facebook", value: formatCount(followers) },
           { label: "YouTube subscribers", value: subscriberLine },
           { label: "YouTube monthly audience", value: String(studio.monthlyAudience) },
           { label: "YouTube new viewers", value: studio.newViewers },
           { label: "YouTube casual viewers", value: studio.casual },
           { label: "YouTube regular viewers", value: studio.regular },
-          { label: "Instagram followers", value: formatCount(instagram.followers) },
-          { label: "Instagram viewers, 30 days", value: formatCount(instagram.viewers30) },
           { label: "Facebook followers", value: formatCount(facebook.followers) },
           { label: "Facebook page visits, 30 days", value: formatCount(facebook.visits) },
           { label: "YouTube top age and gender", value: studio.topDemo },
@@ -463,8 +433,6 @@ function build(previousDoc, sources, items, asOf) {
       {
         title: "Who is watching",
         rows: [
-          { label: "Instagram views from non-followers", value: instagram.nonFollowerViews },
-          { label: "Instagram views from followers", value: "0%" },
           { label: "Facebook views from non-followers", value: facebook.nonFollowerViews },
           { label: "Facebook views from followers", value: "0%" },
           { label: "Facebook engagement from non-followers", value: facebook.nonFollowerEngagement },
@@ -485,9 +453,6 @@ function build(previousDoc, sources, items, asOf) {
         title: "Engagement mix",
         rows: [
           { label: "YouTube comments", value: formatCount(studio.comments) },
-          { label: "Instagram interactions", value: formatCount(instagram.interactions30) },
-          { label: "Instagram accounts engaged", value: formatCount(instagram.accountsEngaged) },
-          { label: "Instagram profile visits", value: formatCount(instagram.profileVisits) },
           { label: "Facebook reactions", value: formatCount(facebook.reactions) },
           { label: "Facebook comments", value: formatCount(facebook.comments) },
           { label: "Facebook shares", value: formatCount(facebook.shares) },
@@ -513,23 +478,6 @@ function build(previousDoc, sources, items, asOf) {
           { label: "Watch time, last 28 days", value: studio.watch },
           { label: "Monthly audience", value: String(studio.monthlyAudience) },
           { label: "Comments", value: formatCount(studio.comments) },
-        ],
-      },
-      {
-        id: "instagram",
-        name: "Instagram",
-        handle: "@pixel.upsy",
-        url: "https://www.instagram.com/pixel.upsy/",
-        stats: [
-          { label: "Followers", value: formatCount(instagram.followers) },
-          { label: "Following", value: formatCount(instagram.following) },
-          { label: "Posts", value: formatCount(instagram.posts) },
-          { label: "Views, last 30 days", value: formatCount(instagram.views30) },
-          { label: "Viewers, last 30 days", value: formatCount(instagram.viewers30) },
-          { label: "Interactions, last 30 days", value: formatCount(instagram.interactions30) },
-          { label: "Accounts engaged", value: formatCount(instagram.accountsEngaged) },
-          { label: "Profile visits", value: formatCount(instagram.profileVisits) },
-          { label: "Views from Reels", value: instagram.reelShare },
         ],
       },
       {
@@ -560,7 +508,6 @@ function build(previousDoc, sources, items, asOf) {
       ...(item.comments != null ? { comments: item.comments } : {}),
     })),
     facebookPosts: facebook.posts || previousDoc.facebookPosts || [],
-    instagramTopViews: instagram.topViews,
     sources,
   };
 }

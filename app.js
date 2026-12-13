@@ -2,7 +2,7 @@
   "use strict";
 
   var ACCENTS = ["#A3E635", "#FF4FA3", "#14B8B0", "#8B5CF6"];
-  var SOURCE_MAP = { ig: "instagram", yt: "youtube", fb: "facebook" };
+  var SOURCE_MAP = { yt: "youtube", fb: "facebook" };
   var CANONICAL = "https://pixelupsy.github.io/";
 
   var DEFAULT_LINKS = {
@@ -19,13 +19,6 @@
         handle: "@Pixelupsy",
         url: "https://www.youtube.com/@Pixelupsy",
         campaign: "youtube"
-      },
-      {
-        id: "instagram",
-        label: "Instagram",
-        handle: "@pixel.upsy",
-        url: "https://www.instagram.com/pixel.upsy/",
-        campaign: "instagram"
       },
       {
         id: "facebook",
@@ -85,7 +78,6 @@
 
   var ICONS = {
     youtube: '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M21.6 8.2a2.7 2.7 0 0 0-1.9-1.9C18.2 6 12 6 12 6s-6.2 0-7.7.3a2.7 2.7 0 0 0-1.9 1.9C2.1 9.7 2.1 12 2.1 12s0 2.3.3 3.8a2.7 2.7 0 0 0 1.9 1.9C5.8 18 12 18 12 18s6.2 0 7.7-.3a2.7 2.7 0 0 0 1.9-1.9c.3-1.5.3-3.8.3-3.8s0-2.3-.3-3.8zM10.2 14.8V9.2L15.6 12l-5.4 2.8z"/></svg>',
-    instagram: '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 7.4A4.6 4.6 0 1 0 12 16.6 4.6 4.6 0 0 0 12 7.4zm0 7.6a3 3 0 1 1 0-6 3 3 0 0 1 0 6z"/><path fill="currentColor" d="M17.2 3.2H6.8A3.6 3.6 0 0 0 3.2 6.8v10.4a3.6 3.6 0 0 0 3.6 3.6h10.4a3.6 3.6 0 0 0 3.6-3.6V6.8a3.6 3.6 0 0 0-3.6-3.6zm2.1 14a2.1 2.1 0 0 1-2.1 2.1H6.8a2.1 2.1 0 0 1-2.1-2.1V6.8a2.1 2.1 0 0 1 2.1-2.1h10.4a2.1 2.1 0 0 1 2.1 2.1v10.4z"/><circle cx="17.35" cy="6.7" r="1.05" fill="currentColor"/></svg>',
     facebook: '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M14.2 8.4V6.7c0-.6.4-.8 1-.8h1.6V3.2h-2.3c-2.5 0-4.1 1.5-4.1 4.2v1H8.2V11h2.2v9.2h3.1V11h2.3l.4-2.6h-2.7z"/></svg>',
     link: '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M10.6 13.4a1 1 0 0 1 0-1.4l2.8-2.8a1 1 0 0 1 1.4 1.4l-2.8 2.8a1 1 0 0 1-1.4 0zm-2.1 2.1a4 4 0 0 1 0-5.6l2.2-2.2a4 4 0 0 1 5.6 5.6l-.8.8-1.4-1.4.8-.8a2 2 0 0 0-2.8-2.8l-2.2 2.2a2 2 0 0 0 2.8 2.8l.4-.4 1.4 1.4-.4.4a4 4 0 0 1-5.6 0zm6.9-6.9.8-.8a4 4 0 0 1 0 5.6l-2.1 2.1a4 4 0 0 1-5.6-5.6l.7-.7 1.4 1.4-.7.7a2 2 0 1 0 2.8 2.8l2.1-2.1a2 2 0 0 0 0-2.8l-.3.3-1.4-1.4.3-.3z"/></svg>',
     play: '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M9.1 7.1v9.8l8.2-4.9-8.2-4.9z"/></svg>',
@@ -124,7 +116,7 @@
     var url = safeHttp(item.url);
     if (!url) return null;
     var id = clean(item.id).toLowerCase();
-    var known = { youtube: true, instagram: true, facebook: true };
+    var known = { youtube: true, facebook: true };
     var icon = known[id] ? id : "link";
     return {
       id: icon,

@@ -4,7 +4,6 @@ Official link hub for Pixelupsy. GitHub Pages serves this folder from the `main`
 
 Open the hub from each bio so traffic stays measurable:
 
-- Instagram: `https://pixelupsy.github.io/?src=ig`
 - YouTube: `https://pixelupsy.github.io/?src=yt`
 - Facebook: `https://pixelupsy.github.io/?src=fb`
 
@@ -19,15 +18,15 @@ Keep the `DEFAULT_LINKS` object in `app.js` identical to `links.json`. That copy
 ### Fields
 
 - `brand`, `badge`, `summary`, `description`, `email`, `shareText`
-- `channels[]`: `id` (`youtube`, `instagram`, or `facebook`), `label`, `handle`, `url`, `campaign`
+- `channels[]`: `id` (`youtube` or `facebook`), `label`, `handle`, `url`, `campaign`
 - `videos[]`: `title`, `url`, `youtubeId` (11-character YouTube id), `campaign`
 - `pillars[]`: `title`, `hindi`, `text`
 
 Thumbnails are loaded from `https://i.ytimg.com/vi/<youtubeId>/hqdefault.jpg`.
 
-`campaign` becomes `utm_campaign` (lowercase, hyphenated). Example from an Instagram bio tap:
+`campaign` becomes `utm_campaign` (lowercase, hyphenated). Example from a YouTube bio tap:
 
-`https://www.youtube.com/@Pixelupsy?utm_source=instagram&utm_medium=linkhub&utm_campaign=youtube`
+`https://www.facebook.com/Pixelupsy?utm_source=youtube&utm_medium=linkhub&utm_campaign=facebook`
 
 ## Publish
 
