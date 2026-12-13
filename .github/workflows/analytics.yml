@@ -1,0 +1,39 @@
+name: Refresh analytics
+
+on:
+  schedule:
+    # Every 6 hours. GitHub can start a scheduled run a few minutes late.
+    - cron: "15 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: analytics
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Fetch YouTube, Instagram, and Facebook counts
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          META_ACCESS_TOKEN: ${{ secrets.META_ACCESS_TOKEN }}
+        run: node scripts/update-analytics.mjs
+      - name: Commit analytics.json
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add analytics.json
+          if git diff --cached --quiet; then
+            echo "Analytics unchanged."
+          else
+            git commit -m "Refresh analytics from YouTube, Instagram, and Facebook."
+            git push
+          fi

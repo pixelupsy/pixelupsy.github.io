@@ -1,63 +1,177 @@
 {
-  "asOf": "2026-12-13T20:10:00+05:30",
-  "note": "Read from the logged-in YouTube Studio, Instagram professional dashboard, and Facebook professional dashboard. YouTube views below are the exact counters on each video. Instagram and Facebook views are their last-30-day totals. A view is not the same thing on each app. The same film can appear on more than one platform, so content totals count listings, not unique films. Earnings are not shown.",
+  "asOf": "2026-12-13T22:19:50+05:30",
+  "note": "YouTube’s public video list is fetched every 6 hours (public channel, 13 Dec, 10:19 pm). This run found 22 videos and 1,422 views on them. Instagram’s 30-day dashboard was checked at 13 Dec, 10:19 pm. Facebook’s view totals were read at 13 Dec, 10:19 pm. YouTube Studio’s 28-day views, 48-hour views (727), watch time, and audience were read at 13 Dec, 10:19 pm. Watch time and the Instagram and Facebook 30-day views are not on a public page, so a signed-in token would be required to refresh those on the schedule. None is stored in this public site. A view is not the same thing on each app, and the same film can be listed more than once. Earnings are not shown.",
+  "instagramNote": "Instagram’s top reels by views, last 30 days, read 13 Dec, 10:19 pm from the signed-in dashboard. The dashboard did not show titles: 195, 147, 145, 126, 117.",
   "totals": [
-    { "label": "Followers", "value": "1", "detail": "YouTube 0 + Instagram 1 + Facebook 0" },
-    { "label": "Views", "value": "2,945", "detail": "YouTube 1,210 on the 20 published videos + Instagram 974 (30 days) + Facebook 761 (30 days)" },
-    { "label": "Interactions", "value": "71", "detail": "YouTube 10 comments + Instagram 45 interactions + Facebook 16 (4 reactions, 11 comments, 0 shares). YouTube did not list likes on the content table." },
-    { "label": "Listings", "value": "61", "detail": "YouTube 20 + Instagram 16 posts + Facebook publishing activity 25" },
-    { "label": "Watch time", "value": "1 hour 42 min", "detail": "YouTube 1.2 hours + Facebook 30 min 1 sec. Instagram did not show watch time." }
+    {
+      "label": "Followers",
+      "value": "2",
+      "detail": "YouTube 1 + Instagram 1 + Facebook 0"
+    },
+    {
+      "label": "Views",
+      "value": "3,157",
+      "detail": "YouTube 1,422 on 22 public videos + Instagram 974 (30 days, 13 Dec, 10:19 pm) + Facebook 761 (30 days, 13 Dec, 10:19 pm)"
+    },
+    {
+      "label": "Interactions",
+      "value": "71",
+      "detail": "YouTube 10 comments (Studio 13 Dec, 10:19 pm) + Instagram 45 + Facebook 16 (4 reactions, 11 comments, 0 shares)"
+    },
+    {
+      "label": "Listings",
+      "value": "63",
+      "detail": "YouTube 22 + Instagram 16 posts + Facebook publishing activity 25"
+    },
+    {
+      "label": "Watch time",
+      "value": "1 hour 42 min",
+      "detail": "YouTube 1.2 hours (Studio 13 Dec, 10:19 pm) + Facebook 30 min 1 sec. Instagram did not show watch time."
+    }
   ],
   "angles": [
     {
       "title": "Audience",
       "rows": [
-        { "label": "Followers, all three", "value": "1" },
-        { "label": "YouTube subscribers", "value": "0" },
-        { "label": "YouTube monthly audience", "value": "172" },
-        { "label": "YouTube new viewers", "value": "99%" },
-        { "label": "YouTube casual viewers", "value": "0%" },
-        { "label": "YouTube regular viewers", "value": "0%" },
-        { "label": "Instagram followers", "value": "1" },
-        { "label": "Instagram viewers, 30 days", "value": "846" },
-        { "label": "Facebook followers", "value": "0" },
-        { "label": "Facebook page visits, 30 days", "value": "3" },
-        { "label": "YouTube top age and gender", "value": "Male, 25–34" }
+        {
+          "label": "Followers, all three",
+          "value": "2"
+        },
+        {
+          "label": "YouTube subscribers",
+          "value": "1"
+        },
+        {
+          "label": "YouTube monthly audience",
+          "value": "172"
+        },
+        {
+          "label": "YouTube new viewers",
+          "value": "99%"
+        },
+        {
+          "label": "YouTube casual viewers",
+          "value": "0%"
+        },
+        {
+          "label": "YouTube regular viewers",
+          "value": "0%"
+        },
+        {
+          "label": "Instagram followers",
+          "value": "1"
+        },
+        {
+          "label": "Instagram viewers, 30 days",
+          "value": "846"
+        },
+        {
+          "label": "Facebook followers",
+          "value": "0"
+        },
+        {
+          "label": "Facebook page visits, 30 days",
+          "value": "3"
+        },
+        {
+          "label": "YouTube top age and gender",
+          "value": "Male, 25–34"
+        }
       ]
     },
     {
       "title": "Who is watching",
       "rows": [
-        { "label": "Instagram views from non-followers", "value": "100%" },
-        { "label": "Instagram views from followers", "value": "0%" },
-        { "label": "Facebook views from non-followers", "value": "100%" },
-        { "label": "Facebook views from followers", "value": "0%" },
-        { "label": "Facebook engagement from non-followers", "value": "100%" }
+        {
+          "label": "Instagram views from non-followers",
+          "value": "100%"
+        },
+        {
+          "label": "Instagram views from followers",
+          "value": "0%"
+        },
+        {
+          "label": "Facebook views from non-followers",
+          "value": "100%"
+        },
+        {
+          "label": "Facebook views from followers",
+          "value": "0%"
+        },
+        {
+          "label": "Facebook engagement from non-followers",
+          "value": "100%"
+        }
       ]
     },
     {
       "title": "How people arrive",
       "rows": [
-        { "label": "YouTube suggested videos", "value": "90%" },
-        { "label": "YouTube browse features", "value": "10%" },
-        { "label": "YouTube direct or unknown", "value": "0%" },
-        { "label": "Facebook views from Reels", "value": "98.3%" },
-        { "label": "Facebook views from Other", "value": "1.6%" },
-        { "label": "Facebook views from Feed", "value": "0.1%" }
+        {
+          "label": "YouTube suggested videos",
+          "value": "90%"
+        },
+        {
+          "label": "YouTube browse features",
+          "value": "10%"
+        },
+        {
+          "label": "YouTube direct or unknown",
+          "value": "0%"
+        },
+        {
+          "label": "Facebook views from Reels",
+          "value": "100%"
+        },
+        {
+          "label": "Facebook views from Other",
+          "value": "0%"
+        },
+        {
+          "label": "Facebook views from Feed",
+          "value": "0%"
+        }
       ]
     },
     {
       "title": "Engagement mix",
       "rows": [
-        { "label": "YouTube comments", "value": "10" },
-        { "label": "Instagram interactions", "value": "45" },
-        { "label": "Instagram accounts engaged", "value": "33" },
-        { "label": "Instagram profile visits", "value": "4" },
-        { "label": "Facebook reactions", "value": "4" },
-        { "label": "Facebook comments", "value": "11" },
-        { "label": "Facebook shares", "value": "0" },
-        { "label": "Facebook reactions share of engagement", "value": "26.7%" },
-        { "label": "Facebook comments share of engagement", "value": "73.3%" }
+        {
+          "label": "YouTube comments",
+          "value": "10"
+        },
+        {
+          "label": "Instagram interactions",
+          "value": "45"
+        },
+        {
+          "label": "Instagram accounts engaged",
+          "value": "33"
+        },
+        {
+          "label": "Instagram profile visits",
+          "value": "4"
+        },
+        {
+          "label": "Facebook reactions",
+          "value": "4"
+        },
+        {
+          "label": "Facebook comments",
+          "value": "11"
+        },
+        {
+          "label": "Facebook shares",
+          "value": "0"
+        },
+        {
+          "label": "Facebook reactions share of engagement",
+          "value": "26.7%"
+        },
+        {
+          "label": "Facebook comments share of engagement",
+          "value": "73.3%"
+        }
       ]
     }
   ],
@@ -68,15 +182,46 @@
       "handle": "@Pixelupsy",
       "url": "https://www.youtube.com/@Pixelupsy",
       "stats": [
-        { "label": "Subscribers", "value": "0" },
-        { "label": "Views on published videos", "value": "1,210" },
-        { "label": "Views, last 28 days", "value": "1.0K" },
-        { "label": "Views, last 48 hours", "value": "473" },
-        { "label": "Watch time, last 28 days", "value": "1.2 hours" },
-        { "label": "Monthly audience", "value": "172" },
-        { "label": "Shorts", "value": "17" },
-        { "label": "Full videos", "value": "3" },
-        { "label": "Comments", "value": "10" }
+        {
+          "label": "Subscribers",
+          "value": "1"
+        },
+        {
+          "label": "Views on published videos",
+          "value": "1,422"
+        },
+        {
+          "label": "Videos listed",
+          "value": "22"
+        },
+        {
+          "label": "Shorts",
+          "value": "19"
+        },
+        {
+          "label": "Full videos",
+          "value": "3"
+        },
+        {
+          "label": "Views, last 28 days",
+          "value": "1.0K"
+        },
+        {
+          "label": "Views, last 48 hours",
+          "value": "727"
+        },
+        {
+          "label": "Watch time, last 28 days",
+          "value": "1.2 hours"
+        },
+        {
+          "label": "Monthly audience",
+          "value": "172"
+        },
+        {
+          "label": "Comments",
+          "value": "10"
+        }
       ]
     },
     {
@@ -85,15 +230,42 @@
       "handle": "@pixel.upsy",
       "url": "https://www.instagram.com/pixel.upsy/",
       "stats": [
-        { "label": "Followers", "value": "1" },
-        { "label": "Following", "value": "0" },
-        { "label": "Posts", "value": "16" },
-        { "label": "Views, last 30 days", "value": "974" },
-        { "label": "Viewers, last 30 days", "value": "846" },
-        { "label": "Interactions, last 30 days", "value": "45" },
-        { "label": "Accounts engaged", "value": "33" },
-        { "label": "Profile visits", "value": "4" },
-        { "label": "Views from Reels", "value": "100%" }
+        {
+          "label": "Followers",
+          "value": "1"
+        },
+        {
+          "label": "Following",
+          "value": "0"
+        },
+        {
+          "label": "Posts",
+          "value": "16"
+        },
+        {
+          "label": "Views, last 30 days",
+          "value": "974"
+        },
+        {
+          "label": "Viewers, last 30 days",
+          "value": "846"
+        },
+        {
+          "label": "Interactions, last 30 days",
+          "value": "45"
+        },
+        {
+          "label": "Accounts engaged",
+          "value": "33"
+        },
+        {
+          "label": "Profile visits",
+          "value": "4"
+        },
+        {
+          "label": "Views from Reels",
+          "value": "100%"
+        }
       ]
     },
     {
@@ -102,52 +274,330 @@
       "handle": "Pixelupsy",
       "url": "https://www.facebook.com/profile.php?id=61597327864786",
       "stats": [
-        { "label": "Followers", "value": "0" },
-        { "label": "Following", "value": "0" },
-        { "label": "Publishing activity, 30 days", "value": "25" },
-        { "label": "Views, last 30 days", "value": "761" },
-        { "label": "3-second views", "value": "119" },
-        { "label": "1-minute views", "value": "0" },
-        { "label": "Watch time", "value": "30 min 1 sec" },
-        { "label": "Page visits", "value": "3" },
-        { "label": "Engagement", "value": "16" },
-        { "label": "Reactions", "value": "4" },
-        { "label": "Comments", "value": "11" },
-        { "label": "Shares", "value": "0" }
+        {
+          "label": "Followers",
+          "value": "0"
+        },
+        {
+          "label": "Following",
+          "value": "0"
+        },
+        {
+          "label": "Publishing activity, 30 days",
+          "value": "25"
+        },
+        {
+          "label": "Views, last 30 days",
+          "value": "761"
+        },
+        {
+          "label": "3-second views",
+          "value": "119"
+        },
+        {
+          "label": "1-minute views",
+          "value": "0"
+        },
+        {
+          "label": "Watch time",
+          "value": "30 min 1 sec"
+        },
+        {
+          "label": "Page visits",
+          "value": "3"
+        },
+        {
+          "label": "Engagement",
+          "value": "16"
+        },
+        {
+          "label": "Reactions",
+          "value": "4"
+        },
+        {
+          "label": "Comments",
+          "value": "11"
+        },
+        {
+          "label": "Shares",
+          "value": "0"
+        }
       ]
     }
   ],
   "youtube": [
-    { "title": "Mango Shake vs Ganna Juice", "kind": "Short", "views": 621, "comments": 1 },
-    { "title": "She said just friends", "kind": "Short", "views": 175, "comments": 1 },
-    { "title": "Sheher mein hoon main tere", "kind": "Short", "views": 137, "comments": 1 },
-    { "title": "All bacteria stacked = 10 billion light-years", "kind": "Short", "views": 87, "comments": 0 },
-    { "title": "He melted the moon into earrings, yun hi", "kind": "Short", "views": 69, "comments": 1 },
-    { "title": "Newborns see some colour, esp. red", "kind": "Short", "views": 51, "comments": 0 },
-    { "title": "Gita gyan 1, karma", "kind": "Short", "views": 21, "comments": 1 },
-    { "title": "Tie cuts brain blood flow 7.5%", "kind": "Short", "views": 17, "comments": 0 },
-    { "title": "A dark lamp. Then it shines.", "kind": "Short", "views": 12, "comments": 1 },
-    { "title": "Bewajah full song", "kind": "Video", "views": 6, "comments": 0 },
-    { "title": "Jab Zid Pe Aa Gayi Parvati full song", "kind": "Video", "views": 5, "comments": 0 },
-    { "title": "Bewajah short", "kind": "Short", "views": 5, "comments": 1 },
-    { "title": "Three Little Pigs", "kind": "Short", "views": 2, "comments": 0 },
-    { "title": "Bholenath short", "kind": "Short", "views": 2, "comments": 1 },
-    { "title": "Aries weekly horoscope", "kind": "Short", "views": 0, "comments": 0 },
-    { "title": "Draupadi ka prashn", "kind": "Short", "views": 0, "comments": 0 },
-    { "title": "The Lion and the Mouse", "kind": "Short", "views": 0, "comments": 0 },
-    { "title": "The empty pond bloomed", "kind": "Short", "views": 0, "comments": 1 },
-    { "title": "Hanuman naam kaise pada", "kind": "Short", "views": 0, "comments": 1 },
-    { "title": "Rangrez Mere full song", "kind": "Video", "views": 0, "comments": 0 }
+    {
+      "title": "Mango Shake vs Ganna Juice 🥭😎 Thanda Thanda Mango Shake | Bhuvan Bam #shorts",
+      "kind": "Short",
+      "views": 625
+    },
+    {
+      "title": "She said \"just friends\"… he found happiness in her no 🤍 #shorts",
+      "kind": "Short",
+      "views": 175
+    },
+    {
+      "title": "\"Sheher mein hoon main tere\" 💌 drawn on paper #shorts",
+      "kind": "Short",
+      "views": 137
+    },
+    {
+      "title": "Aries weekly horoscope #shorts",
+      "kind": "Short",
+      "views": 134
+    },
+    {
+      "title": "All bacteria stacked = 10 billion light-years #shorts",
+      "kind": "Short",
+      "views": 87
+    },
+    {
+      "title": "He melted the moon into earrings… \"yun hi\" 🌙 #shorts",
+      "kind": "Short",
+      "views": 69
+    },
+    {
+      "title": "Taurus weekly horoscope #shorts",
+      "kind": "Short",
+      "views": 55
+    },
+    {
+      "title": "Newborns see some colour, esp. red #shorts",
+      "kind": "Short",
+      "views": 51
+    },
+    {
+      "title": "कर्म करो, फल की चिंता मत करो | आज का गीता ज्ञान #1 #shorts",
+      "kind": "Short",
+      "views": 21
+    },
+    {
+      "title": "Tie cuts brain blood flow 7.5% #shorts",
+      "kind": "Short",
+      "views": 17
+    },
+    {
+      "title": "Draupadi ka prashn 🪷 #shorts",
+      "kind": "Short",
+      "views": 16
+    },
+    {
+      "title": "A dark lamp. Then it shines. #shorts",
+      "kind": "Short",
+      "views": 12
+    },
+    {
+      "title": "Bewajah (Full Song) | KhoslaRaghu",
+      "kind": "Video",
+      "views": 6
+    },
+    {
+      "title": "Jab Zid Pe Aa Gayi Parvati | Cute Shiv Parvati Animation (Full Song) 🔱",
+      "kind": "Video",
+      "views": 5
+    },
+    {
+      "title": "She takes the long way… past his door 🙈 Bewajah #shorts",
+      "kind": "Short",
+      "views": 5
+    },
+    {
+      "title": "Cancer weekly horoscope #shorts",
+      "kind": "Short",
+      "views": 3
+    },
+    {
+      "title": "Ganga on his head, a snake round his neck… Bholenath 🔱 #shorts",
+      "kind": "Short",
+      "views": 2
+    },
+    {
+      "title": "The Three Little Pigs 🐷🐺 Bedtime Story for Kids in English #shorts",
+      "kind": "Short",
+      "views": 2
+    },
+    {
+      "title": "Empty first. Then it bloomed. #shorts",
+      "kind": "Short",
+      "views": 0
+    },
+    {
+      "title": "Rangrez Mere (Full Song) | Tanu Weds Manu",
+      "kind": "Video",
+      "views": 0
+    },
+    {
+      "title": "The Lion and the Mouse | Kids story #shorts",
+      "kind": "Short",
+      "views": 0
+    },
+    {
+      "title": "हनुमान नाम कैसे पड़ा? | Hanuman Facts #1 #shorts",
+      "kind": "Short",
+      "views": 0
+    }
   ],
   "facebookPosts": [
-    { "when": "13 Dec, 12:32 pm", "views": 227, "engagement": 2 },
-    { "when": "12 Dec, 4:00 am", "views": 215, "engagement": 3 },
-    { "when": "12 Dec, 5:00 am", "views": 206, "engagement": 2 },
-    { "when": "12 Dec, 2:01 am", "views": 132, "engagement": 2 },
-    { "when": "12 Dec, 8:00 am", "views": 39, "engagement": 1 },
-    { "when": "11 Dec, 7:33 pm", "views": 21, "engagement": 1 },
-    { "when": "11 Dec, 11:11 am", "views": 7, "engagement": 1 },
-    { "when": "11 Dec, 1:11 pm", "views": 0, "engagement": 1 }
+    {
+      "when": "13 Dec, 12:32 pm",
+      "views": 231,
+      "engagement": 2
+    },
+    {
+      "when": "12 Dec, 8:00 am",
+      "views": 39,
+      "engagement": 1
+    },
+    {
+      "when": "12 Dec, 5:00 am",
+      "views": 206,
+      "engagement": 2
+    },
+    {
+      "when": "12 Dec, 4:00 am",
+      "views": 215,
+      "engagement": 3
+    },
+    {
+      "when": "12 Dec, 2:01 am",
+      "views": 132,
+      "engagement": 2
+    },
+    {
+      "when": "11 Dec, 7:33 pm",
+      "views": 21,
+      "engagement": 1
+    },
+    {
+      "when": "11 Dec, 11:11 am",
+      "views": 7,
+      "engagement": 1
+    },
+    {
+      "when": "11 Dec, 1:11 pm",
+      "views": 0,
+      "engagement": 1
+    }
   ],
-  "instagramTopViews": [195, 147, 145, 126, 117]
+  "instagramTopViews": [
+    195,
+    147,
+    145,
+    126,
+    117
+  ],
+  "sources": {
+    "instagram": {
+      "readAt": "2026-12-13T22:19:50+05:30",
+      "method": "signed-in dashboard",
+      "followers": 1,
+      "following": 0,
+      "posts": 16,
+      "views30": 974,
+      "viewers30": 846,
+      "interactions30": 45,
+      "accountsEngaged": 33,
+      "profileVisits": 4,
+      "reelShare": "100%",
+      "nonFollowerViews": "100%",
+      "topViews": [
+        195,
+        147,
+        145,
+        126,
+        117
+      ]
+    },
+    "facebook": {
+      "readAt": "2026-12-13T22:19:50+05:30",
+      "method": "signed-in dashboard",
+      "followers": 0,
+      "following": 0,
+      "publishing30": 25,
+      "views30": 761,
+      "views3s": 119,
+      "views1m": 0,
+      "watch": "30 min 1 sec",
+      "visits": 3,
+      "engagement": 16,
+      "reactions": 4,
+      "comments": 11,
+      "shares": 0,
+      "nonFollowerViews": "100%",
+      "nonFollowerEngagement": "100%",
+      "reels": "100%",
+      "other": "0%",
+      "feed": "0%",
+      "posts": [
+        {
+          "when": "13 Dec, 12:32 pm",
+          "views": 231,
+          "engagement": 2
+        },
+        {
+          "when": "12 Dec, 8:00 am",
+          "views": 39,
+          "engagement": 1
+        },
+        {
+          "when": "12 Dec, 5:00 am",
+          "views": 206,
+          "engagement": 2
+        },
+        {
+          "when": "12 Dec, 4:00 am",
+          "views": 215,
+          "engagement": 3
+        },
+        {
+          "when": "12 Dec, 2:01 am",
+          "views": 132,
+          "engagement": 2
+        },
+        {
+          "when": "11 Dec, 7:33 pm",
+          "views": 21,
+          "engagement": 1
+        },
+        {
+          "when": "11 Dec, 11:11 am",
+          "views": 7,
+          "engagement": 1
+        },
+        {
+          "when": "11 Dec, 1:11 pm",
+          "views": 0,
+          "engagement": 1
+        }
+      ]
+    },
+    "youtubeStudio": {
+      "readAt": "2026-12-13T22:19:50+05:30",
+      "method": "YouTube Studio overview",
+      "views28": "1.0K",
+      "views28Range": "15 Nov 2026 – 12 Dec 2026",
+      "views48": "727",
+      "watch": "1.2 hours",
+      "monthlyAudience": "172",
+      "comments": 10,
+      "newViewers": "99%",
+      "casual": "0%",
+      "regular": "0%",
+      "suggested": "90%",
+      "browse": "10%",
+      "direct": "0%",
+      "topDemo": "Male, 25–34",
+      "subscribers": 1
+    },
+    "youtube": {
+      "updatedAt": "2026-12-13T22:19:50+05:30",
+      "method": "public channel",
+      "subscribers": 1,
+      "subscribersShown": true,
+      "listed": 22,
+      "shorts": 19,
+      "fullVideos": 3,
+      "views": 1422
+    }
+  }
 }

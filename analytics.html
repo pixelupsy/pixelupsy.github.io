@@ -93,9 +93,14 @@
           if (link) link.href = platform.url;
           document.getElementById("cards").append(node);
         });
+        var showComments = (data.youtube || []).some(function (row) { return row.comments != null && row.comments !== ""; });
         document.getElementById("youtube").append(table(
-          ["Video", "Kind", "Views", "Comments"],
-          (data.youtube || []).map(function (row) { return [row.title, row.kind, String(row.views), String(row.comments)]; })
+          showComments ? ["Video", "Kind", "Views", "Comments"] : ["Video", "Kind", "Views"],
+          (data.youtube || []).map(function (row) {
+            var cells = [row.title, row.kind, Number(row.views).toLocaleString("en-IN")];
+            if (showComments) cells.push(String(row.comments));
+            return cells;
+          })
         ));
         document.getElementById("facebook").append(table(
           ["When", "Views", "Engagement"],
@@ -103,7 +108,7 @@
         ));
         var ig = document.createElement("p");
         ig.className = "note";
-        ig.textContent = "Instagram’s top reels by views, last 30 days, without titles on the dashboard: " + (data.instagramTopViews || []).join(", ") + ".";
+        ig.textContent = data.instagramNote || ("Instagram’s top reels by views, last 30 days, without titles on the dashboard: " + (data.instagramTopViews || []).join(", ") + ".");
         document.getElementById("facebook").after(ig);
       }
 
