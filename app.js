@@ -453,7 +453,11 @@
     inquire.href = mailHref(data.email);
     inquire.append(icon("mail"));
     inquire.append(document.createTextNode("Collaborations & Inquiries"));
-    actions.append(share, inquire);
+    var stats = el("a", "inquire");
+    stats.href = "analytics.html";
+    stats.append(icon("link"));
+    stats.append(document.createTextNode("Public analytics"));
+    actions.append(share, stats, inquire);
 
     var footer = el("footer", "site-footer");
     var mail = el("a", "footer-mail");
