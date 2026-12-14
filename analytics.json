@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-14T14:08:15+05:30",
-  "note": "YouTube’s public video list is fetched every 6 hours (public channel, 14 Dec, 2:08 pm). This run found 24 videos and 2,327 views on them. Instagram’s 30-day dashboard was checked at 13 Dec, 10:19 pm. Facebook’s view totals were read at 13 Dec, 10:19 pm. YouTube Studio’s 28-day views, 48-hour views (727), watch time, and audience were read at 13 Dec, 10:19 pm. Watch time and the Instagram and Facebook 30-day views are not on a public page, so a signed-in token would be required to refresh those on the schedule. None is stored in this public site. A view is not the same thing on each app, and the same film can be listed more than once. Earnings are not shown.",
+  "asOf": "2026-12-14T19:35:09+05:30",
+  "note": "YouTube’s public video list is fetched every 6 hours (public channel, 14 Dec, 7:35 pm). This run found 24 videos and 2,470 views on them. Instagram’s 30-day dashboard was checked at 13 Dec, 10:19 pm. Facebook’s view totals were read at 13 Dec, 10:19 pm. YouTube Studio’s 28-day views, 48-hour views (727), watch time, and audience were read at 13 Dec, 10:19 pm. Watch time and the Instagram and Facebook 30-day views are not on a public page, so a signed-in token would be required to refresh those on the schedule. None is stored in this public site. A view is not the same thing on each app, and the same film can be listed more than once. Earnings are not shown.",
   "instagramNote": "Instagram’s top reels by views, last 30 days, read 13 Dec, 10:19 pm from the signed-in dashboard. The dashboard did not show titles: 195, 147, 145, 126, 117.",
   "totals": [
     {
@@ -10,8 +10,8 @@
     },
     {
       "label": "Views",
-      "value": "4,062",
-      "detail": "YouTube 2,327 on 24 public videos + Instagram 974 (30 days, 13 Dec, 10:19 pm) + Facebook 761 (30 days, 13 Dec, 10:19 pm)"
+      "value": "4,205",
+      "detail": "YouTube 2,470 on 24 public videos + Instagram 974 (30 days, 13 Dec, 10:19 pm) + Facebook 761 (30 days, 13 Dec, 10:19 pm)"
     },
     {
       "label": "Interactions",
@@ -188,7 +188,7 @@
         },
         {
           "label": "Views on published videos",
-          "value": "2,327"
+          "value": "2,470"
         },
         {
           "label": "Videos listed",
@@ -329,22 +329,22 @@
     {
       "title": "Mango Shake vs Ganna Juice 🥭😎 Thanda Thanda Mango Shake | Bhuvan Bam #shorts",
       "kind": "Short",
-      "views": 634
+      "views": 637
     },
     {
       "title": "Aries weekly horoscope #shorts",
       "kind": "Short",
-      "views": 530
+      "views": 634
     },
     {
       "title": "Taurus weekly horoscope #shorts",
       "kind": "Short",
-      "views": 243
+      "views": 254
     },
     {
       "title": "Leo weekly horoscope #shorts",
       "kind": "Short",
-      "views": 223
+      "views": 239
     },
     {
       "title": "She said \"just friends\"… he found happiness in her no 🤍 #shorts",
@@ -379,12 +379,12 @@
     {
       "title": "Gemini weekly horoscope #shorts",
       "kind": "Short",
-      "views": 34
+      "views": 38
     },
     {
       "title": "Tie cuts brain blood flow 7.5% #shorts",
       "kind": "Short",
-      "views": 22
+      "views": 23
     },
     {
       "title": "कर्म करो, फल की चिंता मत करो | आज का गीता ज्ञान #1 #shorts",
@@ -394,7 +394,7 @@
     {
       "title": "Cancer weekly horoscope #shorts",
       "kind": "Short",
-      "views": 12
+      "views": 13
     },
     {
       "title": "A dark lamp. Then it shines. #shorts",
@@ -404,7 +404,12 @@
     {
       "title": "Bewajah (Full Song) | KhoslaRaghu",
       "kind": "Video",
-      "views": 9
+      "views": 10
+    },
+    {
+      "title": "Rangrez Mere (Full Song) | Tanu Weds Manu",
+      "kind": "Video",
+      "views": 6
     },
     {
       "title": "Jab Zid Pe Aa Gayi Parvati | Cute Shiv Parvati Animation (Full Song) 🔱",
@@ -415,11 +420,6 @@
       "title": "She takes the long way… past his door 🙈 Bewajah #shorts",
       "kind": "Short",
       "views": 5
-    },
-    {
-      "title": "Rangrez Mere (Full Song) | Tanu Weds Manu",
-      "kind": "Video",
-      "views": 4
     },
     {
       "title": "Ganga on his head, a snake round his neck… Bholenath 🔱 #shorts",
@@ -600,14 +600,14 @@
       "subscribers": 1
     },
     "youtube": {
-      "updatedAt": "2026-12-14T14:08:15+05:30",
+      "updatedAt": "2026-12-14T19:35:09+05:30",
       "method": "public channel",
       "subscribers": 3,
       "subscribersShown": true,
       "listed": 24,
       "shorts": 21,
       "fullVideos": 3,
-      "views": 2327
+      "views": 2470
     }
   }
 }
