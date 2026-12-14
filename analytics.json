@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-14T19:35:09+05:30",
-  "note": "YouTube’s public video list is fetched every 6 hours (public channel, 14 Dec, 7:35 pm). This run found 24 videos and 2,470 views on them. Instagram’s 30-day dashboard was checked at 13 Dec, 10:19 pm. Facebook’s view totals were read at 13 Dec, 10:19 pm. YouTube Studio’s 28-day views, 48-hour views (727), watch time, and audience were read at 13 Dec, 10:19 pm. Watch time and the Instagram and Facebook 30-day views are not on a public page, so a signed-in token would be required to refresh those on the schedule. None is stored in this public site. A view is not the same thing on each app, and the same film can be listed more than once. Earnings are not shown.",
+  "asOf": "2026-12-15T01:07:49+05:30",
+  "note": "YouTube’s public video list is fetched every 6 hours (public channel, 15 Dec, 1:07 am). This run found 34 videos and 2,892 views on them. Instagram’s 30-day dashboard was checked at 13 Dec, 10:19 pm. Facebook’s view totals were read at 13 Dec, 10:19 pm. YouTube Studio’s 28-day views, 48-hour views (727), watch time, and audience were read at 13 Dec, 10:19 pm. Watch time and the Instagram and Facebook 30-day views are not on a public page, so a signed-in token would be required to refresh those on the schedule. None is stored in this public site. A view is not the same thing on each app, and the same film can be listed more than once. Earnings are not shown.",
   "instagramNote": "Instagram’s top reels by views, last 30 days, read 13 Dec, 10:19 pm from the signed-in dashboard. The dashboard did not show titles: 195, 147, 145, 126, 117.",
   "totals": [
     {
@@ -10,8 +10,8 @@
     },
     {
       "label": "Views",
-      "value": "4,205",
-      "detail": "YouTube 2,470 on 24 public videos + Instagram 974 (30 days, 13 Dec, 10:19 pm) + Facebook 761 (30 days, 13 Dec, 10:19 pm)"
+      "value": "4,627",
+      "detail": "YouTube 2,892 on 34 public videos + Instagram 974 (30 days, 13 Dec, 10:19 pm) + Facebook 761 (30 days, 13 Dec, 10:19 pm)"
     },
     {
       "label": "Interactions",
@@ -20,8 +20,8 @@
     },
     {
       "label": "Listings",
-      "value": "65",
-      "detail": "YouTube 24 + Instagram 16 posts + Facebook publishing activity 25"
+      "value": "75",
+      "detail": "YouTube 34 + Instagram 16 posts + Facebook publishing activity 25"
     },
     {
       "label": "Watch time",
@@ -188,15 +188,15 @@
         },
         {
           "label": "Views on published videos",
-          "value": "2,470"
+          "value": "2,892"
         },
         {
           "label": "Videos listed",
-          "value": "24"
+          "value": "34"
         },
         {
           "label": "Shorts",
-          "value": "21"
+          "value": "31"
         },
         {
           "label": "Full videos",
@@ -327,24 +327,24 @@
   ],
   "youtube": [
     {
-      "title": "Mango Shake vs Ganna Juice 🥭😎 Thanda Thanda Mango Shake | Bhuvan Bam #shorts",
-      "kind": "Short",
-      "views": 637
-    },
-    {
       "title": "Aries weekly horoscope #shorts",
       "kind": "Short",
-      "views": 634
+      "views": 678
+    },
+    {
+      "title": "Mango Shake vs Ganna Juice 🥭😎 Thanda Thanda Mango Shake | Bhuvan Bam #shorts",
+      "kind": "Short",
+      "views": 638
     },
     {
       "title": "Taurus weekly horoscope #shorts",
       "kind": "Short",
-      "views": 254
+      "views": 262
     },
     {
       "title": "Leo weekly horoscope #shorts",
       "kind": "Short",
-      "views": 239
+      "views": 248
     },
     {
       "title": "She said \"just friends\"… he found happiness in her no 🤍 #shorts",
@@ -354,12 +354,12 @@
     {
       "title": "\"Sheher mein hoon main tere\" 💌 drawn on paper #shorts",
       "kind": "Short",
-      "views": 137
+      "views": 140
     },
     {
       "title": "All bacteria stacked = 10 billion light-years #shorts",
       "kind": "Short",
-      "views": 87
+      "views": 86
     },
     {
       "title": "He melted the moon into earrings… \"yun hi\" 🌙 #shorts",
@@ -367,24 +367,59 @@
       "views": 69
     },
     {
+      "title": "Oldest cat Creme Puff 38 yrs #shorts",
+      "kind": "Short",
+      "views": 68
+    },
+    {
       "title": "Newborns see some colour, esp. red #shorts",
       "kind": "Short",
-      "views": 61
+      "views": 64
+    },
+    {
+      "title": "Body's raw ingredients cost £116k #shorts",
+      "kind": "Short",
+      "views": 58
+    },
+    {
+      "title": "Aquarius weekly horoscope #shorts",
+      "kind": "Short",
+      "views": 48
+    },
+    {
+      "title": "Hippopotomonstrosesquippedaliophobia #shorts",
+      "kind": "Short",
+      "views": 47
     },
     {
       "title": "Draupadi ka prashn 🪷 #shorts",
       "kind": "Short",
-      "views": 41
+      "views": 43
+    },
+    {
+      "title": "Oldest dog Bluey 29.5 yrs #shorts",
+      "kind": "Short",
+      "views": 43
     },
     {
       "title": "Gemini weekly horoscope #shorts",
       "kind": "Short",
-      "views": 38
+      "views": 39
+    },
+    {
+      "title": "Pisces weekly horoscope #shorts",
+      "kind": "Short",
+      "views": 28
+    },
+    {
+      "title": "Scorpio weekly horoscope #shorts",
+      "kind": "Short",
+      "views": 24
     },
     {
       "title": "Tie cuts brain blood flow 7.5% #shorts",
       "kind": "Short",
-      "views": 23
+      "views": 24
     },
     {
       "title": "कर्म करो, फल की चिंता मत करो | आज का गीता ज्ञान #1 #shorts",
@@ -392,9 +427,19 @@
       "views": 21
     },
     {
+      "title": "Virgo weekly horoscope #shorts",
+      "kind": "Short",
+      "views": 19
+    },
+    {
       "title": "Cancer weekly horoscope #shorts",
       "kind": "Short",
-      "views": 13
+      "views": 16
+    },
+    {
+      "title": "Sagittarius weekly horoscope #shorts",
+      "kind": "Short",
+      "views": 14
     },
     {
       "title": "A dark lamp. Then it shines. #shorts",
@@ -404,7 +449,7 @@
     {
       "title": "Bewajah (Full Song) | KhoslaRaghu",
       "kind": "Video",
-      "views": 10
+      "views": 9
     },
     {
       "title": "Rangrez Mere (Full Song) | Tanu Weds Manu",
@@ -438,6 +483,11 @@
     },
     {
       "title": "The Lion and the Mouse | Kids story #shorts",
+      "kind": "Short",
+      "views": 0
+    },
+    {
+      "title": "The Tortoise and the Hare | Kids story #shorts",
       "kind": "Short",
       "views": 0
     },
@@ -600,14 +650,14 @@
       "subscribers": 1
     },
     "youtube": {
-      "updatedAt": "2026-12-14T19:35:09+05:30",
+      "updatedAt": "2026-12-15T01:07:49+05:30",
       "method": "public channel",
       "subscribers": 3,
       "subscribersShown": true,
-      "listed": 24,
-      "shorts": 21,
+      "listed": 34,
+      "shorts": 31,
       "fullVideos": 3,
-      "views": 2470
+      "views": 2892
     }
   }
 }
