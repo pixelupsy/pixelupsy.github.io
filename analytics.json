@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-15T01:07:49+05:30",
-  "note": "YouTube’s public video list is fetched every 6 hours (public channel, 15 Dec, 1:07 am). This run found 34 videos and 2,892 views on them. Instagram’s 30-day dashboard was checked at 13 Dec, 10:19 pm. Facebook’s view totals were read at 13 Dec, 10:19 pm. YouTube Studio’s 28-day views, 48-hour views (727), watch time, and audience were read at 13 Dec, 10:19 pm. Watch time and the Instagram and Facebook 30-day views are not on a public page, so a signed-in token would be required to refresh those on the schedule. None is stored in this public site. A view is not the same thing on each app, and the same film can be listed more than once. Earnings are not shown.",
+  "asOf": "2026-12-15T07:23:54+05:30",
+  "note": "YouTube’s public video list is fetched every 6 hours (public channel, 15 Dec, 7:23 am). This run found 34 videos and 3,000 views on them. Instagram’s 30-day dashboard was checked at 13 Dec, 10:19 pm. Facebook’s view totals were read at 13 Dec, 10:19 pm. YouTube Studio’s 28-day views, 48-hour views (727), watch time, and audience were read at 13 Dec, 10:19 pm. Watch time and the Instagram and Facebook 30-day views are not on a public page, so a signed-in token would be required to refresh those on the schedule. None is stored in this public site. A view is not the same thing on each app, and the same film can be listed more than once. Earnings are not shown.",
   "instagramNote": "Instagram’s top reels by views, last 30 days, read 13 Dec, 10:19 pm from the signed-in dashboard. The dashboard did not show titles: 195, 147, 145, 126, 117.",
   "totals": [
     {
@@ -10,8 +10,8 @@
     },
     {
       "label": "Views",
-      "value": "4,627",
-      "detail": "YouTube 2,892 on 34 public videos + Instagram 974 (30 days, 13 Dec, 10:19 pm) + Facebook 761 (30 days, 13 Dec, 10:19 pm)"
+      "value": "4,735",
+      "detail": "YouTube 3,000 on 34 public videos + Instagram 974 (30 days, 13 Dec, 10:19 pm) + Facebook 761 (30 days, 13 Dec, 10:19 pm)"
     },
     {
       "label": "Interactions",
@@ -188,7 +188,7 @@
         },
         {
           "label": "Views on published videos",
-          "value": "2,892"
+          "value": "3,000"
         },
         {
           "label": "Videos listed",
@@ -329,7 +329,7 @@
     {
       "title": "Aries weekly horoscope #shorts",
       "kind": "Short",
-      "views": 678
+      "views": 691
     },
     {
       "title": "Mango Shake vs Ganna Juice 🥭😎 Thanda Thanda Mango Shake | Bhuvan Bam #shorts",
@@ -339,12 +339,12 @@
     {
       "title": "Taurus weekly horoscope #shorts",
       "kind": "Short",
-      "views": 262
+      "views": 266
     },
     {
       "title": "Leo weekly horoscope #shorts",
       "kind": "Short",
-      "views": 248
+      "views": 253
     },
     {
       "title": "She said \"just friends\"… he found happiness in her no 🤍 #shorts",
@@ -354,7 +354,7 @@
     {
       "title": "\"Sheher mein hoon main tere\" 💌 drawn on paper #shorts",
       "kind": "Short",
-      "views": 140
+      "views": 141
     },
     {
       "title": "All bacteria stacked = 10 billion light-years #shorts",
@@ -374,7 +374,12 @@
     {
       "title": "Newborns see some colour, esp. red #shorts",
       "kind": "Short",
-      "views": 64
+      "views": 66
+    },
+    {
+      "title": "Aquarius weekly horoscope #shorts",
+      "kind": "Short",
+      "views": 62
     },
     {
       "title": "Body's raw ingredients cost £116k #shorts",
@@ -382,14 +387,19 @@
       "views": 58
     },
     {
-      "title": "Aquarius weekly horoscope #shorts",
-      "kind": "Short",
-      "views": 48
-    },
-    {
       "title": "Hippopotomonstrosesquippedaliophobia #shorts",
       "kind": "Short",
-      "views": 47
+      "views": 55
+    },
+    {
+      "title": "Oldest dog Bluey 29.5 yrs #shorts",
+      "kind": "Short",
+      "views": 52
+    },
+    {
+      "title": "Pisces weekly horoscope #shorts",
+      "kind": "Short",
+      "views": 46
     },
     {
       "title": "Draupadi ka prashn 🪷 #shorts",
@@ -397,24 +407,19 @@
       "views": 43
     },
     {
-      "title": "Oldest dog Bluey 29.5 yrs #shorts",
-      "kind": "Short",
-      "views": 43
-    },
-    {
       "title": "Gemini weekly horoscope #shorts",
       "kind": "Short",
-      "views": 39
-    },
-    {
-      "title": "Pisces weekly horoscope #shorts",
-      "kind": "Short",
-      "views": 28
+      "views": 40
     },
     {
       "title": "Scorpio weekly horoscope #shorts",
       "kind": "Short",
-      "views": 24
+      "views": 37
+    },
+    {
+      "title": "Virgo weekly horoscope #shorts",
+      "kind": "Short",
+      "views": 33
     },
     {
       "title": "Tie cuts brain blood flow 7.5% #shorts",
@@ -427,19 +432,14 @@
       "views": 21
     },
     {
-      "title": "Virgo weekly horoscope #shorts",
+      "title": "Sagittarius weekly horoscope #shorts",
       "kind": "Short",
-      "views": 19
+      "views": 20
     },
     {
       "title": "Cancer weekly horoscope #shorts",
       "kind": "Short",
       "views": 16
-    },
-    {
-      "title": "Sagittarius weekly horoscope #shorts",
-      "kind": "Short",
-      "views": 14
     },
     {
       "title": "A dark lamp. Then it shines. #shorts",
@@ -650,14 +650,14 @@
       "subscribers": 1
     },
     "youtube": {
-      "updatedAt": "2026-12-15T01:07:49+05:30",
+      "updatedAt": "2026-12-15T07:23:54+05:30",
       "method": "public channel",
       "subscribers": 3,
       "subscribersShown": true,
       "listed": 34,
       "shorts": 31,
       "fullVideos": 3,
-      "views": 2892
+      "views": 3000
     }
   }
 }
