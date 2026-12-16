@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-16T12:39:55+05:30",
-  "note": "YouTube’s public video list is fetched every 6 hours (public channel, 16 Dec, 12:39 pm). This run found 43 videos and 3,191 views on them. Instagram’s 30-day dashboard was checked at 13 Dec, 10:19 pm. Facebook’s view totals were read at 13 Dec, 10:19 pm. YouTube Studio’s 28-day views, 48-hour views (727), watch time, and audience were read at 13 Dec, 10:19 pm. Watch time and the Instagram and Facebook 30-day views are not on a public page, so a signed-in token would be required to refresh those on the schedule. None is stored in this public site. A view is not the same thing on each app, and the same film can be listed more than once. Earnings are not shown.",
+  "asOf": "2026-12-16T18:37:20+05:30",
+  "note": "YouTube’s public video list is fetched every 6 hours (public channel, 16 Dec, 6:37 pm). This run found 43 videos and 3,218 views on them. Instagram’s 30-day dashboard was checked at 13 Dec, 10:19 pm. Facebook’s view totals were read at 13 Dec, 10:19 pm. YouTube Studio’s 28-day views, 48-hour views (727), watch time, and audience were read at 13 Dec, 10:19 pm. Watch time and the Instagram and Facebook 30-day views are not on a public page, so a signed-in token would be required to refresh those on the schedule. None is stored in this public site. A view is not the same thing on each app, and the same film can be listed more than once. Earnings are not shown.",
   "instagramNote": "Instagram’s top reels by views, last 30 days, read 13 Dec, 10:19 pm from the signed-in dashboard. The dashboard did not show titles: 195, 147, 145, 126, 117.",
   "totals": [
     {
@@ -10,8 +10,8 @@
     },
     {
       "label": "Views",
-      "value": "4,926",
-      "detail": "YouTube 3,191 on 43 public videos + Instagram 974 (30 days, 13 Dec, 10:19 pm) + Facebook 761 (30 days, 13 Dec, 10:19 pm)"
+      "value": "4,953",
+      "detail": "YouTube 3,218 on 43 public videos + Instagram 974 (30 days, 13 Dec, 10:19 pm) + Facebook 761 (30 days, 13 Dec, 10:19 pm)"
     },
     {
       "label": "Interactions",
@@ -188,7 +188,7 @@
         },
         {
           "label": "Views on published videos",
-          "value": "3,191"
+          "value": "3,218"
         },
         {
           "label": "Videos listed",
@@ -329,7 +329,7 @@
     {
       "title": "Aries weekly horoscope #shorts",
       "kind": "Short",
-      "views": 714
+      "views": 718
     },
     {
       "title": "Mango Shake vs Ganna Juice 🥭😎 Thanda Thanda Mango Shake | Bhuvan Bam #shorts",
@@ -354,7 +354,7 @@
     {
       "title": "\"Sheher mein hoon main tere\" 💌 drawn on paper #shorts",
       "kind": "Short",
-      "views": 142
+      "views": 144
     },
     {
       "title": "All bacteria stacked = 10 billion light-years #shorts",
@@ -382,9 +382,14 @@
       "views": 66
     },
     {
+      "title": "Virgo weekly horoscope #shorts",
+      "kind": "Short",
+      "views": 63
+    },
+    {
       "title": "Hippopotomonstrosesquippedaliophobia #shorts",
       "kind": "Short",
-      "views": 58
+      "views": 60
     },
     {
       "title": "Body's raw ingredients cost £116k #shorts",
@@ -397,14 +402,9 @@
       "views": 53
     },
     {
-      "title": "Virgo weekly horoscope #shorts",
-      "kind": "Short",
-      "views": 53
-    },
-    {
       "title": "Pisces weekly horoscope #shorts",
       "kind": "Short",
-      "views": 51
+      "views": 53
     },
     {
       "title": "Draupadi ka prashn 🪷 #shorts",
@@ -424,7 +424,7 @@
     {
       "title": "Sagittarius weekly horoscope #shorts",
       "kind": "Short",
-      "views": 26
+      "views": 29
     },
     {
       "title": "Libra weekly horoscope #shorts",
@@ -444,7 +444,7 @@
     {
       "title": "Capricorn weekly horoscope #shorts",
       "kind": "Short",
-      "views": 19
+      "views": 20
     },
     {
       "title": "Cancer weekly horoscope #shorts",
@@ -469,7 +469,7 @@
     {
       "title": "Who wrote the Mahabharat? #shorts",
       "kind": "Short",
-      "views": 8
+      "views": 9
     },
     {
       "title": "Rangrez Mere (Full Song) | Tanu Weds Manu",
@@ -497,22 +497,22 @@
       "views": 4
     },
     {
+      "title": "Iravan: the Mahabharat warrior few remember #shorts",
+      "kind": "Short",
+      "views": 3
+    },
+    {
+      "title": "Moon drifts 3 cm/yr away #shorts",
+      "kind": "Short",
+      "views": 3
+    },
+    {
       "title": "Ganga on his head, a snake round his neck… Bholenath 🔱 #shorts",
       "kind": "Short",
       "views": 2
     },
     {
-      "title": "Iravan: the Mahabharat warrior few remember #shorts",
-      "kind": "Short",
-      "views": 2
-    },
-    {
       "title": "Mauna Kea/Loa taller than Everest (10.2 km) #shorts",
-      "kind": "Short",
-      "views": 2
-    },
-    {
-      "title": "Moon drifts 3 cm/yr away #shorts",
       "kind": "Short",
       "views": 2
     },
@@ -695,14 +695,14 @@
       "subscribers": 1
     },
     "youtube": {
-      "updatedAt": "2026-12-16T12:39:55+05:30",
+      "updatedAt": "2026-12-16T18:37:20+05:30",
       "method": "public channel",
       "subscribers": 3,
       "subscribersShown": true,
       "listed": 43,
       "shorts": 40,
       "fullVideos": 3,
-      "views": 3191
+      "views": 3218
     }
   }
 }
