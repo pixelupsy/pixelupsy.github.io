@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-16T06:54:47+05:30",
-  "note": "YouTube’s public video list is fetched every 6 hours (public channel, 16 Dec, 6:54 am). This run found 43 videos and 3,176 views on them. Instagram’s 30-day dashboard was checked at 13 Dec, 10:19 pm. Facebook’s view totals were read at 13 Dec, 10:19 pm. YouTube Studio’s 28-day views, 48-hour views (727), watch time, and audience were read at 13 Dec, 10:19 pm. Watch time and the Instagram and Facebook 30-day views are not on a public page, so a signed-in token would be required to refresh those on the schedule. None is stored in this public site. A view is not the same thing on each app, and the same film can be listed more than once. Earnings are not shown.",
+  "asOf": "2026-12-16T12:39:55+05:30",
+  "note": "YouTube’s public video list is fetched every 6 hours (public channel, 16 Dec, 12:39 pm). This run found 43 videos and 3,191 views on them. Instagram’s 30-day dashboard was checked at 13 Dec, 10:19 pm. Facebook’s view totals were read at 13 Dec, 10:19 pm. YouTube Studio’s 28-day views, 48-hour views (727), watch time, and audience were read at 13 Dec, 10:19 pm. Watch time and the Instagram and Facebook 30-day views are not on a public page, so a signed-in token would be required to refresh those on the schedule. None is stored in this public site. A view is not the same thing on each app, and the same film can be listed more than once. Earnings are not shown.",
   "instagramNote": "Instagram’s top reels by views, last 30 days, read 13 Dec, 10:19 pm from the signed-in dashboard. The dashboard did not show titles: 195, 147, 145, 126, 117.",
   "totals": [
     {
@@ -10,8 +10,8 @@
     },
     {
       "label": "Views",
-      "value": "4,911",
-      "detail": "YouTube 3,176 on 43 public videos + Instagram 974 (30 days, 13 Dec, 10:19 pm) + Facebook 761 (30 days, 13 Dec, 10:19 pm)"
+      "value": "4,926",
+      "detail": "YouTube 3,191 on 43 public videos + Instagram 974 (30 days, 13 Dec, 10:19 pm) + Facebook 761 (30 days, 13 Dec, 10:19 pm)"
     },
     {
       "label": "Interactions",
@@ -188,7 +188,7 @@
         },
         {
           "label": "Views on published videos",
-          "value": "3,176"
+          "value": "3,191"
         },
         {
           "label": "Videos listed",
@@ -334,7 +334,7 @@
     {
       "title": "Mango Shake vs Ganna Juice 🥭😎 Thanda Thanda Mango Shake | Bhuvan Bam #shorts",
       "kind": "Short",
-      "views": 642
+      "views": 647
     },
     {
       "title": "Taurus weekly horoscope #shorts",
@@ -354,7 +354,7 @@
     {
       "title": "\"Sheher mein hoon main tere\" 💌 drawn on paper #shorts",
       "kind": "Short",
-      "views": 143
+      "views": 142
     },
     {
       "title": "All bacteria stacked = 10 billion light-years #shorts",
@@ -364,12 +364,12 @@
     {
       "title": "Aquarius weekly horoscope #shorts",
       "kind": "Short",
-      "views": 78
+      "views": 79
     },
     {
       "title": "Oldest cat Creme Puff 38 yrs #shorts",
       "kind": "Short",
-      "views": 76
+      "views": 77
     },
     {
       "title": "He melted the moon into earrings… \"yun hi\" 🌙 #shorts",
@@ -442,6 +442,11 @@
       "views": 21
     },
     {
+      "title": "Capricorn weekly horoscope #shorts",
+      "kind": "Short",
+      "views": 19
+    },
+    {
       "title": "Cancer weekly horoscope #shorts",
       "kind": "Short",
       "views": 17
@@ -452,11 +457,6 @@
       "views": 15
     },
     {
-      "title": "Capricorn weekly horoscope #shorts",
-      "kind": "Short",
-      "views": 14
-    },
-    {
       "title": "A dark lamp. Then it shines. #shorts",
       "kind": "Short",
       "views": 11
@@ -464,12 +464,12 @@
     {
       "title": "Jab Zid Pe Aa Gayi Parvati | Cute Shiv Parvati Animation (Full Song) 🔱",
       "kind": "Video",
-      "views": 8
+      "views": 9
     },
     {
       "title": "Who wrote the Mahabharat? #shorts",
       "kind": "Short",
-      "views": 7
+      "views": 8
     },
     {
       "title": "Rangrez Mere (Full Song) | Tanu Weds Manu",
@@ -502,6 +502,11 @@
       "views": 2
     },
     {
+      "title": "Iravan: the Mahabharat warrior few remember #shorts",
+      "kind": "Short",
+      "views": 2
+    },
+    {
       "title": "Mauna Kea/Loa taller than Everest (10.2 km) #shorts",
       "kind": "Short",
       "views": 2
@@ -518,11 +523,6 @@
     },
     {
       "title": "Empty first. Then it bloomed. #shorts",
-      "kind": "Short",
-      "views": 0
-    },
-    {
-      "title": "Heliopause = solar system's wall #shorts",
       "kind": "Short",
       "views": 0
     },
@@ -695,14 +695,14 @@
       "subscribers": 1
     },
     "youtube": {
-      "updatedAt": "2026-12-16T06:54:47+05:30",
+      "updatedAt": "2026-12-16T12:39:55+05:30",
       "method": "public channel",
       "subscribers": 3,
       "subscribersShown": true,
       "listed": 43,
       "shorts": 40,
       "fullVideos": 3,
-      "views": 3176
+      "views": 3191
     }
   }
 }
