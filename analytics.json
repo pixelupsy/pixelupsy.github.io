@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-16T18:37:20+05:30",
-  "note": "YouTube’s public video list is fetched every 6 hours (public channel, 16 Dec, 6:37 pm). This run found 43 videos and 3,218 views on them. Instagram’s 30-day dashboard was checked at 13 Dec, 10:19 pm. Facebook’s view totals were read at 13 Dec, 10:19 pm. YouTube Studio’s 28-day views, 48-hour views (727), watch time, and audience were read at 13 Dec, 10:19 pm. Watch time and the Instagram and Facebook 30-day views are not on a public page, so a signed-in token would be required to refresh those on the schedule. None is stored in this public site. A view is not the same thing on each app, and the same film can be listed more than once. Earnings are not shown.",
+  "asOf": "2026-12-17T00:25:10+05:30",
+  "note": "YouTube’s public video list is fetched every 6 hours (public channel, 17 Dec, 12:25 am). This run found 50 videos and 3,224 views on them. Instagram’s 30-day dashboard was checked at 13 Dec, 10:19 pm. Facebook’s view totals were read at 13 Dec, 10:19 pm. YouTube Studio’s 28-day views, 48-hour views (727), watch time, and audience were read at 13 Dec, 10:19 pm. Watch time and the Instagram and Facebook 30-day views are not on a public page, so a signed-in token would be required to refresh those on the schedule. None is stored in this public site. A view is not the same thing on each app, and the same film can be listed more than once. Earnings are not shown.",
   "instagramNote": "Instagram’s top reels by views, last 30 days, read 13 Dec, 10:19 pm from the signed-in dashboard. The dashboard did not show titles: 195, 147, 145, 126, 117.",
   "totals": [
     {
@@ -10,8 +10,8 @@
     },
     {
       "label": "Views",
-      "value": "4,953",
-      "detail": "YouTube 3,218 on 43 public videos + Instagram 974 (30 days, 13 Dec, 10:19 pm) + Facebook 761 (30 days, 13 Dec, 10:19 pm)"
+      "value": "4,959",
+      "detail": "YouTube 3,224 on 50 public videos + Instagram 974 (30 days, 13 Dec, 10:19 pm) + Facebook 761 (30 days, 13 Dec, 10:19 pm)"
     },
     {
       "label": "Interactions",
@@ -20,8 +20,8 @@
     },
     {
       "label": "Listings",
-      "value": "84",
-      "detail": "YouTube 43 + Instagram 16 posts + Facebook publishing activity 25"
+      "value": "91",
+      "detail": "YouTube 50 + Instagram 16 posts + Facebook publishing activity 25"
     },
     {
       "label": "Watch time",
@@ -188,15 +188,15 @@
         },
         {
           "label": "Views on published videos",
-          "value": "3,218"
+          "value": "3,224"
         },
         {
           "label": "Videos listed",
-          "value": "43"
+          "value": "50"
         },
         {
           "label": "Shorts",
-          "value": "40"
+          "value": "47"
         },
         {
           "label": "Full videos",
@@ -344,7 +344,7 @@
     {
       "title": "Leo weekly horoscope #shorts",
       "kind": "Short",
-      "views": 262
+      "views": 260
     },
     {
       "title": "She said \"just friends\"… he found happiness in her no 🤍 #shorts",
@@ -354,7 +354,7 @@
     {
       "title": "\"Sheher mein hoon main tere\" 💌 drawn on paper #shorts",
       "kind": "Short",
-      "views": 144
+      "views": 145
     },
     {
       "title": "All bacteria stacked = 10 billion light-years #shorts",
@@ -397,12 +397,12 @@
       "views": 56
     },
     {
-      "title": "Oldest dog Bluey 29.5 yrs #shorts",
+      "title": "Pisces weekly horoscope #shorts",
       "kind": "Short",
-      "views": 53
+      "views": 55
     },
     {
-      "title": "Pisces weekly horoscope #shorts",
+      "title": "Oldest dog Bluey 29.5 yrs #shorts",
       "kind": "Short",
       "views": 53
     },
@@ -444,7 +444,7 @@
     {
       "title": "Capricorn weekly horoscope #shorts",
       "kind": "Short",
-      "views": 20
+      "views": 19
     },
     {
       "title": "Cancer weekly horoscope #shorts",
@@ -454,7 +454,12 @@
     {
       "title": "Bewajah (Full Song) | KhoslaRaghu",
       "kind": "Video",
-      "views": 15
+      "views": 14
+    },
+    {
+      "title": "Who wrote the Mahabharat? #shorts",
+      "kind": "Short",
+      "views": 14
     },
     {
       "title": "A dark lamp. Then it shines. #shorts",
@@ -464,12 +469,7 @@
     {
       "title": "Jab Zid Pe Aa Gayi Parvati | Cute Shiv Parvati Animation (Full Song) 🔱",
       "kind": "Video",
-      "views": 9
-    },
-    {
-      "title": "Who wrote the Mahabharat? #shorts",
-      "kind": "Short",
-      "views": 9
+      "views": 10
     },
     {
       "title": "Rangrez Mere (Full Song) | Tanu Weds Manu",
@@ -492,12 +492,12 @@
       "views": 5
     },
     {
-      "title": "Mercator maps wrong (Greenland 14x) #shorts",
+      "title": "Iravan: the Mahabharat warrior few remember #shorts",
       "kind": "Short",
-      "views": 4
+      "views": 3
     },
     {
-      "title": "Iravan: the Mahabharat warrior few remember #shorts",
+      "title": "Mercator maps wrong (Greenland 14x) #shorts",
       "kind": "Short",
       "views": 3
     },
@@ -505,6 +505,11 @@
       "title": "Moon drifts 3 cm/yr away #shorts",
       "kind": "Short",
       "views": 3
+    },
+    {
+      "title": "33 crore gods or 33 types? The real Sanskrit meaning 🕉️ #shorts",
+      "kind": "Short",
+      "views": 2
     },
     {
       "title": "Ganga on his head, a snake round his neck… Bholenath 🔱 #shorts",
@@ -522,7 +527,27 @@
       "views": 2
     },
     {
+      "title": "Chainsaws were NOT invented for trees 😳 #shorts",
+      "kind": "Short",
+      "views": 0
+    },
+    {
+      "title": "Daily Gita: The soul cannot be destroyed 🙏 #shorts",
+      "kind": "Short",
+      "views": 0
+    },
+    {
+      "title": "Earth's magnetic poles are overdue for a flip 🌍 #shorts",
+      "kind": "Short",
+      "views": 0
+    },
+    {
       "title": "Empty first. Then it bloomed. #shorts",
+      "kind": "Short",
+      "views": 0
+    },
+    {
+      "title": "People have literally died laughing 😂 #shorts",
       "kind": "Short",
       "views": 0
     },
@@ -532,7 +557,17 @@
       "views": 0
     },
     {
+      "title": "The Monkey and the Crocodile 🐒🐊 | Kids Story #shorts",
+      "kind": "Short",
+      "views": 0
+    },
+    {
       "title": "The Tortoise and the Hare | Kids story #shorts",
+      "kind": "Short",
+      "views": 0
+    },
+    {
+      "title": "Why Hanuman ji is covered in orange sindoor 🚩 #shorts",
       "kind": "Short",
       "views": 0
     },
@@ -695,14 +730,14 @@
       "subscribers": 1
     },
     "youtube": {
-      "updatedAt": "2026-12-16T18:37:20+05:30",
+      "updatedAt": "2026-12-17T00:25:10+05:30",
       "method": "public channel",
       "subscribers": 3,
       "subscribersShown": true,
-      "listed": 43,
-      "shorts": 40,
+      "listed": 50,
+      "shorts": 47,
       "fullVideos": 3,
-      "views": 3218
+      "views": 3224
     }
   }
 }
