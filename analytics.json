@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-16T01:08:46+05:30",
-  "note": "YouTube’s public video list is fetched every 6 hours (public channel, 16 Dec, 1:08 am). This run found 42 videos and 3,134 views on them. Instagram’s 30-day dashboard was checked at 13 Dec, 10:19 pm. Facebook’s view totals were read at 13 Dec, 10:19 pm. YouTube Studio’s 28-day views, 48-hour views (727), watch time, and audience were read at 13 Dec, 10:19 pm. Watch time and the Instagram and Facebook 30-day views are not on a public page, so a signed-in token would be required to refresh those on the schedule. None is stored in this public site. A view is not the same thing on each app, and the same film can be listed more than once. Earnings are not shown.",
+  "asOf": "2026-12-16T06:54:47+05:30",
+  "note": "YouTube’s public video list is fetched every 6 hours (public channel, 16 Dec, 6:54 am). This run found 43 videos and 3,176 views on them. Instagram’s 30-day dashboard was checked at 13 Dec, 10:19 pm. Facebook’s view totals were read at 13 Dec, 10:19 pm. YouTube Studio’s 28-day views, 48-hour views (727), watch time, and audience were read at 13 Dec, 10:19 pm. Watch time and the Instagram and Facebook 30-day views are not on a public page, so a signed-in token would be required to refresh those on the schedule. None is stored in this public site. A view is not the same thing on each app, and the same film can be listed more than once. Earnings are not shown.",
   "instagramNote": "Instagram’s top reels by views, last 30 days, read 13 Dec, 10:19 pm from the signed-in dashboard. The dashboard did not show titles: 195, 147, 145, 126, 117.",
   "totals": [
     {
@@ -10,8 +10,8 @@
     },
     {
       "label": "Views",
-      "value": "4,869",
-      "detail": "YouTube 3,134 on 42 public videos + Instagram 974 (30 days, 13 Dec, 10:19 pm) + Facebook 761 (30 days, 13 Dec, 10:19 pm)"
+      "value": "4,911",
+      "detail": "YouTube 3,176 on 43 public videos + Instagram 974 (30 days, 13 Dec, 10:19 pm) + Facebook 761 (30 days, 13 Dec, 10:19 pm)"
     },
     {
       "label": "Interactions",
@@ -20,8 +20,8 @@
     },
     {
       "label": "Listings",
-      "value": "83",
-      "detail": "YouTube 42 + Instagram 16 posts + Facebook publishing activity 25"
+      "value": "84",
+      "detail": "YouTube 43 + Instagram 16 posts + Facebook publishing activity 25"
     },
     {
       "label": "Watch time",
@@ -188,15 +188,15 @@
         },
         {
           "label": "Views on published videos",
-          "value": "3,134"
+          "value": "3,176"
         },
         {
           "label": "Videos listed",
-          "value": "42"
+          "value": "43"
         },
         {
           "label": "Shorts",
-          "value": "39"
+          "value": "40"
         },
         {
           "label": "Full videos",
@@ -334,7 +334,7 @@
     {
       "title": "Mango Shake vs Ganna Juice 🥭😎 Thanda Thanda Mango Shake | Bhuvan Bam #shorts",
       "kind": "Short",
-      "views": 640
+      "views": 642
     },
     {
       "title": "Taurus weekly horoscope #shorts",
@@ -364,12 +364,12 @@
     {
       "title": "Aquarius weekly horoscope #shorts",
       "kind": "Short",
-      "views": 76
+      "views": 78
     },
     {
       "title": "Oldest cat Creme Puff 38 yrs #shorts",
       "kind": "Short",
-      "views": 74
+      "views": 76
     },
     {
       "title": "He melted the moon into earrings… \"yun hi\" 🌙 #shorts",
@@ -384,7 +384,7 @@
     {
       "title": "Hippopotomonstrosesquippedaliophobia #shorts",
       "kind": "Short",
-      "views": 57
+      "views": 58
     },
     {
       "title": "Body's raw ingredients cost £116k #shorts",
@@ -397,14 +397,14 @@
       "views": 53
     },
     {
-      "title": "Pisces weekly horoscope #shorts",
-      "kind": "Short",
-      "views": 50
-    },
-    {
       "title": "Virgo weekly horoscope #shorts",
       "kind": "Short",
-      "views": 50
+      "views": 53
+    },
+    {
+      "title": "Pisces weekly horoscope #shorts",
+      "kind": "Short",
+      "views": 51
     },
     {
       "title": "Draupadi ka prashn 🪷 #shorts",
@@ -423,6 +423,11 @@
     },
     {
       "title": "Sagittarius weekly horoscope #shorts",
+      "kind": "Short",
+      "views": 26
+    },
+    {
+      "title": "Libra weekly horoscope #shorts",
       "kind": "Short",
       "views": 25
     },
@@ -447,9 +452,9 @@
       "views": 15
     },
     {
-      "title": "Libra weekly horoscope #shorts",
+      "title": "Capricorn weekly horoscope #shorts",
       "kind": "Short",
-      "views": 12
+      "views": 14
     },
     {
       "title": "A dark lamp. Then it shines. #shorts",
@@ -459,6 +464,11 @@
     {
       "title": "Jab Zid Pe Aa Gayi Parvati | Cute Shiv Parvati Animation (Full Song) 🔱",
       "kind": "Video",
+      "views": 8
+    },
+    {
+      "title": "Who wrote the Mahabharat? #shorts",
+      "kind": "Short",
       "views": 7
     },
     {
@@ -467,7 +477,12 @@
       "views": 6
     },
     {
-      "title": "Capricorn weekly horoscope #shorts",
+      "title": "Comets smell like rotten eggs #shorts",
+      "kind": "Short",
+      "views": 5
+    },
+    {
+      "title": "Only 0.001% of ocean floor explored #shorts",
       "kind": "Short",
       "views": 5
     },
@@ -477,24 +492,9 @@
       "views": 5
     },
     {
-      "title": "Who wrote the Mahabharat? #shorts",
-      "kind": "Short",
-      "views": 5
-    },
-    {
-      "title": "Comets smell like rotten eggs #shorts",
-      "kind": "Short",
-      "views": 4
-    },
-    {
       "title": "Mercator maps wrong (Greenland 14x) #shorts",
       "kind": "Short",
       "views": 4
-    },
-    {
-      "title": "Only 0.001% of ocean floor explored #shorts",
-      "kind": "Short",
-      "views": 3
     },
     {
       "title": "Ganga on his head, a snake round his neck… Bholenath 🔱 #shorts",
@@ -503,6 +503,11 @@
     },
     {
       "title": "Mauna Kea/Loa taller than Everest (10.2 km) #shorts",
+      "kind": "Short",
+      "views": 2
+    },
+    {
+      "title": "Moon drifts 3 cm/yr away #shorts",
       "kind": "Short",
       "views": 2
     },
@@ -690,14 +695,14 @@
       "subscribers": 1
     },
     "youtube": {
-      "updatedAt": "2026-12-16T01:08:46+05:30",
+      "updatedAt": "2026-12-16T06:54:47+05:30",
       "method": "public channel",
       "subscribers": 3,
       "subscribersShown": true,
-      "listed": 42,
-      "shorts": 39,
+      "listed": 43,
+      "shorts": 40,
       "fullVideos": 3,
-      "views": 3134
+      "views": 3176
     }
   }
 }
