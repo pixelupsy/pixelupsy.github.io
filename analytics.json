@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-17T18:33:34+05:30",
-  "note": "YouTube’s public video list is fetched every 6 hours (public channel, 17 Dec, 6:33 pm). This run found 52 videos and 3,271 views on them. Instagram’s 30-day dashboard was checked at 13 Dec, 10:19 pm. Facebook’s view totals were read at 13 Dec, 10:19 pm. YouTube Studio’s 28-day views, 48-hour views (727), watch time, and audience were read at 13 Dec, 10:19 pm. Watch time and the Instagram and Facebook 30-day views are not on a public page, so a signed-in token would be required to refresh those on the schedule. None is stored in this public site. A view is not the same thing on each app, and the same film can be listed more than once. Earnings are not shown.",
+  "asOf": "2026-12-18T00:25:35+05:30",
+  "note": "YouTube’s public video list is fetched every 6 hours (public channel, 18 Dec, 12:25 am). This run found 54 videos and 3,289 views on them. Instagram’s 30-day dashboard was checked at 13 Dec, 10:19 pm. Facebook’s view totals were read at 13 Dec, 10:19 pm. YouTube Studio’s 28-day views, 48-hour views (727), watch time, and audience were read at 13 Dec, 10:19 pm. Watch time and the Instagram and Facebook 30-day views are not on a public page, so a signed-in token would be required to refresh those on the schedule. None is stored in this public site. A view is not the same thing on each app, and the same film can be listed more than once. Earnings are not shown.",
   "instagramNote": "Instagram’s top reels by views, last 30 days, read 13 Dec, 10:19 pm from the signed-in dashboard. The dashboard did not show titles: 195, 147, 145, 126, 117.",
   "totals": [
     {
@@ -10,8 +10,8 @@
     },
     {
       "label": "Views",
-      "value": "5,006",
-      "detail": "YouTube 3,271 on 52 public videos + Instagram 974 (30 days, 13 Dec, 10:19 pm) + Facebook 761 (30 days, 13 Dec, 10:19 pm)"
+      "value": "5,024",
+      "detail": "YouTube 3,289 on 54 public videos + Instagram 974 (30 days, 13 Dec, 10:19 pm) + Facebook 761 (30 days, 13 Dec, 10:19 pm)"
     },
     {
       "label": "Interactions",
@@ -20,8 +20,8 @@
     },
     {
       "label": "Listings",
-      "value": "93",
-      "detail": "YouTube 52 + Instagram 16 posts + Facebook publishing activity 25"
+      "value": "95",
+      "detail": "YouTube 54 + Instagram 16 posts + Facebook publishing activity 25"
     },
     {
       "label": "Watch time",
@@ -188,15 +188,15 @@
         },
         {
           "label": "Views on published videos",
-          "value": "3,271"
+          "value": "3,289"
         },
         {
           "label": "Videos listed",
-          "value": "52"
+          "value": "54"
         },
         {
           "label": "Shorts",
-          "value": "49"
+          "value": "51"
         },
         {
           "label": "Full videos",
@@ -362,19 +362,19 @@
       "views": 87
     },
     {
-      "title": "Aquarius weekly horoscope #shorts",
+      "title": "Oldest cat Creme Puff 38 yrs #shorts",
       "kind": "Short",
-      "views": 79
+      "views": 80
     },
     {
-      "title": "Oldest cat Creme Puff 38 yrs #shorts",
+      "title": "Aquarius weekly horoscope #shorts",
       "kind": "Short",
       "views": 79
     },
     {
       "title": "He melted the moon into earrings… \"yun hi\" 🌙 #shorts",
       "kind": "Short",
-      "views": 71
+      "views": 73
     },
     {
       "title": "Newborns see some colour, esp. red #shorts",
@@ -479,7 +479,17 @@
     {
       "title": "33 crore gods or 33 types? The real Sanskrit meaning 🕉️ #shorts",
       "kind": "Short",
-      "views": 7
+      "views": 9
+    },
+    {
+      "title": "You do NOT lose most body heat through your head ❄️ #shorts",
+      "kind": "Short",
+      "views": 9
+    },
+    {
+      "title": "Why cats prefer sleeping on their left side 🐱 #shorts",
+      "kind": "Short",
+      "views": 8
     },
     {
       "title": "Comets smell like rotten eggs #shorts",
@@ -492,6 +502,11 @@
       "views": 6
     },
     {
+      "title": "Iravan: the Mahabharat warrior few remember #shorts",
+      "kind": "Short",
+      "views": 5
+    },
+    {
       "title": "Only 0.001% of ocean floor explored #shorts",
       "kind": "Short",
       "views": 5
@@ -500,11 +515,6 @@
       "title": "She takes the long way… past his door 🙈 Bewajah #shorts",
       "kind": "Short",
       "views": 5
-    },
-    {
-      "title": "Iravan: the Mahabharat warrior few remember #shorts",
-      "kind": "Short",
-      "views": 4
     },
     {
       "title": "Daily Gita: The soul cannot be destroyed 🙏 #shorts",
@@ -527,17 +537,17 @@
       "views": 3
     },
     {
-      "title": "The Three Little Pigs 🐷🐺 Bedtime Story for Kids in English #shorts",
-      "kind": "Short",
-      "views": 3
-    },
-    {
-      "title": "Why cats prefer sleeping on their left side 🐱 #shorts",
+      "title": "The night Ghatotkach forced Karna to use his last weapon 🌙 #shorts",
       "kind": "Short",
       "views": 3
     },
     {
       "title": "Chainsaws were NOT invented for trees 😳 #shorts",
+      "kind": "Short",
+      "views": 2
+    },
+    {
+      "title": "Daily Gita: However deep the dark, light always returns ✨ #shorts",
       "kind": "Short",
       "views": 2
     },
@@ -552,17 +562,7 @@
       "views": 2
     },
     {
-      "title": "The night Ghatotkach forced Karna to use his last weapon 🌙 #shorts",
-      "kind": "Short",
-      "views": 2
-    },
-    {
-      "title": "Why Hanuman ji is covered in orange sindoor 🚩 #shorts",
-      "kind": "Short",
-      "views": 2
-    },
-    {
-      "title": "You do NOT lose most body heat through your head ❄️ #shorts",
+      "title": "The Three Little Pigs 🐷🐺 Bedtime Story for Kids in English #shorts",
       "kind": "Short",
       "views": 2
     },
@@ -577,7 +577,17 @@
       "views": 0
     },
     {
+      "title": "The Monkey and the Crocodile 🐒🐊 | Kids Story #shorts",
+      "kind": "Short",
+      "views": 0
+    },
+    {
       "title": "The Tortoise and the Hare | Kids story #shorts",
+      "kind": "Short",
+      "views": 0
+    },
+    {
+      "title": "Why teams wearing red actually win more matches 🔴 #shorts",
       "kind": "Short",
       "views": 0
     },
@@ -740,14 +750,14 @@
       "subscribers": 1
     },
     "youtube": {
-      "updatedAt": "2026-12-17T18:33:34+05:30",
+      "updatedAt": "2026-12-18T00:25:35+05:30",
       "method": "public channel",
       "subscribers": 3,
       "subscribersShown": true,
-      "listed": 52,
-      "shorts": 49,
+      "listed": 54,
+      "shorts": 51,
       "fullVideos": 3,
-      "views": 3271
+      "views": 3289
     }
   }
 }
