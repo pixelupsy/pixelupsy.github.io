@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-17T12:41:51+05:30",
-  "note": "YouTube’s public video list is fetched every 6 hours (public channel, 17 Dec, 12:41 pm). This run found 49 videos and 3,253 views on them. Instagram’s 30-day dashboard was checked at 13 Dec, 10:19 pm. Facebook’s view totals were read at 13 Dec, 10:19 pm. YouTube Studio’s 28-day views, 48-hour views (727), watch time, and audience were read at 13 Dec, 10:19 pm. Watch time and the Instagram and Facebook 30-day views are not on a public page, so a signed-in token would be required to refresh those on the schedule. None is stored in this public site. A view is not the same thing on each app, and the same film can be listed more than once. Earnings are not shown.",
+  "asOf": "2026-12-17T18:33:34+05:30",
+  "note": "YouTube’s public video list is fetched every 6 hours (public channel, 17 Dec, 6:33 pm). This run found 52 videos and 3,271 views on them. Instagram’s 30-day dashboard was checked at 13 Dec, 10:19 pm. Facebook’s view totals were read at 13 Dec, 10:19 pm. YouTube Studio’s 28-day views, 48-hour views (727), watch time, and audience were read at 13 Dec, 10:19 pm. Watch time and the Instagram and Facebook 30-day views are not on a public page, so a signed-in token would be required to refresh those on the schedule. None is stored in this public site. A view is not the same thing on each app, and the same film can be listed more than once. Earnings are not shown.",
   "instagramNote": "Instagram’s top reels by views, last 30 days, read 13 Dec, 10:19 pm from the signed-in dashboard. The dashboard did not show titles: 195, 147, 145, 126, 117.",
   "totals": [
     {
@@ -10,8 +10,8 @@
     },
     {
       "label": "Views",
-      "value": "4,988",
-      "detail": "YouTube 3,253 on 49 public videos + Instagram 974 (30 days, 13 Dec, 10:19 pm) + Facebook 761 (30 days, 13 Dec, 10:19 pm)"
+      "value": "5,006",
+      "detail": "YouTube 3,271 on 52 public videos + Instagram 974 (30 days, 13 Dec, 10:19 pm) + Facebook 761 (30 days, 13 Dec, 10:19 pm)"
     },
     {
       "label": "Interactions",
@@ -20,8 +20,8 @@
     },
     {
       "label": "Listings",
-      "value": "90",
-      "detail": "YouTube 49 + Instagram 16 posts + Facebook publishing activity 25"
+      "value": "93",
+      "detail": "YouTube 52 + Instagram 16 posts + Facebook publishing activity 25"
     },
     {
       "label": "Watch time",
@@ -188,15 +188,15 @@
         },
         {
           "label": "Views on published videos",
-          "value": "3,253"
+          "value": "3,271"
         },
         {
           "label": "Videos listed",
-          "value": "49"
+          "value": "52"
         },
         {
           "label": "Shorts",
-          "value": "46"
+          "value": "49"
         },
         {
           "label": "Full videos",
@@ -369,12 +369,12 @@
     {
       "title": "Oldest cat Creme Puff 38 yrs #shorts",
       "kind": "Short",
-      "views": 78
+      "views": 79
     },
     {
       "title": "He melted the moon into earrings… \"yun hi\" 🌙 #shorts",
       "kind": "Short",
-      "views": 70
+      "views": 71
     },
     {
       "title": "Newborns see some colour, esp. red #shorts",
@@ -389,7 +389,7 @@
     {
       "title": "Hippopotomonstrosesquippedaliophobia #shorts",
       "kind": "Short",
-      "views": 60
+      "views": 62
     },
     {
       "title": "Body's raw ingredients cost £116k #shorts",
@@ -414,7 +414,7 @@
     {
       "title": "Gemini weekly horoscope #shorts",
       "kind": "Short",
-      "views": 41
+      "views": 42
     },
     {
       "title": "Scorpio weekly horoscope #shorts",
@@ -462,6 +462,11 @@
       "views": 14
     },
     {
+      "title": "People have literally died laughing 😂 #shorts",
+      "kind": "Short",
+      "views": 12
+    },
+    {
       "title": "A dark lamp. Then it shines. #shorts",
       "kind": "Short",
       "views": 11
@@ -470,11 +475,6 @@
       "title": "Jab Zid Pe Aa Gayi Parvati | Cute Shiv Parvati Animation (Full Song) 🔱",
       "kind": "Video",
       "views": 10
-    },
-    {
-      "title": "People have literally died laughing 😂 #shorts",
-      "kind": "Short",
-      "views": 9
     },
     {
       "title": "33 crore gods or 33 types? The real Sanskrit meaning 🕉️ #shorts",
@@ -502,17 +502,17 @@
       "views": 5
     },
     {
+      "title": "Iravan: the Mahabharat warrior few remember #shorts",
+      "kind": "Short",
+      "views": 4
+    },
+    {
       "title": "Daily Gita: The soul cannot be destroyed 🙏 #shorts",
       "kind": "Short",
       "views": 3
     },
     {
       "title": "Ganga on his head, a snake round his neck… Bholenath 🔱 #shorts",
-      "kind": "Short",
-      "views": 3
-    },
-    {
-      "title": "Iravan: the Mahabharat warrior few remember #shorts",
       "kind": "Short",
       "views": 3
     },
@@ -532,6 +532,16 @@
       "views": 3
     },
     {
+      "title": "Why cats prefer sleeping on their left side 🐱 #shorts",
+      "kind": "Short",
+      "views": 3
+    },
+    {
+      "title": "Chainsaws were NOT invented for trees 😳 #shorts",
+      "kind": "Short",
+      "views": 2
+    },
+    {
       "title": "Earth's magnetic poles are overdue for a flip 🌍 #shorts",
       "kind": "Short",
       "views": 2
@@ -542,14 +552,19 @@
       "views": 2
     },
     {
+      "title": "The night Ghatotkach forced Karna to use his last weapon 🌙 #shorts",
+      "kind": "Short",
+      "views": 2
+    },
+    {
       "title": "Why Hanuman ji is covered in orange sindoor 🚩 #shorts",
       "kind": "Short",
       "views": 2
     },
     {
-      "title": "Chainsaws were NOT invented for trees 😳 #shorts",
+      "title": "You do NOT lose most body heat through your head ❄️ #shorts",
       "kind": "Short",
-      "views": 0
+      "views": 2
     },
     {
       "title": "Empty first. Then it bloomed. #shorts",
@@ -725,14 +740,14 @@
       "subscribers": 1
     },
     "youtube": {
-      "updatedAt": "2026-12-17T12:41:51+05:30",
+      "updatedAt": "2026-12-17T18:33:34+05:30",
       "method": "public channel",
       "subscribers": 3,
       "subscribersShown": true,
-      "listed": 49,
-      "shorts": 46,
+      "listed": 52,
+      "shorts": 49,
       "fullVideos": 3,
-      "views": 3253
+      "views": 3271
     }
   }
 }
