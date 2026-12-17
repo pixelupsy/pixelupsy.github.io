@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-17T00:25:10+05:30",
-  "note": "YouTube’s public video list is fetched every 6 hours (public channel, 17 Dec, 12:25 am). This run found 50 videos and 3,224 views on them. Instagram’s 30-day dashboard was checked at 13 Dec, 10:19 pm. Facebook’s view totals were read at 13 Dec, 10:19 pm. YouTube Studio’s 28-day views, 48-hour views (727), watch time, and audience were read at 13 Dec, 10:19 pm. Watch time and the Instagram and Facebook 30-day views are not on a public page, so a signed-in token would be required to refresh those on the schedule. None is stored in this public site. A view is not the same thing on each app, and the same film can be listed more than once. Earnings are not shown.",
+  "asOf": "2026-12-17T06:40:31+05:30",
+  "note": "YouTube’s public video list is fetched every 6 hours (public channel, 17 Dec, 6:40 am). This run found 49 videos and 3,247 views on them. Instagram’s 30-day dashboard was checked at 13 Dec, 10:19 pm. Facebook’s view totals were read at 13 Dec, 10:19 pm. YouTube Studio’s 28-day views, 48-hour views (727), watch time, and audience were read at 13 Dec, 10:19 pm. Watch time and the Instagram and Facebook 30-day views are not on a public page, so a signed-in token would be required to refresh those on the schedule. None is stored in this public site. A view is not the same thing on each app, and the same film can be listed more than once. Earnings are not shown.",
   "instagramNote": "Instagram’s top reels by views, last 30 days, read 13 Dec, 10:19 pm from the signed-in dashboard. The dashboard did not show titles: 195, 147, 145, 126, 117.",
   "totals": [
     {
@@ -10,8 +10,8 @@
     },
     {
       "label": "Views",
-      "value": "4,959",
-      "detail": "YouTube 3,224 on 50 public videos + Instagram 974 (30 days, 13 Dec, 10:19 pm) + Facebook 761 (30 days, 13 Dec, 10:19 pm)"
+      "value": "4,982",
+      "detail": "YouTube 3,247 on 49 public videos + Instagram 974 (30 days, 13 Dec, 10:19 pm) + Facebook 761 (30 days, 13 Dec, 10:19 pm)"
     },
     {
       "label": "Interactions",
@@ -20,8 +20,8 @@
     },
     {
       "label": "Listings",
-      "value": "91",
-      "detail": "YouTube 50 + Instagram 16 posts + Facebook publishing activity 25"
+      "value": "90",
+      "detail": "YouTube 49 + Instagram 16 posts + Facebook publishing activity 25"
     },
     {
       "label": "Watch time",
@@ -188,15 +188,15 @@
         },
         {
           "label": "Views on published videos",
-          "value": "3,224"
+          "value": "3,247"
         },
         {
           "label": "Videos listed",
-          "value": "50"
+          "value": "49"
         },
         {
           "label": "Shorts",
-          "value": "47"
+          "value": "46"
         },
         {
           "label": "Full videos",
@@ -329,7 +329,7 @@
     {
       "title": "Aries weekly horoscope #shorts",
       "kind": "Short",
-      "views": 718
+      "views": 717
     },
     {
       "title": "Mango Shake vs Ganna Juice 🥭😎 Thanda Thanda Mango Shake | Bhuvan Bam #shorts",
@@ -339,12 +339,12 @@
     {
       "title": "Taurus weekly horoscope #shorts",
       "kind": "Short",
-      "views": 270
+      "views": 269
     },
     {
       "title": "Leo weekly horoscope #shorts",
       "kind": "Short",
-      "views": 260
+      "views": 259
     },
     {
       "title": "She said \"just friends\"… he found happiness in her no 🤍 #shorts",
@@ -359,7 +359,7 @@
     {
       "title": "All bacteria stacked = 10 billion light-years #shorts",
       "kind": "Short",
-      "views": 86
+      "views": 87
     },
     {
       "title": "Aquarius weekly horoscope #shorts",
@@ -369,7 +369,7 @@
     {
       "title": "Oldest cat Creme Puff 38 yrs #shorts",
       "kind": "Short",
-      "views": 77
+      "views": 78
     },
     {
       "title": "He melted the moon into earrings… \"yun hi\" 🌙 #shorts",
@@ -429,7 +429,7 @@
     {
       "title": "Libra weekly horoscope #shorts",
       "kind": "Short",
-      "views": 25
+      "views": 27
     },
     {
       "title": "Tie cuts brain blood flow 7.5% #shorts",
@@ -444,12 +444,12 @@
     {
       "title": "Capricorn weekly horoscope #shorts",
       "kind": "Short",
-      "views": 19
+      "views": 20
     },
     {
       "title": "Cancer weekly horoscope #shorts",
       "kind": "Short",
-      "views": 17
+      "views": 18
     },
     {
       "title": "Bewajah (Full Song) | KhoslaRaghu",
@@ -472,6 +472,16 @@
       "views": 10
     },
     {
+      "title": "33 crore gods or 33 types? The real Sanskrit meaning 🕉️ #shorts",
+      "kind": "Short",
+      "views": 7
+    },
+    {
+      "title": "People have literally died laughing 😂 #shorts",
+      "kind": "Short",
+      "views": 7
+    },
+    {
       "title": "Rangrez Mere (Full Song) | Tanu Weds Manu",
       "kind": "Video",
       "views": 6
@@ -492,6 +502,11 @@
       "views": 5
     },
     {
+      "title": "Ganga on his head, a snake round his neck… Bholenath 🔱 #shorts",
+      "kind": "Short",
+      "views": 3
+    },
+    {
       "title": "Iravan: the Mahabharat warrior few remember #shorts",
       "kind": "Short",
       "views": 3
@@ -507,12 +522,17 @@
       "views": 3
     },
     {
-      "title": "33 crore gods or 33 types? The real Sanskrit meaning 🕉️ #shorts",
+      "title": "The Three Little Pigs 🐷🐺 Bedtime Story for Kids in English #shorts",
+      "kind": "Short",
+      "views": 3
+    },
+    {
+      "title": "Daily Gita: The soul cannot be destroyed 🙏 #shorts",
       "kind": "Short",
       "views": 2
     },
     {
-      "title": "Ganga on his head, a snake round his neck… Bholenath 🔱 #shorts",
+      "title": "Earth's magnetic poles are overdue for a flip 🌍 #shorts",
       "kind": "Short",
       "views": 2
     },
@@ -522,7 +542,7 @@
       "views": 2
     },
     {
-      "title": "The Three Little Pigs 🐷🐺 Bedtime Story for Kids in English #shorts",
+      "title": "Why Hanuman ji is covered in orange sindoor 🚩 #shorts",
       "kind": "Short",
       "views": 2
     },
@@ -532,22 +552,7 @@
       "views": 0
     },
     {
-      "title": "Daily Gita: The soul cannot be destroyed 🙏 #shorts",
-      "kind": "Short",
-      "views": 0
-    },
-    {
-      "title": "Earth's magnetic poles are overdue for a flip 🌍 #shorts",
-      "kind": "Short",
-      "views": 0
-    },
-    {
       "title": "Empty first. Then it bloomed. #shorts",
-      "kind": "Short",
-      "views": 0
-    },
-    {
-      "title": "People have literally died laughing 😂 #shorts",
       "kind": "Short",
       "views": 0
     },
@@ -557,17 +562,7 @@
       "views": 0
     },
     {
-      "title": "The Monkey and the Crocodile 🐒🐊 | Kids Story #shorts",
-      "kind": "Short",
-      "views": 0
-    },
-    {
       "title": "The Tortoise and the Hare | Kids story #shorts",
-      "kind": "Short",
-      "views": 0
-    },
-    {
-      "title": "Why Hanuman ji is covered in orange sindoor 🚩 #shorts",
       "kind": "Short",
       "views": 0
     },
@@ -730,14 +725,14 @@
       "subscribers": 1
     },
     "youtube": {
-      "updatedAt": "2026-12-17T00:25:10+05:30",
+      "updatedAt": "2026-12-17T06:40:31+05:30",
       "method": "public channel",
       "subscribers": 3,
       "subscribersShown": true,
-      "listed": 50,
-      "shorts": 47,
+      "listed": 49,
+      "shorts": 46,
       "fullVideos": 3,
-      "views": 3224
+      "views": 3247
     }
   }
 }
