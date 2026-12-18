@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-18T12:44:25+05:30",
-  "note": "YouTube’s public video list is fetched every 6 hours (public channel, 18 Dec, 12:44 pm). This run found 55 videos and 3,321 views on them. Instagram’s 30-day dashboard was checked at 13 Dec, 10:19 pm. Facebook’s view totals were read at 13 Dec, 10:19 pm. YouTube Studio’s 28-day views, 48-hour views (727), watch time, and audience were read at 13 Dec, 10:19 pm. Watch time and the Instagram and Facebook 30-day views are not on a public page, so a signed-in token would be required to refresh those on the schedule. None is stored in this public site. A view is not the same thing on each app, and the same film can be listed more than once. Earnings are not shown.",
+  "asOf": "2026-12-18T18:34:27+05:30",
+  "note": "YouTube’s public video list is fetched every 6 hours (public channel, 18 Dec, 6:34 pm). This run found 58 videos and 3,383 views on them. Instagram’s 30-day dashboard was checked at 13 Dec, 10:19 pm. Facebook’s view totals were read at 13 Dec, 10:19 pm. YouTube Studio’s 28-day views, 48-hour views (727), watch time, and audience were read at 13 Dec, 10:19 pm. Watch time and the Instagram and Facebook 30-day views are not on a public page, so a signed-in token would be required to refresh those on the schedule. None is stored in this public site. A view is not the same thing on each app, and the same film can be listed more than once. Earnings are not shown.",
   "instagramNote": "Instagram’s top reels by views, last 30 days, read 13 Dec, 10:19 pm from the signed-in dashboard. The dashboard did not show titles: 195, 147, 145, 126, 117.",
   "totals": [
     {
@@ -10,8 +10,8 @@
     },
     {
       "label": "Views",
-      "value": "5,056",
-      "detail": "YouTube 3,321 on 55 public videos + Instagram 974 (30 days, 13 Dec, 10:19 pm) + Facebook 761 (30 days, 13 Dec, 10:19 pm)"
+      "value": "5,118",
+      "detail": "YouTube 3,383 on 58 public videos + Instagram 974 (30 days, 13 Dec, 10:19 pm) + Facebook 761 (30 days, 13 Dec, 10:19 pm)"
     },
     {
       "label": "Interactions",
@@ -20,8 +20,8 @@
     },
     {
       "label": "Listings",
-      "value": "96",
-      "detail": "YouTube 55 + Instagram 16 posts + Facebook publishing activity 25"
+      "value": "99",
+      "detail": "YouTube 58 + Instagram 16 posts + Facebook publishing activity 25"
     },
     {
       "label": "Watch time",
@@ -188,15 +188,15 @@
         },
         {
           "label": "Views on published videos",
-          "value": "3,321"
+          "value": "3,383"
         },
         {
           "label": "Videos listed",
-          "value": "55"
+          "value": "58"
         },
         {
           "label": "Shorts",
-          "value": "52"
+          "value": "55"
         },
         {
           "label": "Full videos",
@@ -354,7 +354,7 @@
     {
       "title": "\"Sheher mein hoon main tere\" 💌 drawn on paper #shorts",
       "kind": "Short",
-      "views": 148
+      "views": 151
     },
     {
       "title": "All bacteria stacked = 10 billion light-years #shorts",
@@ -374,7 +374,7 @@
     {
       "title": "He melted the moon into earrings… \"yun hi\" 🌙 #shorts",
       "kind": "Short",
-      "views": 73
+      "views": 74
     },
     {
       "title": "Newborns see some colour, esp. red #shorts",
@@ -405,6 +405,11 @@
       "title": "Oldest dog Bluey 29.5 yrs #shorts",
       "kind": "Short",
       "views": 53
+    },
+    {
+      "title": "Cut this worm in half and it regrows TWO whole worms 🤯 #shorts",
+      "kind": "Short",
+      "views": 51
     },
     {
       "title": "Draupadi ka prashn 🪷 #shorts",
@@ -459,7 +464,7 @@
     {
       "title": "Bewajah (Full Song) | KhoslaRaghu",
       "kind": "Video",
-      "views": 15
+      "views": 16
     },
     {
       "title": "Who wrote the Mahabharat? #shorts",
@@ -489,7 +494,7 @@
     {
       "title": "T. rex probably had feathers 🦖 #shorts",
       "kind": "Short",
-      "views": 9
+      "views": 10
     },
     {
       "title": "Why cats prefer sleeping on their left side 🐱 #shorts",
@@ -497,22 +502,22 @@
       "views": 8
     },
     {
+      "title": "Rangrez Mere (Full Song) | Tanu Weds Manu",
+      "kind": "Video",
+      "views": 7
+    },
+    {
       "title": "Comets smell like rotten eggs #shorts",
       "kind": "Short",
       "views": 6
     },
     {
-      "title": "Rangrez Mere (Full Song) | Tanu Weds Manu",
-      "kind": "Video",
+      "title": "Earth's magnetic poles are overdue for a flip 🌍 #shorts",
+      "kind": "Short",
       "views": 6
     },
     {
       "title": "Daily Gita: However deep the dark, light always returns ✨ #shorts",
-      "kind": "Short",
-      "views": 5
-    },
-    {
-      "title": "Earth's magnetic poles are overdue for a flip 🌍 #shorts",
       "kind": "Short",
       "views": 5
     },
@@ -562,6 +567,11 @@
       "views": 3
     },
     {
+      "title": "Why Hanuman ji is covered in orange sindoor 🚩 #shorts",
+      "kind": "Short",
+      "views": 3
+    },
+    {
       "title": "Mauna Kea/Loa taller than Everest (10.2 km) #shorts",
       "kind": "Short",
       "views": 2
@@ -573,6 +583,11 @@
     },
     {
       "title": "Empty first. Then it bloomed. #shorts",
+      "kind": "Short",
+      "views": 0
+    },
+    {
+      "title": "The Ant and the Grasshopper 🐜🎻 | Kids Story #shorts",
       "kind": "Short",
       "views": 0
     },
@@ -755,14 +770,14 @@
       "subscribers": 1
     },
     "youtube": {
-      "updatedAt": "2026-12-18T12:44:25+05:30",
+      "updatedAt": "2026-12-18T18:34:27+05:30",
       "method": "public channel",
       "subscribers": 3,
       "subscribersShown": true,
-      "listed": 55,
-      "shorts": 52,
+      "listed": 58,
+      "shorts": 55,
       "fullVideos": 3,
-      "views": 3321
+      "views": 3383
     }
   }
 }
