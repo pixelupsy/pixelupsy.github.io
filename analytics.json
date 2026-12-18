@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-18T06:39:28+05:30",
-  "note": "YouTube’s public video list is fetched every 6 hours (public channel, 18 Dec, 6:39 am). This run found 55 videos and 3,312 views on them. Instagram’s 30-day dashboard was checked at 13 Dec, 10:19 pm. Facebook’s view totals were read at 13 Dec, 10:19 pm. YouTube Studio’s 28-day views, 48-hour views (727), watch time, and audience were read at 13 Dec, 10:19 pm. Watch time and the Instagram and Facebook 30-day views are not on a public page, so a signed-in token would be required to refresh those on the schedule. None is stored in this public site. A view is not the same thing on each app, and the same film can be listed more than once. Earnings are not shown.",
+  "asOf": "2026-12-18T12:44:25+05:30",
+  "note": "YouTube’s public video list is fetched every 6 hours (public channel, 18 Dec, 12:44 pm). This run found 55 videos and 3,321 views on them. Instagram’s 30-day dashboard was checked at 13 Dec, 10:19 pm. Facebook’s view totals were read at 13 Dec, 10:19 pm. YouTube Studio’s 28-day views, 48-hour views (727), watch time, and audience were read at 13 Dec, 10:19 pm. Watch time and the Instagram and Facebook 30-day views are not on a public page, so a signed-in token would be required to refresh those on the schedule. None is stored in this public site. A view is not the same thing on each app, and the same film can be listed more than once. Earnings are not shown.",
   "instagramNote": "Instagram’s top reels by views, last 30 days, read 13 Dec, 10:19 pm from the signed-in dashboard. The dashboard did not show titles: 195, 147, 145, 126, 117.",
   "totals": [
     {
@@ -10,8 +10,8 @@
     },
     {
       "label": "Views",
-      "value": "5,047",
-      "detail": "YouTube 3,312 on 55 public videos + Instagram 974 (30 days, 13 Dec, 10:19 pm) + Facebook 761 (30 days, 13 Dec, 10:19 pm)"
+      "value": "5,056",
+      "detail": "YouTube 3,321 on 55 public videos + Instagram 974 (30 days, 13 Dec, 10:19 pm) + Facebook 761 (30 days, 13 Dec, 10:19 pm)"
     },
     {
       "label": "Interactions",
@@ -188,7 +188,7 @@
         },
         {
           "label": "Views on published videos",
-          "value": "3,312"
+          "value": "3,321"
         },
         {
           "label": "Videos listed",
@@ -354,7 +354,7 @@
     {
       "title": "\"Sheher mein hoon main tere\" 💌 drawn on paper #shorts",
       "kind": "Short",
-      "views": 145
+      "views": 148
     },
     {
       "title": "All bacteria stacked = 10 billion light-years #shorts",
@@ -452,19 +452,24 @@
       "views": 18
     },
     {
+      "title": "People have literally died laughing 😂 #shorts",
+      "kind": "Short",
+      "views": 17
+    },
+    {
       "title": "Bewajah (Full Song) | KhoslaRaghu",
       "kind": "Video",
       "views": 15
     },
     {
-      "title": "People have literally died laughing 😂 #shorts",
+      "title": "Who wrote the Mahabharat? #shorts",
       "kind": "Short",
       "views": 14
     },
     {
-      "title": "Who wrote the Mahabharat? #shorts",
+      "title": "33 crore gods or 33 types? The real Sanskrit meaning 🕉️ #shorts",
       "kind": "Short",
-      "views": 14
+      "views": 11
     },
     {
       "title": "A dark lamp. Then it shines. #shorts",
@@ -475,11 +480,6 @@
       "title": "You do NOT lose most body heat through your head ❄️ #shorts",
       "kind": "Short",
       "views": 11
-    },
-    {
-      "title": "33 crore gods or 33 types? The real Sanskrit meaning 🕉️ #shorts",
-      "kind": "Short",
-      "views": 10
     },
     {
       "title": "Jab Zid Pe Aa Gayi Parvati | Cute Shiv Parvati Animation (Full Song) 🔱",
@@ -532,6 +532,16 @@
       "views": 5
     },
     {
+      "title": "Ganga on his head, a snake round his neck… Bholenath 🔱 #shorts",
+      "kind": "Short",
+      "views": 4
+    },
+    {
+      "title": "The night Ghatotkach forced Karna to use his last weapon 🌙 #shorts",
+      "kind": "Short",
+      "views": 4
+    },
+    {
       "title": "Chainsaws were NOT invented for trees 😳 #shorts",
       "kind": "Short",
       "views": 3
@@ -542,22 +552,12 @@
       "views": 3
     },
     {
-      "title": "Ganga on his head, a snake round his neck… Bholenath 🔱 #shorts",
-      "kind": "Short",
-      "views": 3
-    },
-    {
       "title": "Mercator maps wrong (Greenland 14x) #shorts",
       "kind": "Short",
       "views": 3
     },
     {
       "title": "Moon drifts 3 cm/yr away #shorts",
-      "kind": "Short",
-      "views": 3
-    },
-    {
-      "title": "The night Ghatotkach forced Karna to use his last weapon 🌙 #shorts",
       "kind": "Short",
       "views": 3
     },
@@ -755,14 +755,14 @@
       "subscribers": 1
     },
     "youtube": {
-      "updatedAt": "2026-12-18T06:39:28+05:30",
+      "updatedAt": "2026-12-18T12:44:25+05:30",
       "method": "public channel",
       "subscribers": 3,
       "subscribersShown": true,
       "listed": 55,
       "shorts": 52,
       "fullVideos": 3,
-      "views": 3312
+      "views": 3321
     }
   }
 }
