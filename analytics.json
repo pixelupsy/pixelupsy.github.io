@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-18T18:34:27+05:30",
-  "note": "YouTube’s public video list is fetched every 6 hours (public channel, 18 Dec, 6:34 pm). This run found 58 videos and 3,383 views on them. Instagram’s 30-day dashboard was checked at 13 Dec, 10:19 pm. Facebook’s view totals were read at 13 Dec, 10:19 pm. YouTube Studio’s 28-day views, 48-hour views (727), watch time, and audience were read at 13 Dec, 10:19 pm. Watch time and the Instagram and Facebook 30-day views are not on a public page, so a signed-in token would be required to refresh those on the schedule. None is stored in this public site. A view is not the same thing on each app, and the same film can be listed more than once. Earnings are not shown.",
+  "asOf": "2026-12-19T00:27:35+05:30",
+  "note": "YouTube’s public video list is fetched every 6 hours (public channel, 19 Dec, 12:27 am). This run found 62 videos and 3,944 views on them. Instagram’s 30-day dashboard was checked at 13 Dec, 10:19 pm. Facebook’s view totals were read at 13 Dec, 10:19 pm. YouTube Studio’s 28-day views, 48-hour views (727), watch time, and audience were read at 13 Dec, 10:19 pm. Watch time and the Instagram and Facebook 30-day views are not on a public page, so a signed-in token would be required to refresh those on the schedule. None is stored in this public site. A view is not the same thing on each app, and the same film can be listed more than once. Earnings are not shown.",
   "instagramNote": "Instagram’s top reels by views, last 30 days, read 13 Dec, 10:19 pm from the signed-in dashboard. The dashboard did not show titles: 195, 147, 145, 126, 117.",
   "totals": [
     {
@@ -10,8 +10,8 @@
     },
     {
       "label": "Views",
-      "value": "5,118",
-      "detail": "YouTube 3,383 on 58 public videos + Instagram 974 (30 days, 13 Dec, 10:19 pm) + Facebook 761 (30 days, 13 Dec, 10:19 pm)"
+      "value": "5,679",
+      "detail": "YouTube 3,944 on 62 public videos + Instagram 974 (30 days, 13 Dec, 10:19 pm) + Facebook 761 (30 days, 13 Dec, 10:19 pm)"
     },
     {
       "label": "Interactions",
@@ -20,8 +20,8 @@
     },
     {
       "label": "Listings",
-      "value": "99",
-      "detail": "YouTube 58 + Instagram 16 posts + Facebook publishing activity 25"
+      "value": "103",
+      "detail": "YouTube 62 + Instagram 16 posts + Facebook publishing activity 25"
     },
     {
       "label": "Watch time",
@@ -188,15 +188,15 @@
         },
         {
           "label": "Views on published videos",
-          "value": "3,383"
+          "value": "3,944"
         },
         {
           "label": "Videos listed",
-          "value": "58"
+          "value": "62"
         },
         {
           "label": "Shorts",
-          "value": "55"
+          "value": "59"
         },
         {
           "label": "Full videos",
@@ -334,7 +334,7 @@
     {
       "title": "Mango Shake vs Ganna Juice 🥭😎 Thanda Thanda Mango Shake | Bhuvan Bam #shorts",
       "kind": "Short",
-      "views": 648
+      "views": 650
     },
     {
       "title": "Taurus weekly horoscope #shorts",
@@ -347,14 +347,29 @@
       "views": 259
     },
     {
+      "title": "The longest epic ever written in human history 📚 #shorts",
+      "kind": "Short",
+      "views": 246
+    },
+    {
       "title": "She said \"just friends\"… he found happiness in her no 🤍 #shorts",
       "kind": "Short",
       "views": 175
     },
     {
+      "title": "Did you know Lord Hanuman had a son? Makardhwaj 🚩 #shorts",
+      "kind": "Short",
+      "views": 164
+    },
+    {
       "title": "\"Sheher mein hoon main tere\" 💌 drawn on paper #shorts",
       "kind": "Short",
       "views": 151
+    },
+    {
+      "title": "Playing board games can actually lower dementia risk 🎲 #shorts",
+      "kind": "Short",
+      "views": 95
     },
     {
       "title": "All bacteria stacked = 10 billion light-years #shorts",
@@ -405,6 +420,11 @@
       "title": "Oldest dog Bluey 29.5 yrs #shorts",
       "kind": "Short",
       "views": 53
+    },
+    {
+      "title": "Painting ONE wind turbine blade black saves 70% of birds 🦅 #shorts",
+      "kind": "Short",
+      "views": 52
     },
     {
       "title": "Cut this worm in half and it regrows TWO whole worms 🤯 #shorts",
@@ -482,6 +502,11 @@
       "views": 11
     },
     {
+      "title": "T. rex probably had feathers 🦖 #shorts",
+      "kind": "Short",
+      "views": 11
+    },
+    {
       "title": "You do NOT lose most body heat through your head ❄️ #shorts",
       "kind": "Short",
       "views": 11
@@ -492,14 +517,14 @@
       "views": 10
     },
     {
-      "title": "T. rex probably had feathers 🦖 #shorts",
-      "kind": "Short",
-      "views": 10
-    },
-    {
       "title": "Why cats prefer sleeping on their left side 🐱 #shorts",
       "kind": "Short",
-      "views": 8
+      "views": 9
+    },
+    {
+      "title": "Earth's magnetic poles are overdue for a flip 🌍 #shorts",
+      "kind": "Short",
+      "views": 7
     },
     {
       "title": "Rangrez Mere (Full Song) | Tanu Weds Manu",
@@ -508,11 +533,6 @@
     },
     {
       "title": "Comets smell like rotten eggs #shorts",
-      "kind": "Short",
-      "views": 6
-    },
-    {
-      "title": "Earth's magnetic poles are overdue for a flip 🌍 #shorts",
       "kind": "Short",
       "views": 6
     },
@@ -547,11 +567,6 @@
       "views": 4
     },
     {
-      "title": "Chainsaws were NOT invented for trees 😳 #shorts",
-      "kind": "Short",
-      "views": 3
-    },
-    {
       "title": "Daily Gita: The soul cannot be destroyed 🙏 #shorts",
       "kind": "Short",
       "views": 3
@@ -570,6 +585,11 @@
       "title": "Why Hanuman ji is covered in orange sindoor 🚩 #shorts",
       "kind": "Short",
       "views": 3
+    },
+    {
+      "title": "Chainsaws were NOT invented for trees 😳 #shorts",
+      "kind": "Short",
+      "views": 2
     },
     {
       "title": "Mauna Kea/Loa taller than Everest (10.2 km) #shorts",
@@ -770,14 +790,14 @@
       "subscribers": 1
     },
     "youtube": {
-      "updatedAt": "2026-12-18T18:34:27+05:30",
+      "updatedAt": "2026-12-19T00:27:35+05:30",
       "method": "public channel",
       "subscribers": 3,
       "subscribersShown": true,
-      "listed": 58,
-      "shorts": 55,
+      "listed": 62,
+      "shorts": 59,
       "fullVideos": 3,
-      "views": 3383
+      "views": 3944
     }
   }
 }
