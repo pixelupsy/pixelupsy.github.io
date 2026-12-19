@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-19T12:29:23+05:30",
-  "note": "YouTube’s public video list is fetched every 6 hours (public channel, 19 Dec, 12:29 pm). This run found 62 videos and 3,977 views on them. Instagram’s 30-day dashboard was checked at 13 Dec, 10:19 pm. Facebook’s view totals were read at 13 Dec, 10:19 pm. YouTube Studio’s 28-day views, 48-hour views (727), watch time, and audience were read at 13 Dec, 10:19 pm. Watch time and the Instagram and Facebook 30-day views are not on a public page, so a signed-in token would be required to refresh those on the schedule. None is stored in this public site. A view is not the same thing on each app, and the same film can be listed more than once. Earnings are not shown.",
+  "asOf": "2026-12-19T18:26:28+05:30",
+  "note": "YouTube’s public video list is fetched every 6 hours (public channel, 19 Dec, 6:26 pm). This run found 65 videos and 4,287 views on them. Instagram’s 30-day dashboard was checked at 13 Dec, 10:19 pm. Facebook’s view totals were read at 13 Dec, 10:19 pm. YouTube Studio’s 28-day views, 48-hour views (727), watch time, and audience were read at 13 Dec, 10:19 pm. Watch time and the Instagram and Facebook 30-day views are not on a public page, so a signed-in token would be required to refresh those on the schedule. None is stored in this public site. A view is not the same thing on each app, and the same film can be listed more than once. Earnings are not shown.",
   "instagramNote": "Instagram’s top reels by views, last 30 days, read 13 Dec, 10:19 pm from the signed-in dashboard. The dashboard did not show titles: 195, 147, 145, 126, 117.",
   "totals": [
     {
@@ -10,8 +10,8 @@
     },
     {
       "label": "Views",
-      "value": "5,712",
-      "detail": "YouTube 3,977 on 62 public videos + Instagram 974 (30 days, 13 Dec, 10:19 pm) + Facebook 761 (30 days, 13 Dec, 10:19 pm)"
+      "value": "6,022",
+      "detail": "YouTube 4,287 on 65 public videos + Instagram 974 (30 days, 13 Dec, 10:19 pm) + Facebook 761 (30 days, 13 Dec, 10:19 pm)"
     },
     {
       "label": "Interactions",
@@ -20,8 +20,8 @@
     },
     {
       "label": "Listings",
-      "value": "103",
-      "detail": "YouTube 62 + Instagram 16 posts + Facebook publishing activity 25"
+      "value": "106",
+      "detail": "YouTube 65 + Instagram 16 posts + Facebook publishing activity 25"
     },
     {
       "label": "Watch time",
@@ -188,15 +188,15 @@
         },
         {
           "label": "Views on published videos",
-          "value": "3,977"
+          "value": "4,287"
         },
         {
           "label": "Videos listed",
-          "value": "62"
+          "value": "65"
         },
         {
           "label": "Shorts",
-          "value": "59"
+          "value": "62"
         },
         {
           "label": "Full videos",
@@ -362,9 +362,14 @@
       "views": 175
     },
     {
+      "title": "Why didn't Krishna stop the Mahabharat dice game? 🎲 #shorts",
+      "kind": "Short",
+      "views": 170
+    },
+    {
       "title": "\"Sheher mein hoon main tere\" 💌 drawn on paper #shorts",
       "kind": "Short",
-      "views": 151
+      "views": 162
     },
     {
       "title": "Playing board games can actually lower dementia risk 🎲 #shorts",
@@ -389,7 +394,7 @@
     {
       "title": "He melted the moon into earrings… \"yun hi\" 🌙 #shorts",
       "kind": "Short",
-      "views": 74
+      "views": 75
     },
     {
       "title": "Newborns see some colour, esp. red #shorts",
@@ -397,14 +402,24 @@
       "views": 66
     },
     {
-      "title": "Virgo weekly horoscope #shorts",
+      "title": "A room so quiet the sound is NEGATIVE decibels (-20.6 dB) 🔇 #shorts",
       "kind": "Short",
       "views": 64
     },
     {
       "title": "Hippopotomonstrosesquippedaliophobia #shorts",
       "kind": "Short",
-      "views": 62
+      "views": 64
+    },
+    {
+      "title": "Virgo weekly horoscope #shorts",
+      "kind": "Short",
+      "views": 64
+    },
+    {
+      "title": "A single horse actually has up to 24 horsepower 🐎 #shorts",
+      "kind": "Short",
+      "views": 60
     },
     {
       "title": "Body's raw ingredients cost £116k #shorts",
@@ -497,17 +512,17 @@
       "views": 13
     },
     {
+      "title": "You do NOT lose most body heat through your head ❄️ #shorts",
+      "kind": "Short",
+      "views": 12
+    },
+    {
       "title": "33 crore gods or 33 types? The real Sanskrit meaning 🕉️ #shorts",
       "kind": "Short",
       "views": 11
     },
     {
       "title": "A dark lamp. Then it shines. #shorts",
-      "kind": "Short",
-      "views": 11
-    },
-    {
-      "title": "You do NOT lose most body heat through your head ❄️ #shorts",
       "kind": "Short",
       "views": 11
     },
@@ -557,12 +572,12 @@
       "views": 5
     },
     {
-      "title": "Ganga on his head, a snake round his neck… Bholenath 🔱 #shorts",
+      "title": "The night Ghatotkach forced Karna to use his last weapon 🌙 #shorts",
       "kind": "Short",
-      "views": 4
+      "views": 5
     },
     {
-      "title": "The night Ghatotkach forced Karna to use his last weapon 🌙 #shorts",
+      "title": "Ganga on his head, a snake round his neck… Bholenath 🔱 #shorts",
       "kind": "Short",
       "views": 4
     },
@@ -790,14 +805,14 @@
       "subscribers": 1
     },
     "youtube": {
-      "updatedAt": "2026-12-19T12:29:23+05:30",
+      "updatedAt": "2026-12-19T18:26:28+05:30",
       "method": "public channel",
       "subscribers": 3,
       "subscribersShown": true,
-      "listed": 62,
-      "shorts": 59,
+      "listed": 65,
+      "shorts": 62,
       "fullVideos": 3,
-      "views": 3977
+      "views": 4287
     }
   }
 }
