@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-19T06:37:24+05:30",
-  "note": "YouTube’s public video list is fetched every 6 hours (public channel, 19 Dec, 6:37 am). This run found 62 videos and 3,974 views on them. Instagram’s 30-day dashboard was checked at 13 Dec, 10:19 pm. Facebook’s view totals were read at 13 Dec, 10:19 pm. YouTube Studio’s 28-day views, 48-hour views (727), watch time, and audience were read at 13 Dec, 10:19 pm. Watch time and the Instagram and Facebook 30-day views are not on a public page, so a signed-in token would be required to refresh those on the schedule. None is stored in this public site. A view is not the same thing on each app, and the same film can be listed more than once. Earnings are not shown.",
+  "asOf": "2026-12-19T12:29:23+05:30",
+  "note": "YouTube’s public video list is fetched every 6 hours (public channel, 19 Dec, 12:29 pm). This run found 62 videos and 3,977 views on them. Instagram’s 30-day dashboard was checked at 13 Dec, 10:19 pm. Facebook’s view totals were read at 13 Dec, 10:19 pm. YouTube Studio’s 28-day views, 48-hour views (727), watch time, and audience were read at 13 Dec, 10:19 pm. Watch time and the Instagram and Facebook 30-day views are not on a public page, so a signed-in token would be required to refresh those on the schedule. None is stored in this public site. A view is not the same thing on each app, and the same film can be listed more than once. Earnings are not shown.",
   "instagramNote": "Instagram’s top reels by views, last 30 days, read 13 Dec, 10:19 pm from the signed-in dashboard. The dashboard did not show titles: 195, 147, 145, 126, 117.",
   "totals": [
     {
@@ -10,8 +10,8 @@
     },
     {
       "label": "Views",
-      "value": "5,709",
-      "detail": "YouTube 3,974 on 62 public videos + Instagram 974 (30 days, 13 Dec, 10:19 pm) + Facebook 761 (30 days, 13 Dec, 10:19 pm)"
+      "value": "5,712",
+      "detail": "YouTube 3,977 on 62 public videos + Instagram 974 (30 days, 13 Dec, 10:19 pm) + Facebook 761 (30 days, 13 Dec, 10:19 pm)"
     },
     {
       "label": "Interactions",
@@ -188,7 +188,7 @@
         },
         {
           "label": "Views on published videos",
-          "value": "3,974"
+          "value": "3,977"
         },
         {
           "label": "Videos listed",
@@ -354,7 +354,7 @@
     {
       "title": "Did you know Lord Hanuman had a son? Makardhwaj 🚩 #shorts",
       "kind": "Short",
-      "views": 191
+      "views": 192
     },
     {
       "title": "She said \"just friends\"… he found happiness in her no 🤍 #shorts",
@@ -492,17 +492,17 @@
       "views": 14
     },
     {
+      "title": "T. rex probably had feathers 🦖 #shorts",
+      "kind": "Short",
+      "views": 13
+    },
+    {
       "title": "33 crore gods or 33 types? The real Sanskrit meaning 🕉️ #shorts",
       "kind": "Short",
       "views": 11
     },
     {
       "title": "A dark lamp. Then it shines. #shorts",
-      "kind": "Short",
-      "views": 11
-    },
-    {
-      "title": "T. rex probably had feathers 🦖 #shorts",
       "kind": "Short",
       "views": 11
     },
@@ -790,14 +790,14 @@
       "subscribers": 1
     },
     "youtube": {
-      "updatedAt": "2026-12-19T06:37:24+05:30",
+      "updatedAt": "2026-12-19T12:29:23+05:30",
       "method": "public channel",
       "subscribers": 3,
       "subscribersShown": true,
       "listed": 62,
       "shorts": 59,
       "fullVideos": 3,
-      "views": 3974
+      "views": 3977
     }
   }
 }
