@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-19T18:26:28+05:30",
-  "note": "YouTube’s public video list is fetched every 6 hours (public channel, 19 Dec, 6:26 pm). This run found 65 videos and 4,287 views on them. Instagram’s 30-day dashboard was checked at 13 Dec, 10:19 pm. Facebook’s view totals were read at 13 Dec, 10:19 pm. YouTube Studio’s 28-day views, 48-hour views (727), watch time, and audience were read at 13 Dec, 10:19 pm. Watch time and the Instagram and Facebook 30-day views are not on a public page, so a signed-in token would be required to refresh those on the schedule. None is stored in this public site. A view is not the same thing on each app, and the same film can be listed more than once. Earnings are not shown.",
+  "asOf": "2026-12-20T00:21:03+05:30",
+  "note": "YouTube’s public video list is fetched every 6 hours (public channel, 20 Dec, 12:21 am). This run found 68 videos and 5,117 views on them. Instagram’s 30-day dashboard was checked at 13 Dec, 10:19 pm. Facebook’s view totals were read at 13 Dec, 10:19 pm. YouTube Studio’s 28-day views, 48-hour views (727), watch time, and audience were read at 13 Dec, 10:19 pm. Watch time and the Instagram and Facebook 30-day views are not on a public page, so a signed-in token would be required to refresh those on the schedule. None is stored in this public site. A view is not the same thing on each app, and the same film can be listed more than once. Earnings are not shown.",
   "instagramNote": "Instagram’s top reels by views, last 30 days, read 13 Dec, 10:19 pm from the signed-in dashboard. The dashboard did not show titles: 195, 147, 145, 126, 117.",
   "totals": [
     {
@@ -10,8 +10,8 @@
     },
     {
       "label": "Views",
-      "value": "6,022",
-      "detail": "YouTube 4,287 on 65 public videos + Instagram 974 (30 days, 13 Dec, 10:19 pm) + Facebook 761 (30 days, 13 Dec, 10:19 pm)"
+      "value": "6,852",
+      "detail": "YouTube 5,117 on 68 public videos + Instagram 974 (30 days, 13 Dec, 10:19 pm) + Facebook 761 (30 days, 13 Dec, 10:19 pm)"
     },
     {
       "label": "Interactions",
@@ -20,8 +20,8 @@
     },
     {
       "label": "Listings",
-      "value": "106",
-      "detail": "YouTube 65 + Instagram 16 posts + Facebook publishing activity 25"
+      "value": "109",
+      "detail": "YouTube 68 + Instagram 16 posts + Facebook publishing activity 25"
     },
     {
       "label": "Watch time",
@@ -188,19 +188,19 @@
         },
         {
           "label": "Views on published videos",
-          "value": "4,287"
+          "value": "5,117"
         },
         {
           "label": "Videos listed",
-          "value": "65"
+          "value": "68"
         },
         {
           "label": "Shorts",
-          "value": "62"
+          "value": "64"
         },
         {
           "label": "Full videos",
-          "value": "3"
+          "value": "4"
         },
         {
           "label": "Views, last 28 days",
@@ -327,6 +327,11 @@
   ],
   "youtube": [
     {
+      "title": "The 1912 inventor who jumped off the Eiffel Tower in a homemade suit 🗼 #shorts",
+      "kind": "Short",
+      "views": 737
+    },
+    {
       "title": "Aries weekly horoscope #shorts",
       "kind": "Short",
       "views": 717
@@ -349,7 +354,12 @@
     {
       "title": "The longest epic ever written in human history 📚 #shorts",
       "kind": "Short",
-      "views": 246
+      "views": 247
+    },
+    {
+      "title": "Why didn't Krishna stop the Mahabharat dice game? 🎲 #shorts",
+      "kind": "Short",
+      "views": 229
     },
     {
       "title": "Did you know Lord Hanuman had a son? Makardhwaj 🚩 #shorts",
@@ -362,19 +372,9 @@
       "views": 175
     },
     {
-      "title": "Why didn't Krishna stop the Mahabharat dice game? 🎲 #shorts",
-      "kind": "Short",
-      "views": 170
-    },
-    {
       "title": "\"Sheher mein hoon main tere\" 💌 drawn on paper #shorts",
       "kind": "Short",
-      "views": 162
-    },
-    {
-      "title": "Playing board games can actually lower dementia risk 🎲 #shorts",
-      "kind": "Short",
-      "views": 95
+      "views": 164
     },
     {
       "title": "All bacteria stacked = 10 billion light-years #shorts",
@@ -395,6 +395,11 @@
       "title": "He melted the moon into earrings… \"yun hi\" 🌙 #shorts",
       "kind": "Short",
       "views": 75
+    },
+    {
+      "title": "Playing board games can actually lower dementia risk 🎲 #shorts",
+      "kind": "Short",
+      "views": 70
     },
     {
       "title": "Newborns see some colour, esp. red #shorts",
@@ -419,7 +424,7 @@
     {
       "title": "A single horse actually has up to 24 horsepower 🐎 #shorts",
       "kind": "Short",
-      "views": 60
+      "views": 61
     },
     {
       "title": "Body's raw ingredients cost £116k #shorts",
@@ -437,14 +442,19 @@
       "views": 53
     },
     {
-      "title": "Painting ONE wind turbine blade black saves 70% of birds 🦅 #shorts",
+      "title": "Cut this worm in half and it regrows TWO whole worms 🤯 #shorts",
       "kind": "Short",
       "views": 52
     },
     {
-      "title": "Cut this worm in half and it regrows TWO whole worms 🤯 #shorts",
+      "title": "Daily Gita: One angry decision can cost you everything 🌊 #shorts",
       "kind": "Short",
-      "views": 51
+      "views": 52
+    },
+    {
+      "title": "Painting ONE wind turbine blade black saves 70% of birds 🦅 #shorts",
+      "kind": "Short",
+      "views": 52
     },
     {
       "title": "Draupadi ka prashn 🪷 #shorts",
@@ -529,7 +539,7 @@
     {
       "title": "Jab Zid Pe Aa Gayi Parvati | Cute Shiv Parvati Animation (Full Song) 🔱",
       "kind": "Video",
-      "views": 10
+      "views": 11
     },
     {
       "title": "Why cats prefer sleeping on their left side 🐱 #shorts",
@@ -552,6 +562,11 @@
       "views": 6
     },
     {
+      "title": "The night Ghatotkach forced Karna to use his last weapon 🌙 #shorts",
+      "kind": "Short",
+      "views": 6
+    },
+    {
       "title": "Daily Gita: However deep the dark, light always returns ✨ #shorts",
       "kind": "Short",
       "views": 5
@@ -568,11 +583,6 @@
     },
     {
       "title": "She takes the long way… past his door 🙈 Bewajah #shorts",
-      "kind": "Short",
-      "views": 5
-    },
-    {
-      "title": "The night Ghatotkach forced Karna to use his last weapon 🌙 #shorts",
       "kind": "Short",
       "views": 5
     },
@@ -644,6 +654,11 @@
     {
       "title": "Why teams wearing red actually win more matches 🔴 #shorts",
       "kind": "Short",
+      "views": 0
+    },
+    {
+      "title": "राशिफल 2027 | सभी 12 राशियों का पूरा वार्षिक भविष्यफल | Rashifal 2027",
+      "kind": "Video",
       "views": 0
     },
     {
@@ -805,14 +820,14 @@
       "subscribers": 1
     },
     "youtube": {
-      "updatedAt": "2026-12-19T18:26:28+05:30",
+      "updatedAt": "2026-12-20T00:21:03+05:30",
       "method": "public channel",
       "subscribers": 3,
       "subscribersShown": true,
-      "listed": 65,
-      "shorts": 62,
-      "fullVideos": 3,
-      "views": 4287
+      "listed": 68,
+      "shorts": 64,
+      "fullVideos": 4,
+      "views": 5117
     }
   }
 }
