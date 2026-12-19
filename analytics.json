@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-19T00:27:35+05:30",
-  "note": "YouTube’s public video list is fetched every 6 hours (public channel, 19 Dec, 12:27 am). This run found 62 videos and 3,944 views on them. Instagram’s 30-day dashboard was checked at 13 Dec, 10:19 pm. Facebook’s view totals were read at 13 Dec, 10:19 pm. YouTube Studio’s 28-day views, 48-hour views (727), watch time, and audience were read at 13 Dec, 10:19 pm. Watch time and the Instagram and Facebook 30-day views are not on a public page, so a signed-in token would be required to refresh those on the schedule. None is stored in this public site. A view is not the same thing on each app, and the same film can be listed more than once. Earnings are not shown.",
+  "asOf": "2026-12-19T06:37:24+05:30",
+  "note": "YouTube’s public video list is fetched every 6 hours (public channel, 19 Dec, 6:37 am). This run found 62 videos and 3,974 views on them. Instagram’s 30-day dashboard was checked at 13 Dec, 10:19 pm. Facebook’s view totals were read at 13 Dec, 10:19 pm. YouTube Studio’s 28-day views, 48-hour views (727), watch time, and audience were read at 13 Dec, 10:19 pm. Watch time and the Instagram and Facebook 30-day views are not on a public page, so a signed-in token would be required to refresh those on the schedule. None is stored in this public site. A view is not the same thing on each app, and the same film can be listed more than once. Earnings are not shown.",
   "instagramNote": "Instagram’s top reels by views, last 30 days, read 13 Dec, 10:19 pm from the signed-in dashboard. The dashboard did not show titles: 195, 147, 145, 126, 117.",
   "totals": [
     {
@@ -10,8 +10,8 @@
     },
     {
       "label": "Views",
-      "value": "5,679",
-      "detail": "YouTube 3,944 on 62 public videos + Instagram 974 (30 days, 13 Dec, 10:19 pm) + Facebook 761 (30 days, 13 Dec, 10:19 pm)"
+      "value": "5,709",
+      "detail": "YouTube 3,974 on 62 public videos + Instagram 974 (30 days, 13 Dec, 10:19 pm) + Facebook 761 (30 days, 13 Dec, 10:19 pm)"
     },
     {
       "label": "Interactions",
@@ -188,7 +188,7 @@
         },
         {
           "label": "Views on published videos",
-          "value": "3,944"
+          "value": "3,974"
         },
         {
           "label": "Videos listed",
@@ -334,7 +334,7 @@
     {
       "title": "Mango Shake vs Ganna Juice 🥭😎 Thanda Thanda Mango Shake | Bhuvan Bam #shorts",
       "kind": "Short",
-      "views": 650
+      "views": 651
     },
     {
       "title": "Taurus weekly horoscope #shorts",
@@ -344,7 +344,7 @@
     {
       "title": "Leo weekly horoscope #shorts",
       "kind": "Short",
-      "views": 259
+      "views": 261
     },
     {
       "title": "The longest epic ever written in human history 📚 #shorts",
@@ -352,14 +352,14 @@
       "views": 246
     },
     {
+      "title": "Did you know Lord Hanuman had a son? Makardhwaj 🚩 #shorts",
+      "kind": "Short",
+      "views": 191
+    },
+    {
       "title": "She said \"just friends\"… he found happiness in her no 🤍 #shorts",
       "kind": "Short",
       "views": 175
-    },
-    {
-      "title": "Did you know Lord Hanuman had a son? Makardhwaj 🚩 #shorts",
-      "kind": "Short",
-      "views": 164
     },
     {
       "title": "\"Sheher mein hoon main tere\" 💌 drawn on paper #shorts",
@@ -790,14 +790,14 @@
       "subscribers": 1
     },
     "youtube": {
-      "updatedAt": "2026-12-19T00:27:35+05:30",
+      "updatedAt": "2026-12-19T06:37:24+05:30",
       "method": "public channel",
       "subscribers": 3,
       "subscribersShown": true,
       "listed": 62,
       "shorts": 59,
       "fullVideos": 3,
-      "views": 3944
+      "views": 3974
     }
   }
 }
