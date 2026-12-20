@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-20T06:36:13+05:30",
-  "note": "YouTube’s public video list is fetched every 6 hours (public channel, 20 Dec, 6:36 am). This run found 68 videos and 5,150 views on them. Instagram’s 30-day dashboard was checked at 13 Dec, 10:19 pm. Facebook’s view totals were read at 13 Dec, 10:19 pm. YouTube Studio’s 28-day views, 48-hour views (727), watch time, and audience were read at 13 Dec, 10:19 pm. Watch time and the Instagram and Facebook 30-day views are not on a public page, so a signed-in token would be required to refresh those on the schedule. None is stored in this public site. A view is not the same thing on each app, and the same film can be listed more than once. Earnings are not shown.",
+  "asOf": "2026-12-20T12:31:06+05:30",
+  "note": "YouTube’s public video list is fetched every 6 hours (public channel, 20 Dec, 12:31 pm). This run found 68 videos and 5,159 views on them. Instagram’s 30-day dashboard was checked at 13 Dec, 10:19 pm. Facebook’s view totals were read at 13 Dec, 10:19 pm. YouTube Studio’s 28-day views, 48-hour views (727), watch time, and audience were read at 13 Dec, 10:19 pm. Watch time and the Instagram and Facebook 30-day views are not on a public page, so a signed-in token would be required to refresh those on the schedule. None is stored in this public site. A view is not the same thing on each app, and the same film can be listed more than once. Earnings are not shown.",
   "instagramNote": "Instagram’s top reels by views, last 30 days, read 13 Dec, 10:19 pm from the signed-in dashboard. The dashboard did not show titles: 195, 147, 145, 126, 117.",
   "totals": [
     {
@@ -10,8 +10,8 @@
     },
     {
       "label": "Views",
-      "value": "6,885",
-      "detail": "YouTube 5,150 on 68 public videos + Instagram 974 (30 days, 13 Dec, 10:19 pm) + Facebook 761 (30 days, 13 Dec, 10:19 pm)"
+      "value": "6,894",
+      "detail": "YouTube 5,159 on 68 public videos + Instagram 974 (30 days, 13 Dec, 10:19 pm) + Facebook 761 (30 days, 13 Dec, 10:19 pm)"
     },
     {
       "label": "Interactions",
@@ -188,7 +188,7 @@
         },
         {
           "label": "Views on published videos",
-          "value": "5,150"
+          "value": "5,159"
         },
         {
           "label": "Videos listed",
@@ -354,7 +354,7 @@
     {
       "title": "Why didn't Krishna stop the Mahabharat dice game? 🎲 #shorts",
       "kind": "Short",
-      "views": 248
+      "views": 252
     },
     {
       "title": "The longest epic ever written in human history 📚 #shorts",
@@ -369,12 +369,12 @@
     {
       "title": "She said \"just friends\"… he found happiness in her no 🤍 #shorts",
       "kind": "Short",
-      "views": 175
+      "views": 176
     },
     {
       "title": "\"Sheher mein hoon main tere\" 💌 drawn on paper #shorts",
       "kind": "Short",
-      "views": 167
+      "views": 170
     },
     {
       "title": "All bacteria stacked = 10 billion light-years #shorts",
@@ -439,7 +439,7 @@
     {
       "title": "Oldest dog Bluey 29.5 yrs #shorts",
       "kind": "Short",
-      "views": 55
+      "views": 56
     },
     {
       "title": "Pisces weekly horoscope #shorts",
@@ -820,14 +820,14 @@
       "subscribers": 1
     },
     "youtube": {
-      "updatedAt": "2026-12-20T06:36:13+05:30",
+      "updatedAt": "2026-12-20T12:31:06+05:30",
       "method": "public channel",
       "subscribers": 3,
       "subscribersShown": true,
       "listed": 68,
       "shorts": 64,
       "fullVideos": 4,
-      "views": 5150
+      "views": 5159
     }
   }
 }
