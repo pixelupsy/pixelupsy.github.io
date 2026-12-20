@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-20T18:29:00+05:30",
-  "note": "YouTube’s public video list is fetched every 6 hours (public channel, 20 Dec, 6:29 pm). This run found 71 videos and 5,268 views on them. Instagram’s 30-day dashboard was checked at 13 Dec, 10:19 pm. Facebook’s view totals were read at 13 Dec, 10:19 pm. YouTube Studio’s 28-day views, 48-hour views (727), watch time, and audience were read at 13 Dec, 10:19 pm. Watch time and the Instagram and Facebook 30-day views are not on a public page, so a signed-in token would be required to refresh those on the schedule. None is stored in this public site. A view is not the same thing on each app, and the same film can be listed more than once. Earnings are not shown.",
+  "asOf": "2026-12-21T00:27:03+05:30",
+  "note": "YouTube’s public video list is fetched every 6 hours (public channel, 21 Dec, 12:27 am). This run found 73 videos and 5,535 views on them. Instagram’s 30-day dashboard was checked at 13 Dec, 10:19 pm. Facebook’s view totals were read at 13 Dec, 10:19 pm. YouTube Studio’s 28-day views, 48-hour views (727), watch time, and audience were read at 13 Dec, 10:19 pm. Watch time and the Instagram and Facebook 30-day views are not on a public page, so a signed-in token would be required to refresh those on the schedule. None is stored in this public site. A view is not the same thing on each app, and the same film can be listed more than once. Earnings are not shown.",
   "instagramNote": "Instagram’s top reels by views, last 30 days, read 13 Dec, 10:19 pm from the signed-in dashboard. The dashboard did not show titles: 195, 147, 145, 126, 117.",
   "totals": [
     {
@@ -10,8 +10,8 @@
     },
     {
       "label": "Views",
-      "value": "7,003",
-      "detail": "YouTube 5,268 on 71 public videos + Instagram 974 (30 days, 13 Dec, 10:19 pm) + Facebook 761 (30 days, 13 Dec, 10:19 pm)"
+      "value": "7,270",
+      "detail": "YouTube 5,535 on 73 public videos + Instagram 974 (30 days, 13 Dec, 10:19 pm) + Facebook 761 (30 days, 13 Dec, 10:19 pm)"
     },
     {
       "label": "Interactions",
@@ -20,8 +20,8 @@
     },
     {
       "label": "Listings",
-      "value": "112",
-      "detail": "YouTube 71 + Instagram 16 posts + Facebook publishing activity 25"
+      "value": "114",
+      "detail": "YouTube 73 + Instagram 16 posts + Facebook publishing activity 25"
     },
     {
       "label": "Watch time",
@@ -188,15 +188,15 @@
         },
         {
           "label": "Views on published videos",
-          "value": "5,268"
+          "value": "5,535"
         },
         {
           "label": "Videos listed",
-          "value": "71"
+          "value": "73"
         },
         {
           "label": "Shorts",
-          "value": "67"
+          "value": "69"
         },
         {
           "label": "Full videos",
@@ -327,11 +327,6 @@
   ],
   "youtube": [
     {
-      "title": "The 1912 inventor who jumped off the Eiffel Tower in a homemade suit 🗼 #shorts",
-      "kind": "Short",
-      "views": 737
-    },
-    {
       "title": "Aries weekly horoscope #shorts",
       "kind": "Short",
       "views": 717
@@ -339,7 +334,12 @@
     {
       "title": "Mango Shake vs Ganna Juice 🥭😎 Thanda Thanda Mango Shake | Bhuvan Bam #shorts",
       "kind": "Short",
-      "views": 651
+      "views": 654
+    },
+    {
+      "title": "The 1912 inventor who jumped off the Eiffel Tower in a homemade suit 🗼 #shorts",
+      "kind": "Short",
+      "views": 637
     },
     {
       "title": "Taurus weekly horoscope #shorts",
@@ -347,14 +347,14 @@
       "views": 269
     },
     {
+      "title": "Why didn't Krishna stop the Mahabharat dice game? 🎲 #shorts",
+      "kind": "Short",
+      "views": 262
+    },
+    {
       "title": "Leo weekly horoscope #shorts",
       "kind": "Short",
       "views": 261
-    },
-    {
-      "title": "Why didn't Krishna stop the Mahabharat dice game? 🎲 #shorts",
-      "kind": "Short",
-      "views": 257
     },
     {
       "title": "The longest epic ever written in human history 📚 #shorts",
@@ -367,6 +367,11 @@
       "views": 192
     },
     {
+      "title": "How much of Kali Yuga is actually left? ⏳ #shorts",
+      "kind": "Short",
+      "views": 177
+    },
+    {
       "title": "She said \"just friends\"… he found happiness in her no 🤍 #shorts",
       "kind": "Short",
       "views": 176
@@ -375,6 +380,11 @@
       "title": "\"Sheher mein hoon main tere\" 💌 drawn on paper #shorts",
       "kind": "Short",
       "views": 170
+    },
+    {
+      "title": "Can a giant python actually swallow a human whole? 🐍 #shorts",
+      "kind": "Short",
+      "views": 152
     },
     {
       "title": "Orcas literally started wearing dead salmon as hats 🐋🎩 #shorts",
@@ -427,14 +437,9 @@
       "views": 64
     },
     {
-      "title": "A single horse actually has up to 24 horsepower 🐎 #shorts",
-      "kind": "Short",
-      "views": 61
-    },
-    {
       "title": "Daily Gita: One angry decision can cost you everything 🌊 #shorts",
       "kind": "Short",
-      "views": 58
+      "views": 57
     },
     {
       "title": "Body's raw ingredients cost £116k #shorts",
@@ -450,6 +455,11 @@
       "title": "Pisces weekly horoscope #shorts",
       "kind": "Short",
       "views": 55
+    },
+    {
+      "title": "A single horse actually has up to 24 horsepower 🐎 #shorts",
+      "kind": "Short",
+      "views": 53
     },
     {
       "title": "Cut this worm in half and it regrows TWO whole worms 🤯 #shorts",
@@ -470,6 +480,11 @@
       "title": "Gemini weekly horoscope #shorts",
       "kind": "Short",
       "views": 42
+    },
+    {
+      "title": "माँ ने 7 बच्चे नदी में क्यों बहाए? | महाभारत भाग 1: गंगा और शांतनु #shorts",
+      "kind": "Short",
+      "views": 40
     },
     {
       "title": "Scorpio weekly horoscope #shorts",
@@ -549,7 +564,7 @@
     {
       "title": "Why cats prefer sleeping on their left side 🐱 #shorts",
       "kind": "Short",
-      "views": 10
+      "views": 9
     },
     {
       "title": "Earth's magnetic poles are overdue for a flip 🌍 #shorts",
@@ -637,17 +652,12 @@
       "views": 0
     },
     {
-      "title": "How much of Kali Yuga is actually left? ⏳ #shorts",
-      "kind": "Short",
-      "views": 0
-    },
-    {
       "title": "The Ant and the Grasshopper 🐜🎻 | Kids Story #shorts",
       "kind": "Short",
       "views": 0
     },
     {
-      "title": "The Fox and the Grapes 🦊🍇 | Kids Story #shorts",
+      "title": "The day Lord Hanuman forgot his own superpowers 🌊🚩 #shorts",
       "kind": "Short",
       "views": 0
     },
@@ -835,14 +845,14 @@
       "subscribers": 1
     },
     "youtube": {
-      "updatedAt": "2026-12-20T18:29:00+05:30",
+      "updatedAt": "2026-12-21T00:27:03+05:30",
       "method": "public channel",
       "subscribers": 3,
       "subscribersShown": true,
-      "listed": 71,
-      "shorts": 67,
+      "listed": 73,
+      "shorts": 69,
       "fullVideos": 4,
-      "views": 5268
+      "views": 5535
     }
   }
 }
