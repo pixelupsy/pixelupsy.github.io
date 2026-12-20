@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-20T00:21:03+05:30",
-  "note": "YouTube’s public video list is fetched every 6 hours (public channel, 20 Dec, 12:21 am). This run found 68 videos and 5,117 views on them. Instagram’s 30-day dashboard was checked at 13 Dec, 10:19 pm. Facebook’s view totals were read at 13 Dec, 10:19 pm. YouTube Studio’s 28-day views, 48-hour views (727), watch time, and audience were read at 13 Dec, 10:19 pm. Watch time and the Instagram and Facebook 30-day views are not on a public page, so a signed-in token would be required to refresh those on the schedule. None is stored in this public site. A view is not the same thing on each app, and the same film can be listed more than once. Earnings are not shown.",
+  "asOf": "2026-12-20T06:36:13+05:30",
+  "note": "YouTube’s public video list is fetched every 6 hours (public channel, 20 Dec, 6:36 am). This run found 68 videos and 5,150 views on them. Instagram’s 30-day dashboard was checked at 13 Dec, 10:19 pm. Facebook’s view totals were read at 13 Dec, 10:19 pm. YouTube Studio’s 28-day views, 48-hour views (727), watch time, and audience were read at 13 Dec, 10:19 pm. Watch time and the Instagram and Facebook 30-day views are not on a public page, so a signed-in token would be required to refresh those on the schedule. None is stored in this public site. A view is not the same thing on each app, and the same film can be listed more than once. Earnings are not shown.",
   "instagramNote": "Instagram’s top reels by views, last 30 days, read 13 Dec, 10:19 pm from the signed-in dashboard. The dashboard did not show titles: 195, 147, 145, 126, 117.",
   "totals": [
     {
@@ -10,8 +10,8 @@
     },
     {
       "label": "Views",
-      "value": "6,852",
-      "detail": "YouTube 5,117 on 68 public videos + Instagram 974 (30 days, 13 Dec, 10:19 pm) + Facebook 761 (30 days, 13 Dec, 10:19 pm)"
+      "value": "6,885",
+      "detail": "YouTube 5,150 on 68 public videos + Instagram 974 (30 days, 13 Dec, 10:19 pm) + Facebook 761 (30 days, 13 Dec, 10:19 pm)"
     },
     {
       "label": "Interactions",
@@ -188,7 +188,7 @@
         },
         {
           "label": "Views on published videos",
-          "value": "5,117"
+          "value": "5,150"
         },
         {
           "label": "Videos listed",
@@ -352,14 +352,14 @@
       "views": 261
     },
     {
+      "title": "Why didn't Krishna stop the Mahabharat dice game? 🎲 #shorts",
+      "kind": "Short",
+      "views": 248
+    },
+    {
       "title": "The longest epic ever written in human history 📚 #shorts",
       "kind": "Short",
       "views": 247
-    },
-    {
-      "title": "Why didn't Krishna stop the Mahabharat dice game? 🎲 #shorts",
-      "kind": "Short",
-      "views": 229
     },
     {
       "title": "Did you know Lord Hanuman had a son? Makardhwaj 🚩 #shorts",
@@ -374,7 +374,7 @@
     {
       "title": "\"Sheher mein hoon main tere\" 💌 drawn on paper #shorts",
       "kind": "Short",
-      "views": 164
+      "views": 167
     },
     {
       "title": "All bacteria stacked = 10 billion light-years #shorts",
@@ -427,9 +427,19 @@
       "views": 61
     },
     {
+      "title": "Daily Gita: One angry decision can cost you everything 🌊 #shorts",
+      "kind": "Short",
+      "views": 58
+    },
+    {
       "title": "Body's raw ingredients cost £116k #shorts",
       "kind": "Short",
       "views": 56
+    },
+    {
+      "title": "Oldest dog Bluey 29.5 yrs #shorts",
+      "kind": "Short",
+      "views": 55
     },
     {
       "title": "Pisces weekly horoscope #shorts",
@@ -437,17 +447,7 @@
       "views": 55
     },
     {
-      "title": "Oldest dog Bluey 29.5 yrs #shorts",
-      "kind": "Short",
-      "views": 53
-    },
-    {
       "title": "Cut this worm in half and it regrows TWO whole worms 🤯 #shorts",
-      "kind": "Short",
-      "views": 52
-    },
-    {
-      "title": "Daily Gita: One angry decision can cost you everything 🌊 #shorts",
       "kind": "Short",
       "views": 52
     },
@@ -517,9 +517,19 @@
       "views": 14
     },
     {
+      "title": "33 crore gods or 33 types? The real Sanskrit meaning 🕉️ #shorts",
+      "kind": "Short",
+      "views": 13
+    },
+    {
       "title": "T. rex probably had feathers 🦖 #shorts",
       "kind": "Short",
       "views": 13
+    },
+    {
+      "title": "Jab Zid Pe Aa Gayi Parvati | Cute Shiv Parvati Animation (Full Song) 🔱",
+      "kind": "Video",
+      "views": 12
     },
     {
       "title": "You do NOT lose most body heat through your head ❄️ #shorts",
@@ -527,18 +537,8 @@
       "views": 12
     },
     {
-      "title": "33 crore gods or 33 types? The real Sanskrit meaning 🕉️ #shorts",
-      "kind": "Short",
-      "views": 11
-    },
-    {
       "title": "A dark lamp. Then it shines. #shorts",
       "kind": "Short",
-      "views": 11
-    },
-    {
-      "title": "Jab Zid Pe Aa Gayi Parvati | Cute Shiv Parvati Animation (Full Song) 🔱",
-      "kind": "Video",
       "views": 11
     },
     {
@@ -820,14 +820,14 @@
       "subscribers": 1
     },
     "youtube": {
-      "updatedAt": "2026-12-20T00:21:03+05:30",
+      "updatedAt": "2026-12-20T06:36:13+05:30",
       "method": "public channel",
       "subscribers": 3,
       "subscribersShown": true,
       "listed": 68,
       "shorts": 64,
       "fullVideos": 4,
-      "views": 5117
+      "views": 5150
     }
   }
 }
