@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-21T18:43:53+05:30",
-  "note": "YouTube’s public video list is fetched every 6 hours (public channel, 21 Dec, 6:43 pm). This run found 75 videos and 6,135 views on them. Instagram’s 30-day dashboard was checked at 13 Dec, 10:19 pm. Facebook’s view totals were read at 13 Dec, 10:19 pm. YouTube Studio’s 28-day views, 48-hour views (727), watch time, and audience were read at 13 Dec, 10:19 pm. Watch time and the Instagram and Facebook 30-day views are not on a public page, so a signed-in token would be required to refresh those on the schedule. None is stored in this public site. A view is not the same thing on each app, and the same film can be listed more than once. Earnings are not shown.",
+  "asOf": "2026-12-22T00:28:39+05:30",
+  "note": "YouTube’s public video list is fetched every 6 hours (public channel, 22 Dec, 12:28 am). This run found 80 videos and 6,662 views on them. Instagram’s 30-day dashboard was checked at 13 Dec, 10:19 pm. Facebook’s view totals were read at 13 Dec, 10:19 pm. YouTube Studio’s 28-day views, 48-hour views (727), watch time, and audience were read at 13 Dec, 10:19 pm. Watch time and the Instagram and Facebook 30-day views are not on a public page, so a signed-in token would be required to refresh those on the schedule. None is stored in this public site. A view is not the same thing on each app, and the same film can be listed more than once. Earnings are not shown.",
   "instagramNote": "Instagram’s top reels by views, last 30 days, read 13 Dec, 10:19 pm from the signed-in dashboard. The dashboard did not show titles: 195, 147, 145, 126, 117.",
   "totals": [
     {
@@ -10,8 +10,8 @@
     },
     {
       "label": "Views",
-      "value": "7,870",
-      "detail": "YouTube 6,135 on 75 public videos + Instagram 974 (30 days, 13 Dec, 10:19 pm) + Facebook 761 (30 days, 13 Dec, 10:19 pm)"
+      "value": "8,397",
+      "detail": "YouTube 6,662 on 80 public videos + Instagram 974 (30 days, 13 Dec, 10:19 pm) + Facebook 761 (30 days, 13 Dec, 10:19 pm)"
     },
     {
       "label": "Interactions",
@@ -20,8 +20,8 @@
     },
     {
       "label": "Listings",
-      "value": "116",
-      "detail": "YouTube 75 + Instagram 16 posts + Facebook publishing activity 25"
+      "value": "121",
+      "detail": "YouTube 80 + Instagram 16 posts + Facebook publishing activity 25"
     },
     {
       "label": "Watch time",
@@ -188,15 +188,15 @@
         },
         {
           "label": "Views on published videos",
-          "value": "6,135"
+          "value": "6,662"
         },
         {
           "label": "Videos listed",
-          "value": "75"
+          "value": "80"
         },
         {
           "label": "Shorts",
-          "value": "71"
+          "value": "76"
         },
         {
           "label": "Full videos",
@@ -329,7 +329,7 @@
     {
       "title": "The 1912 inventor who jumped off the Eiffel Tower in a homemade suit 🗼 #shorts",
       "kind": "Short",
-      "views": 856
+      "views": 870
     },
     {
       "title": "Aries weekly horoscope #shorts",
@@ -339,7 +339,7 @@
     {
       "title": "Mango Shake vs Ganna Juice 🥭😎 Thanda Thanda Mango Shake | Bhuvan Bam #shorts",
       "kind": "Short",
-      "views": 654
+      "views": 655
     },
     {
       "title": "Taurus weekly horoscope #shorts",
@@ -362,14 +362,24 @@
       "views": 248
     },
     {
-      "title": "Did you know Lord Hanuman had a son? Makardhwaj 🚩 #shorts",
+      "title": "Hippos CAN'T swim—they literally gallop underwater 🦛 #shorts",
       "kind": "Short",
-      "views": 192
+      "views": 243
     },
     {
       "title": "Karna asked Krishna: Why was life so unfair to me? 🏹 #shorts",
       "kind": "Short",
-      "views": 188
+      "views": 242
+    },
+    {
+      "title": "The Moon looks completely upside down in the Southern Hemisphere 🌙 #shorts",
+      "kind": "Short",
+      "views": 237
+    },
+    {
+      "title": "Did you know Lord Hanuman had a son? Makardhwaj 🚩 #shorts",
+      "kind": "Short",
+      "views": 192
     },
     {
       "title": "How much of Kali Yuga is actually left? ⏳ #shorts",
@@ -387,24 +397,24 @@
       "views": 172
     },
     {
-      "title": "Can a giant python actually swallow a human whole? 🐍 #shorts",
-      "kind": "Short",
-      "views": 152
-    },
-    {
       "title": "Phone at 100%. Me: still not leaving bed 🔋😴 #shorts",
       "kind": "Short",
       "views": 151
     },
     {
-      "title": "Orcas literally started wearing dead salmon as hats 🐋🎩 #shorts",
+      "title": "Can a giant python actually swallow a human whole? 🐍 #shorts",
       "kind": "Short",
-      "views": 96
+      "views": 143
     },
     {
       "title": "All bacteria stacked = 10 billion light-years #shorts",
       "kind": "Short",
       "views": 87
+    },
+    {
+      "title": "Orcas literally started wearing dead salmon as hats 🐋🎩 #shorts",
+      "kind": "Short",
+      "views": 82
     },
     {
       "title": "Oldest cat Creme Puff 38 yrs #shorts",
@@ -452,17 +462,12 @@
       "views": 57
     },
     {
-      "title": "Body's raw ingredients cost £116k #shorts",
-      "kind": "Short",
-      "views": 56
-    },
-    {
       "title": "Oldest dog Bluey 29.5 yrs #shorts",
       "kind": "Short",
-      "views": 56
+      "views": 57
     },
     {
-      "title": "माँ ने 7 बच्चे नदी में क्यों बहाए? | महाभारत भाग 1: गंगा और शांतनु #shorts",
+      "title": "Body's raw ingredients cost £116k #shorts",
       "kind": "Short",
       "views": 56
     },
@@ -473,6 +478,11 @@
     },
     {
       "title": "A single horse actually has up to 24 horsepower 🐎 #shorts",
+      "kind": "Short",
+      "views": 54
+    },
+    {
+      "title": "माँ ने 7 बच्चे नदी में क्यों बहाए? | महाभारत भाग 1: गंगा और शांतनु #shorts",
       "kind": "Short",
       "views": 54
     },
@@ -562,6 +572,11 @@
       "views": 12
     },
     {
+      "title": "Rangrez Mere (Full Song) | Tanu Weds Manu",
+      "kind": "Video",
+      "views": 12
+    },
+    {
       "title": "You do NOT lose most body heat through your head ❄️ #shorts",
       "kind": "Short",
       "views": 12
@@ -570,11 +585,6 @@
       "title": "A dark lamp. Then it shines. #shorts",
       "kind": "Short",
       "views": 11
-    },
-    {
-      "title": "Rangrez Mere (Full Song) | Tanu Weds Manu",
-      "kind": "Video",
-      "views": 10
     },
     {
       "title": "Why cats prefer sleeping on their left side 🐱 #shorts",
@@ -657,12 +667,27 @@
       "views": 2
     },
     {
+      "title": "Does a yo-yo actually work in zero gravity? 🪀🚀 #shorts",
+      "kind": "Short",
+      "views": 0
+    },
+    {
       "title": "Empty first. Then it bloomed. #shorts",
       "kind": "Short",
       "views": 0
     },
     {
       "title": "The Ant and the Grasshopper 🐜🎻 | Kids Story #shorts",
+      "kind": "Short",
+      "views": 0
+    },
+    {
+      "title": "The day Lord Hanuman forgot his own superpowers 🌊🚩 #shorts",
+      "kind": "Short",
+      "views": 0
+    },
+    {
+      "title": "The Fox and the Grapes 🦊🍇 | Kids Story #shorts",
       "kind": "Short",
       "views": 0
     },
@@ -855,14 +880,14 @@
       "subscribers": 1
     },
     "youtube": {
-      "updatedAt": "2026-12-21T18:43:53+05:30",
+      "updatedAt": "2026-12-22T00:28:39+05:30",
       "method": "public channel",
       "subscribers": 4,
       "subscribersShown": true,
-      "listed": 75,
-      "shorts": 71,
+      "listed": 80,
+      "shorts": 76,
       "fullVideos": 4,
-      "views": 6135
+      "views": 6662
     }
   }
 }
