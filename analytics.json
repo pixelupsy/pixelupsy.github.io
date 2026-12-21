@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-21T07:08:41+05:30",
-  "note": "YouTube’s public video list is fetched every 6 hours (public channel, 21 Dec, 7:08 am). This run found 72 videos and 5,561 views on them. Instagram’s 30-day dashboard was checked at 13 Dec, 10:19 pm. Facebook’s view totals were read at 13 Dec, 10:19 pm. YouTube Studio’s 28-day views, 48-hour views (727), watch time, and audience were read at 13 Dec, 10:19 pm. Watch time and the Instagram and Facebook 30-day views are not on a public page, so a signed-in token would be required to refresh those on the schedule. None is stored in this public site. A view is not the same thing on each app, and the same film can be listed more than once. Earnings are not shown.",
+  "asOf": "2026-12-21T13:06:07+05:30",
+  "note": "YouTube’s public video list is fetched every 6 hours (public channel, 21 Dec, 1:06 pm). This run found 72 videos and 5,569 views on them. Instagram’s 30-day dashboard was checked at 13 Dec, 10:19 pm. Facebook’s view totals were read at 13 Dec, 10:19 pm. YouTube Studio’s 28-day views, 48-hour views (727), watch time, and audience were read at 13 Dec, 10:19 pm. Watch time and the Instagram and Facebook 30-day views are not on a public page, so a signed-in token would be required to refresh those on the schedule. None is stored in this public site. A view is not the same thing on each app, and the same film can be listed more than once. Earnings are not shown.",
   "instagramNote": "Instagram’s top reels by views, last 30 days, read 13 Dec, 10:19 pm from the signed-in dashboard. The dashboard did not show titles: 195, 147, 145, 126, 117.",
   "totals": [
     {
@@ -10,8 +10,8 @@
     },
     {
       "label": "Views",
-      "value": "7,296",
-      "detail": "YouTube 5,561 on 72 public videos + Instagram 974 (30 days, 13 Dec, 10:19 pm) + Facebook 761 (30 days, 13 Dec, 10:19 pm)"
+      "value": "7,304",
+      "detail": "YouTube 5,569 on 72 public videos + Instagram 974 (30 days, 13 Dec, 10:19 pm) + Facebook 761 (30 days, 13 Dec, 10:19 pm)"
     },
     {
       "label": "Interactions",
@@ -188,7 +188,7 @@
         },
         {
           "label": "Views on published videos",
-          "value": "5,561"
+          "value": "5,569"
         },
         {
           "label": "Videos listed",
@@ -339,7 +339,7 @@
     {
       "title": "The 1912 inventor who jumped off the Eiffel Tower in a homemade suit 🗼 #shorts",
       "kind": "Short",
-      "views": 637
+      "views": 638
     },
     {
       "title": "Taurus weekly horoscope #shorts",
@@ -349,7 +349,7 @@
     {
       "title": "Why didn't Krishna stop the Mahabharat dice game? 🎲 #shorts",
       "kind": "Short",
-      "views": 265
+      "views": 266
     },
     {
       "title": "Leo weekly horoscope #shorts",
@@ -369,7 +369,7 @@
     {
       "title": "How much of Kali Yuga is actually left? ⏳ #shorts",
       "kind": "Short",
-      "views": 181
+      "views": 182
     },
     {
       "title": "She said \"just friends\"… he found happiness in her no 🤍 #shorts",
@@ -414,7 +414,7 @@
     {
       "title": "A room so quiet the sound is NEGATIVE decibels (-20.6 dB) 🔇 #shorts",
       "kind": "Short",
-      "views": 71
+      "views": 72
     },
     {
       "title": "Playing board games can actually lower dementia risk 🎲 #shorts",
@@ -457,12 +457,12 @@
       "views": 55
     },
     {
-      "title": "A single horse actually has up to 24 horsepower 🐎 #shorts",
+      "title": "माँ ने 7 बच्चे नदी में क्यों बहाए? | महाभारत भाग 1: गंगा और शांतनु #shorts",
       "kind": "Short",
-      "views": 54
+      "views": 55
     },
     {
-      "title": "माँ ने 7 बच्चे नदी में क्यों बहाए? | महाभारत भाग 1: गंगा और शांतनु #shorts",
+      "title": "A single horse actually has up to 24 horsepower 🐎 #shorts",
       "kind": "Short",
       "views": 54
     },
@@ -519,7 +519,7 @@
     {
       "title": "People have literally died laughing 😂 #shorts",
       "kind": "Short",
-      "views": 19
+      "views": 20
     },
     {
       "title": "Cancer weekly horoscope #shorts",
@@ -564,16 +564,16 @@
     {
       "title": "Why cats prefer sleeping on their left side 🐱 #shorts",
       "kind": "Short",
-      "views": 9
-    },
-    {
-      "title": "Earth's magnetic poles are overdue for a flip 🌍 #shorts",
-      "kind": "Short",
-      "views": 7
+      "views": 10
     },
     {
       "title": "Rangrez Mere (Full Song) | Tanu Weds Manu",
       "kind": "Video",
+      "views": 8
+    },
+    {
+      "title": "Earth's magnetic poles are overdue for a flip 🌍 #shorts",
+      "kind": "Short",
       "views": 7
     },
     {
@@ -840,14 +840,14 @@
       "subscribers": 1
     },
     "youtube": {
-      "updatedAt": "2026-12-21T07:08:41+05:30",
+      "updatedAt": "2026-12-21T13:06:07+05:30",
       "method": "public channel",
       "subscribers": 3,
       "subscribersShown": true,
       "listed": 72,
       "shorts": 68,
       "fullVideos": 4,
-      "views": 5561
+      "views": 5569
     }
   }
 }
