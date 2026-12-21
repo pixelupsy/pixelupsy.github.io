@@ -1,17 +1,17 @@
 {
-  "asOf": "2026-12-21T13:06:07+05:30",
-  "note": "YouTube’s public video list is fetched every 6 hours (public channel, 21 Dec, 1:06 pm). This run found 72 videos and 5,569 views on them. Instagram’s 30-day dashboard was checked at 13 Dec, 10:19 pm. Facebook’s view totals were read at 13 Dec, 10:19 pm. YouTube Studio’s 28-day views, 48-hour views (727), watch time, and audience were read at 13 Dec, 10:19 pm. Watch time and the Instagram and Facebook 30-day views are not on a public page, so a signed-in token would be required to refresh those on the schedule. None is stored in this public site. A view is not the same thing on each app, and the same film can be listed more than once. Earnings are not shown.",
+  "asOf": "2026-12-21T18:43:53+05:30",
+  "note": "YouTube’s public video list is fetched every 6 hours (public channel, 21 Dec, 6:43 pm). This run found 75 videos and 6,135 views on them. Instagram’s 30-day dashboard was checked at 13 Dec, 10:19 pm. Facebook’s view totals were read at 13 Dec, 10:19 pm. YouTube Studio’s 28-day views, 48-hour views (727), watch time, and audience were read at 13 Dec, 10:19 pm. Watch time and the Instagram and Facebook 30-day views are not on a public page, so a signed-in token would be required to refresh those on the schedule. None is stored in this public site. A view is not the same thing on each app, and the same film can be listed more than once. Earnings are not shown.",
   "instagramNote": "Instagram’s top reels by views, last 30 days, read 13 Dec, 10:19 pm from the signed-in dashboard. The dashboard did not show titles: 195, 147, 145, 126, 117.",
   "totals": [
     {
       "label": "Followers",
-      "value": "4",
-      "detail": "YouTube 3 + Instagram 1 + Facebook 0"
+      "value": "5",
+      "detail": "YouTube 4 + Instagram 1 + Facebook 0"
     },
     {
       "label": "Views",
-      "value": "7,304",
-      "detail": "YouTube 5,569 on 72 public videos + Instagram 974 (30 days, 13 Dec, 10:19 pm) + Facebook 761 (30 days, 13 Dec, 10:19 pm)"
+      "value": "7,870",
+      "detail": "YouTube 6,135 on 75 public videos + Instagram 974 (30 days, 13 Dec, 10:19 pm) + Facebook 761 (30 days, 13 Dec, 10:19 pm)"
     },
     {
       "label": "Interactions",
@@ -20,8 +20,8 @@
     },
     {
       "label": "Listings",
-      "value": "113",
-      "detail": "YouTube 72 + Instagram 16 posts + Facebook publishing activity 25"
+      "value": "116",
+      "detail": "YouTube 75 + Instagram 16 posts + Facebook publishing activity 25"
     },
     {
       "label": "Watch time",
@@ -35,11 +35,11 @@
       "rows": [
         {
           "label": "Followers, all three",
-          "value": "4"
+          "value": "5"
         },
         {
           "label": "YouTube subscribers",
-          "value": "3"
+          "value": "4"
         },
         {
           "label": "YouTube monthly audience",
@@ -184,19 +184,19 @@
       "stats": [
         {
           "label": "Subscribers",
-          "value": "3"
+          "value": "4"
         },
         {
           "label": "Views on published videos",
-          "value": "5,569"
+          "value": "6,135"
         },
         {
           "label": "Videos listed",
-          "value": "72"
+          "value": "75"
         },
         {
           "label": "Shorts",
-          "value": "68"
+          "value": "71"
         },
         {
           "label": "Full videos",
@@ -327,6 +327,11 @@
   ],
   "youtube": [
     {
+      "title": "The 1912 inventor who jumped off the Eiffel Tower in a homemade suit 🗼 #shorts",
+      "kind": "Short",
+      "views": 856
+    },
+    {
       "title": "Aries weekly horoscope #shorts",
       "kind": "Short",
       "views": 717
@@ -337,11 +342,6 @@
       "views": 654
     },
     {
-      "title": "The 1912 inventor who jumped off the Eiffel Tower in a homemade suit 🗼 #shorts",
-      "kind": "Short",
-      "views": 638
-    },
-    {
       "title": "Taurus weekly horoscope #shorts",
       "kind": "Short",
       "views": 269
@@ -349,7 +349,7 @@
     {
       "title": "Why didn't Krishna stop the Mahabharat dice game? 🎲 #shorts",
       "kind": "Short",
-      "views": 266
+      "views": 269
     },
     {
       "title": "Leo weekly horoscope #shorts",
@@ -367,9 +367,14 @@
       "views": 192
     },
     {
+      "title": "Karna asked Krishna: Why was life so unfair to me? 🏹 #shorts",
+      "kind": "Short",
+      "views": 188
+    },
+    {
       "title": "How much of Kali Yuga is actually left? ⏳ #shorts",
       "kind": "Short",
-      "views": 182
+      "views": 183
     },
     {
       "title": "She said \"just friends\"… he found happiness in her no 🤍 #shorts",
@@ -379,12 +384,17 @@
     {
       "title": "\"Sheher mein hoon main tere\" 💌 drawn on paper #shorts",
       "kind": "Short",
-      "views": 170
+      "views": 172
     },
     {
       "title": "Can a giant python actually swallow a human whole? 🐍 #shorts",
       "kind": "Short",
       "views": 152
+    },
+    {
+      "title": "Phone at 100%. Me: still not leaving bed 🔋😴 #shorts",
+      "kind": "Short",
+      "views": 151
     },
     {
       "title": "Orcas literally started wearing dead salmon as hats 🐋🎩 #shorts",
@@ -452,12 +462,12 @@
       "views": 56
     },
     {
-      "title": "Pisces weekly horoscope #shorts",
+      "title": "माँ ने 7 बच्चे नदी में क्यों बहाए? | महाभारत भाग 1: गंगा और शांतनु #shorts",
       "kind": "Short",
-      "views": 55
+      "views": 56
     },
     {
-      "title": "माँ ने 7 बच्चे नदी में क्यों बहाए? | महाभारत भाग 1: गंगा और शांतनु #shorts",
+      "title": "Pisces weekly horoscope #shorts",
       "kind": "Short",
       "views": 55
     },
@@ -562,14 +572,14 @@
       "views": 11
     },
     {
-      "title": "Why cats prefer sleeping on their left side 🐱 #shorts",
-      "kind": "Short",
+      "title": "Rangrez Mere (Full Song) | Tanu Weds Manu",
+      "kind": "Video",
       "views": 10
     },
     {
-      "title": "Rangrez Mere (Full Song) | Tanu Weds Manu",
-      "kind": "Video",
-      "views": 8
+      "title": "Why cats prefer sleeping on their left side 🐱 #shorts",
+      "kind": "Short",
+      "views": 10
     },
     {
       "title": "Earth's magnetic poles are overdue for a flip 🌍 #shorts",
@@ -668,6 +678,11 @@
     },
     {
       "title": "The Tortoise and the Hare | Kids story #shorts",
+      "kind": "Short",
+      "views": 0
+    },
+    {
+      "title": "Why Finland keeps winning \"World's Happiest Country\" 🇫🇮 #shorts",
       "kind": "Short",
       "views": 0
     },
@@ -840,14 +855,14 @@
       "subscribers": 1
     },
     "youtube": {
-      "updatedAt": "2026-12-21T13:06:07+05:30",
+      "updatedAt": "2026-12-21T18:43:53+05:30",
       "method": "public channel",
-      "subscribers": 3,
+      "subscribers": 4,
       "subscribersShown": true,
-      "listed": 72,
-      "shorts": 68,
+      "listed": 75,
+      "shorts": 71,
       "fullVideos": 4,
-      "views": 5569
+      "views": 6135
     }
   }
 }
