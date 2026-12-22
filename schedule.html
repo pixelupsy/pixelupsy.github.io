@@ -26,7 +26,7 @@ details.rules{background:var(--card);border:1px solid var(--line);border-radius:
 .row{display:grid;grid-template-columns:58px 1fr auto;gap:10px;align-items:start;padding:8px 10px;border-radius:10px}.row:nth-child(odd){background:rgba(255,255,255,.03)}
 .t{font-family:ui-monospace,Consolas,monospace;color:var(--teal);font-weight:600}.ti{font-weight:600}.cap{color:var(--dim);font-size:12.5px;margin-top:2px}
 .tags{display:flex;gap:5px;flex-wrap:wrap;justify-content:flex-end}.tag{font-size:11px;padding:2px 8px;border-radius:99px;border:1px solid var(--line);white-space:nowrap}
-.cat-rashifal{background:#3a2a6b;border-color:var(--violet)}.cat-fact{background:#163a3a;border-color:var(--teal)}.cat-katha,.cat-hanuman,.cat-gita{background:#4a2a20;border-color:#ff9f5a}
+.cat-rashifal{background:#3a2a6b;border-color:var(--violet)}.cat-fact{background:#163a3a;border-color:var(--teal)}.cat-paheli{background:#4a3a10;border-color:#ffd166}.cat-katha,.cat-hanuman,.cat-gita{background:#4a2a20;border-color:#ff9f5a}
 .cat-kids{background:#2f3d14;border-color:var(--lime)}.cat-quote,.cat-song,.cat-humor{background:#45203a;border-color:var(--pink)}
 .new{background:var(--lime);color:var(--navy);font-weight:700;border-color:var(--lime)}.moved{background:#2a3566}
 .past{opacity:.45}footer{color:var(--dim);font-size:12px;margin-top:30px}
@@ -46,7 +46,7 @@ details.rules{background:var(--card);border:1px solid var(--line);border-radius:
   <footer>Generated from the live BrightBean queue by Claude. Times are IST. Facebook-only posts are quote cards.</footer>
 </div>
 <script>
-const NAMES={all:'All',rashifal:'🔮 Rashifal',fact:'🤯 Facts',katha:'🕉️ Katha',hanuman:'🚩 Hanuman',gita:'🌅 Gita',kids:'🧒 Kids',quote:'💬 Quotes',song:'🎵 Songs',humor:'😂 Humor'};
+const NAMES={all:'All',rashifal:'🔮 Rashifal',fact:'🤯 Facts',katha:'🕉️ Katha',paheli:'🧩 Paheli',hanuman:'🚩 Hanuman',gita:'🌅 Gita',kids:'🧒 Kids',quote:'💬 Quotes',song:'🎵 Songs',humor:'😂 Humor'};
 let data,filter='all';
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 function render(){
