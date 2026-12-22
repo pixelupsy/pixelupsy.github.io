@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-22T06:44:15+05:30",
-  "note": "YouTube’s public video list is fetched every 6 hours (public channel, 22 Dec, 6:44 am). This run found 80 videos and 6,700 views on them. Instagram’s 30-day dashboard was checked at 13 Dec, 10:19 pm. Facebook’s view totals were read at 13 Dec, 10:19 pm. YouTube Studio’s 28-day views, 48-hour views (727), watch time, and audience were read at 13 Dec, 10:19 pm. Watch time and the Instagram and Facebook 30-day views are not on a public page, so a signed-in token would be required to refresh those on the schedule. None is stored in this public site. A view is not the same thing on each app, and the same film can be listed more than once. Earnings are not shown.",
+  "asOf": "2026-12-22T12:49:35+05:30",
+  "note": "YouTube’s public video list is fetched every 6 hours (public channel, 22 Dec, 12:49 pm). This run found 80 videos and 6,707 views on them. Instagram’s 30-day dashboard was checked at 13 Dec, 10:19 pm. Facebook’s view totals were read at 13 Dec, 10:19 pm. YouTube Studio’s 28-day views, 48-hour views (727), watch time, and audience were read at 13 Dec, 10:19 pm. Watch time and the Instagram and Facebook 30-day views are not on a public page, so a signed-in token would be required to refresh those on the schedule. None is stored in this public site. A view is not the same thing on each app, and the same film can be listed more than once. Earnings are not shown.",
   "instagramNote": "Instagram’s top reels by views, last 30 days, read 13 Dec, 10:19 pm from the signed-in dashboard. The dashboard did not show titles: 195, 147, 145, 126, 117.",
   "totals": [
     {
@@ -10,8 +10,8 @@
     },
     {
       "label": "Views",
-      "value": "8,435",
-      "detail": "YouTube 6,700 on 80 public videos + Instagram 974 (30 days, 13 Dec, 10:19 pm) + Facebook 761 (30 days, 13 Dec, 10:19 pm)"
+      "value": "8,442",
+      "detail": "YouTube 6,707 on 80 public videos + Instagram 974 (30 days, 13 Dec, 10:19 pm) + Facebook 761 (30 days, 13 Dec, 10:19 pm)"
     },
     {
       "label": "Interactions",
@@ -188,7 +188,7 @@
         },
         {
           "label": "Views on published videos",
-          "value": "6,700"
+          "value": "6,707"
         },
         {
           "label": "Videos listed",
@@ -329,7 +329,7 @@
     {
       "title": "The 1912 inventor who jumped off the Eiffel Tower in a homemade suit 🗼 #shorts",
       "kind": "Short",
-      "views": 871
+      "views": 872
     },
     {
       "title": "Aries weekly horoscope #shorts",
@@ -344,7 +344,7 @@
     {
       "title": "Karna asked Krishna: Why was life so unfair to me? 🏹 #shorts",
       "kind": "Short",
-      "views": 272
+      "views": 277
     },
     {
       "title": "Why didn't Krishna stop the Mahabharat dice game? 🎲 #shorts",
@@ -364,7 +364,7 @@
     {
       "title": "The longest epic ever written in human history 📚 #shorts",
       "kind": "Short",
-      "views": 248
+      "views": 249
     },
     {
       "title": "Hippos CAN'T swim—they literally gallop underwater 🦛 #shorts",
@@ -880,14 +880,14 @@
       "subscribers": 1
     },
     "youtube": {
-      "updatedAt": "2026-12-22T06:44:15+05:30",
+      "updatedAt": "2026-12-22T12:49:35+05:30",
       "method": "public channel",
       "subscribers": 4,
       "subscribersShown": true,
       "listed": 80,
       "shorts": 76,
       "fullVideos": 4,
-      "views": 6700
+      "views": 6707
     }
   }
 }
