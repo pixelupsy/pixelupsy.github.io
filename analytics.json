@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-22T18:39:47+05:30",
-  "note": "YouTube’s public video list is fetched every 6 hours (public channel, 22 Dec, 6:39 pm). This run found 83 videos and 6,904 views on them. Instagram’s 30-day dashboard was checked at 13 Dec, 10:19 pm. Facebook’s view totals were read at 13 Dec, 10:19 pm. YouTube Studio’s 28-day views, 48-hour views (727), watch time, and audience were read at 13 Dec, 10:19 pm. Watch time and the Instagram and Facebook 30-day views are not on a public page, so a signed-in token would be required to refresh those on the schedule. None is stored in this public site. A view is not the same thing on each app, and the same film can be listed more than once. Earnings are not shown.",
+  "asOf": "2026-12-23T00:32:52+05:30",
+  "note": "YouTube’s public video list is fetched every 6 hours (public channel, 23 Dec, 12:32 am). This run found 86 videos and 6,982 views on them. Instagram’s 30-day dashboard was checked at 13 Dec, 10:19 pm. Facebook’s view totals were read at 13 Dec, 10:19 pm. YouTube Studio’s 28-day views, 48-hour views (727), watch time, and audience were read at 13 Dec, 10:19 pm. Watch time and the Instagram and Facebook 30-day views are not on a public page, so a signed-in token would be required to refresh those on the schedule. None is stored in this public site. A view is not the same thing on each app, and the same film can be listed more than once. Earnings are not shown.",
   "instagramNote": "Instagram’s top reels by views, last 30 days, read 13 Dec, 10:19 pm from the signed-in dashboard. The dashboard did not show titles: 195, 147, 145, 126, 117.",
   "totals": [
     {
@@ -10,8 +10,8 @@
     },
     {
       "label": "Views",
-      "value": "8,639",
-      "detail": "YouTube 6,904 on 83 public videos + Instagram 974 (30 days, 13 Dec, 10:19 pm) + Facebook 761 (30 days, 13 Dec, 10:19 pm)"
+      "value": "8,717",
+      "detail": "YouTube 6,982 on 86 public videos + Instagram 974 (30 days, 13 Dec, 10:19 pm) + Facebook 761 (30 days, 13 Dec, 10:19 pm)"
     },
     {
       "label": "Interactions",
@@ -20,8 +20,8 @@
     },
     {
       "label": "Listings",
-      "value": "124",
-      "detail": "YouTube 83 + Instagram 16 posts + Facebook publishing activity 25"
+      "value": "127",
+      "detail": "YouTube 86 + Instagram 16 posts + Facebook publishing activity 25"
     },
     {
       "label": "Watch time",
@@ -188,15 +188,15 @@
         },
         {
           "label": "Views on published videos",
-          "value": "6,904"
+          "value": "6,982"
         },
         {
           "label": "Videos listed",
-          "value": "83"
+          "value": "86"
         },
         {
           "label": "Shorts",
-          "value": "79"
+          "value": "82"
         },
         {
           "label": "Full videos",
@@ -344,7 +344,7 @@
     {
       "title": "Karna asked Krishna: Why was life so unfair to me? 🏹 #shorts",
       "kind": "Short",
-      "views": 284
+      "views": 286
     },
     {
       "title": "Why didn't Krishna stop the Mahabharat dice game? 🎲 #shorts",
@@ -367,16 +367,6 @@
       "views": 249
     },
     {
-      "title": "Hippos CAN'T swim—they literally gallop underwater 🦛 #shorts",
-      "kind": "Short",
-      "views": 243
-    },
-    {
-      "title": "The Moon looks completely upside down in the Southern Hemisphere 🌙 #shorts",
-      "kind": "Short",
-      "views": 237
-    },
-    {
       "title": "Did you know Lord Hanuman had a son? Makardhwaj 🚩 #shorts",
       "kind": "Short",
       "views": 191
@@ -384,7 +374,7 @@
     {
       "title": "Daily Gita: You are your own best friend—lift yourself up 🌅 #shorts",
       "kind": "Short",
-      "views": 183
+      "views": 184
     },
     {
       "title": "How much of Kali Yuga is actually left? ⏳ #shorts",
@@ -397,9 +387,19 @@
       "views": 176
     },
     {
+      "title": "The Moon looks completely upside down in the Southern Hemisphere 🌙 #shorts",
+      "kind": "Short",
+      "views": 176
+    },
+    {
       "title": "\"Sheher mein hoon main tere\" 💌 drawn on paper #shorts",
       "kind": "Short",
-      "views": 174
+      "views": 175
+    },
+    {
+      "title": "Hippos CAN'T swim—they literally gallop underwater 🦛 #shorts",
+      "kind": "Short",
+      "views": 168
     },
     {
       "title": "Can a giant python actually swallow a human whole? 🐍 #shorts",
@@ -409,7 +409,12 @@
     {
       "title": "Phone at 100%. Me: still not leaving bed 🔋😴 #shorts",
       "kind": "Short",
-      "views": 151
+      "views": 134
+    },
+    {
+      "title": "मेष राशिफल 2027: शनि देव आपकी ही राशि में आ रहे हैं | Aries Horoscope 2027 #shorts",
+      "kind": "Short",
+      "views": 129
     },
     {
       "title": "All bacteria stacked = 10 billion light-years #shorts",
@@ -447,14 +452,14 @@
       "views": 70
     },
     {
+      "title": "Hippopotomonstrosesquippedaliophobia #shorts",
+      "kind": "Short",
+      "views": 67
+    },
+    {
       "title": "Newborns see some colour, esp. red #shorts",
       "kind": "Short",
       "views": 66
-    },
-    {
-      "title": "Hippopotomonstrosesquippedaliophobia #shorts",
-      "kind": "Short",
-      "views": 65
     },
     {
       "title": "Virgo weekly horoscope #shorts",
@@ -500,6 +505,16 @@
       "title": "Painting ONE wind turbine blade black saves 70% of birds 🦅 #shorts",
       "kind": "Short",
       "views": 52
+    },
+    {
+      "title": "The moment Hanuman left Arjuna's chariot, it burst into flames 🔥 #shorts",
+      "kind": "Short",
+      "views": 51
+    },
+    {
+      "title": "वृषभ राशिफल 2027: शनि की साढ़ेसाती शुरू हो रही है | Taurus Horoscope 2027 #shorts",
+      "kind": "Short",
+      "views": 44
     },
     {
       "title": "Draupadi ka prashn 🪷 #shorts",
@@ -554,7 +569,7 @@
     {
       "title": "Bewajah (Full Song) | KhoslaRaghu",
       "kind": "Video",
-      "views": 16
+      "views": 17
     },
     {
       "title": "Who wrote the Mahabharat? #shorts",
@@ -895,14 +910,14 @@
       "subscribers": 1
     },
     "youtube": {
-      "updatedAt": "2026-12-22T18:39:47+05:30",
+      "updatedAt": "2026-12-23T00:32:52+05:30",
       "method": "public channel",
       "subscribers": 4,
       "subscribersShown": true,
-      "listed": 83,
-      "shorts": 79,
+      "listed": 86,
+      "shorts": 82,
       "fullVideos": 4,
-      "views": 6904
+      "views": 6982
     }
   }
 }
