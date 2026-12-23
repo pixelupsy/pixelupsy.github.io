@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-23T06:47:50+05:30",
-  "note": "YouTube’s public video list is fetched every 6 hours (public channel, 23 Dec, 6:47 am). This run found 86 videos and 7,078 views on them. Instagram’s 30-day dashboard was checked at 13 Dec, 10:19 pm. Facebook’s view totals were read at 13 Dec, 10:19 pm. YouTube Studio’s 28-day views, 48-hour views (727), watch time, and audience were read at 13 Dec, 10:19 pm. Watch time and the Instagram and Facebook 30-day views are not on a public page, so a signed-in token would be required to refresh those on the schedule. None is stored in this public site. A view is not the same thing on each app, and the same film can be listed more than once. Earnings are not shown.",
+  "asOf": "2026-12-23T12:49:05+05:30",
+  "note": "YouTube’s public video list is fetched every 6 hours (public channel, 23 Dec, 12:49 pm). This run found 86 videos and 7,088 views on them. Instagram’s 30-day dashboard was checked at 13 Dec, 10:19 pm. Facebook’s view totals were read at 13 Dec, 10:19 pm. YouTube Studio’s 28-day views, 48-hour views (727), watch time, and audience were read at 13 Dec, 10:19 pm. Watch time and the Instagram and Facebook 30-day views are not on a public page, so a signed-in token would be required to refresh those on the schedule. None is stored in this public site. A view is not the same thing on each app, and the same film can be listed more than once. Earnings are not shown.",
   "instagramNote": "Instagram’s top reels by views, last 30 days, read 13 Dec, 10:19 pm from the signed-in dashboard. The dashboard did not show titles: 195, 147, 145, 126, 117.",
   "totals": [
     {
@@ -10,8 +10,8 @@
     },
     {
       "label": "Views",
-      "value": "8,813",
-      "detail": "YouTube 7,078 on 86 public videos + Instagram 974 (30 days, 13 Dec, 10:19 pm) + Facebook 761 (30 days, 13 Dec, 10:19 pm)"
+      "value": "8,823",
+      "detail": "YouTube 7,088 on 86 public videos + Instagram 974 (30 days, 13 Dec, 10:19 pm) + Facebook 761 (30 days, 13 Dec, 10:19 pm)"
     },
     {
       "label": "Interactions",
@@ -188,7 +188,7 @@
         },
         {
           "label": "Views on published videos",
-          "value": "7,078"
+          "value": "7,088"
         },
         {
           "label": "Videos listed",
@@ -377,14 +377,14 @@
       "views": 184
     },
     {
+      "title": "मेष राशिफल 2027: शनि देव आपकी ही राशि में आ रहे हैं | Aries Horoscope 2027 #shorts",
+      "kind": "Short",
+      "views": 184
+    },
+    {
       "title": "How much of Kali Yuga is actually left? ⏳ #shorts",
       "kind": "Short",
       "views": 183
-    },
-    {
-      "title": "मेष राशिफल 2027: शनि देव आपकी ही राशि में आ रहे हैं | Aries Horoscope 2027 #shorts",
-      "kind": "Short",
-      "views": 182
     },
     {
       "title": "She said \"just friends\"… he found happiness in her no 🤍 #shorts",
@@ -447,6 +447,11 @@
       "views": 73
     },
     {
+      "title": "वृषभ राशिफल 2027: शनि की साढ़ेसाती शुरू हो रही है | Taurus Horoscope 2027 #shorts",
+      "kind": "Short",
+      "views": 72
+    },
+    {
       "title": "Playing board games can actually lower dementia risk 🎲 #shorts",
       "kind": "Short",
       "views": 70
@@ -460,11 +465,6 @@
       "title": "Newborns see some colour, esp. red #shorts",
       "kind": "Short",
       "views": 66
-    },
-    {
-      "title": "वृषभ राशिफल 2027: शनि की साढ़ेसाती शुरू हो रही है | Taurus Horoscope 2027 #shorts",
-      "kind": "Short",
-      "views": 65
     },
     {
       "title": "Virgo weekly horoscope #shorts",
@@ -622,17 +622,17 @@
       "views": 6
     },
     {
+      "title": "Iravan: the Mahabharat warrior few remember #shorts",
+      "kind": "Short",
+      "views": 6
+    },
+    {
       "title": "The night Ghatotkach forced Karna to use his last weapon 🌙 #shorts",
       "kind": "Short",
       "views": 6
     },
     {
       "title": "Daily Gita: However deep the dark, light always returns ✨ #shorts",
-      "kind": "Short",
-      "views": 5
-    },
-    {
-      "title": "Iravan: the Mahabharat warrior few remember #shorts",
       "kind": "Short",
       "views": 5
     },
@@ -910,14 +910,14 @@
       "subscribers": 1
     },
     "youtube": {
-      "updatedAt": "2026-12-23T06:47:50+05:30",
+      "updatedAt": "2026-12-23T12:49:05+05:30",
       "method": "public channel",
       "subscribers": 4,
       "subscribersShown": true,
       "listed": 86,
       "shorts": 82,
       "fullVideos": 4,
-      "views": 7078
+      "views": 7088
     }
   }
 }
