@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-23T00:32:52+05:30",
-  "note": "YouTube’s public video list is fetched every 6 hours (public channel, 23 Dec, 12:32 am). This run found 86 videos and 6,982 views on them. Instagram’s 30-day dashboard was checked at 13 Dec, 10:19 pm. Facebook’s view totals were read at 13 Dec, 10:19 pm. YouTube Studio’s 28-day views, 48-hour views (727), watch time, and audience were read at 13 Dec, 10:19 pm. Watch time and the Instagram and Facebook 30-day views are not on a public page, so a signed-in token would be required to refresh those on the schedule. None is stored in this public site. A view is not the same thing on each app, and the same film can be listed more than once. Earnings are not shown.",
+  "asOf": "2026-12-23T06:47:50+05:30",
+  "note": "YouTube’s public video list is fetched every 6 hours (public channel, 23 Dec, 6:47 am). This run found 86 videos and 7,078 views on them. Instagram’s 30-day dashboard was checked at 13 Dec, 10:19 pm. Facebook’s view totals were read at 13 Dec, 10:19 pm. YouTube Studio’s 28-day views, 48-hour views (727), watch time, and audience were read at 13 Dec, 10:19 pm. Watch time and the Instagram and Facebook 30-day views are not on a public page, so a signed-in token would be required to refresh those on the schedule. None is stored in this public site. A view is not the same thing on each app, and the same film can be listed more than once. Earnings are not shown.",
   "instagramNote": "Instagram’s top reels by views, last 30 days, read 13 Dec, 10:19 pm from the signed-in dashboard. The dashboard did not show titles: 195, 147, 145, 126, 117.",
   "totals": [
     {
@@ -10,8 +10,8 @@
     },
     {
       "label": "Views",
-      "value": "8,717",
-      "detail": "YouTube 6,982 on 86 public videos + Instagram 974 (30 days, 13 Dec, 10:19 pm) + Facebook 761 (30 days, 13 Dec, 10:19 pm)"
+      "value": "8,813",
+      "detail": "YouTube 7,078 on 86 public videos + Instagram 974 (30 days, 13 Dec, 10:19 pm) + Facebook 761 (30 days, 13 Dec, 10:19 pm)"
     },
     {
       "label": "Interactions",
@@ -188,7 +188,7 @@
         },
         {
           "label": "Views on published videos",
-          "value": "6,982"
+          "value": "7,078"
         },
         {
           "label": "Videos listed",
@@ -339,12 +339,12 @@
     {
       "title": "Mango Shake vs Ganna Juice 🥭😎 Thanda Thanda Mango Shake | Bhuvan Bam #shorts",
       "kind": "Short",
-      "views": 656
+      "views": 662
     },
     {
       "title": "Karna asked Krishna: Why was life so unfair to me? 🏹 #shorts",
       "kind": "Short",
-      "views": 286
+      "views": 300
     },
     {
       "title": "Why didn't Krishna stop the Mahabharat dice game? 🎲 #shorts",
@@ -382,6 +382,11 @@
       "views": 183
     },
     {
+      "title": "मेष राशिफल 2027: शनि देव आपकी ही राशि में आ रहे हैं | Aries Horoscope 2027 #shorts",
+      "kind": "Short",
+      "views": 182
+    },
+    {
       "title": "She said \"just friends\"… he found happiness in her no 🤍 #shorts",
       "kind": "Short",
       "views": 176
@@ -399,7 +404,7 @@
     {
       "title": "Hippos CAN'T swim—they literally gallop underwater 🦛 #shorts",
       "kind": "Short",
-      "views": 168
+      "views": 169
     },
     {
       "title": "Can a giant python actually swallow a human whole? 🐍 #shorts",
@@ -410,11 +415,6 @@
       "title": "Phone at 100%. Me: still not leaving bed 🔋😴 #shorts",
       "kind": "Short",
       "views": 134
-    },
-    {
-      "title": "मेष राशिफल 2027: शनि देव आपकी ही राशि में आ रहे हैं | Aries Horoscope 2027 #shorts",
-      "kind": "Short",
-      "views": 129
     },
     {
       "title": "All bacteria stacked = 10 billion light-years #shorts",
@@ -460,6 +460,11 @@
       "title": "Newborns see some colour, esp. red #shorts",
       "kind": "Short",
       "views": 66
+    },
+    {
+      "title": "वृषभ राशिफल 2027: शनि की साढ़ेसाती शुरू हो रही है | Taurus Horoscope 2027 #shorts",
+      "kind": "Short",
+      "views": 65
     },
     {
       "title": "Virgo weekly horoscope #shorts",
@@ -509,12 +514,7 @@
     {
       "title": "The moment Hanuman left Arjuna's chariot, it burst into flames 🔥 #shorts",
       "kind": "Short",
-      "views": 51
-    },
-    {
-      "title": "वृषभ राशिफल 2027: शनि की साढ़ेसाती शुरू हो रही है | Taurus Horoscope 2027 #shorts",
-      "kind": "Short",
-      "views": 44
+      "views": 52
     },
     {
       "title": "Draupadi ka prashn 🪷 #shorts",
@@ -910,14 +910,14 @@
       "subscribers": 1
     },
     "youtube": {
-      "updatedAt": "2026-12-23T00:32:52+05:30",
+      "updatedAt": "2026-12-23T06:47:50+05:30",
       "method": "public channel",
       "subscribers": 4,
       "subscribersShown": true,
       "listed": 86,
       "shorts": 82,
       "fullVideos": 4,
-      "views": 6982
+      "views": 7078
     }
   }
 }
