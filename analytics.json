@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-23T12:49:05+05:30",
-  "note": "YouTube’s public video list is fetched every 6 hours (public channel, 23 Dec, 12:49 pm). This run found 86 videos and 7,088 views on them. Instagram’s 30-day dashboard was checked at 13 Dec, 10:19 pm. Facebook’s view totals were read at 13 Dec, 10:19 pm. YouTube Studio’s 28-day views, 48-hour views (727), watch time, and audience were read at 13 Dec, 10:19 pm. Watch time and the Instagram and Facebook 30-day views are not on a public page, so a signed-in token would be required to refresh those on the schedule. None is stored in this public site. A view is not the same thing on each app, and the same film can be listed more than once. Earnings are not shown.",
+  "asOf": "2026-12-23T18:41:30+05:30",
+  "note": "YouTube’s public video list is fetched every 6 hours (public channel, 23 Dec, 6:41 pm). This run found 88 videos and 7,377 views on them. Instagram’s 30-day dashboard was checked at 13 Dec, 10:19 pm. Facebook’s view totals were read at 13 Dec, 10:19 pm. YouTube Studio’s 28-day views, 48-hour views (727), watch time, and audience were read at 13 Dec, 10:19 pm. Watch time and the Instagram and Facebook 30-day views are not on a public page, so a signed-in token would be required to refresh those on the schedule. None is stored in this public site. A view is not the same thing on each app, and the same film can be listed more than once. Earnings are not shown.",
   "instagramNote": "Instagram’s top reels by views, last 30 days, read 13 Dec, 10:19 pm from the signed-in dashboard. The dashboard did not show titles: 195, 147, 145, 126, 117.",
   "totals": [
     {
@@ -10,8 +10,8 @@
     },
     {
       "label": "Views",
-      "value": "8,823",
-      "detail": "YouTube 7,088 on 86 public videos + Instagram 974 (30 days, 13 Dec, 10:19 pm) + Facebook 761 (30 days, 13 Dec, 10:19 pm)"
+      "value": "9,112",
+      "detail": "YouTube 7,377 on 88 public videos + Instagram 974 (30 days, 13 Dec, 10:19 pm) + Facebook 761 (30 days, 13 Dec, 10:19 pm)"
     },
     {
       "label": "Interactions",
@@ -20,8 +20,8 @@
     },
     {
       "label": "Listings",
-      "value": "127",
-      "detail": "YouTube 86 + Instagram 16 posts + Facebook publishing activity 25"
+      "value": "129",
+      "detail": "YouTube 88 + Instagram 16 posts + Facebook publishing activity 25"
     },
     {
       "label": "Watch time",
@@ -188,15 +188,15 @@
         },
         {
           "label": "Views on published videos",
-          "value": "7,088"
+          "value": "7,377"
         },
         {
           "label": "Videos listed",
-          "value": "86"
+          "value": "88"
         },
         {
           "label": "Shorts",
-          "value": "82"
+          "value": "84"
         },
         {
           "label": "Full videos",
@@ -367,17 +367,22 @@
       "views": 249
     },
     {
+      "title": "Why millions believe Lord Hanuman is still alive today 🚩🙏 #shorts",
+      "kind": "Short",
+      "views": 209
+    },
+    {
       "title": "Did you know Lord Hanuman had a son? Makardhwaj 🚩 #shorts",
       "kind": "Short",
       "views": 191
     },
     {
-      "title": "Daily Gita: You are your own best friend—lift yourself up 🌅 #shorts",
+      "title": "मेष राशिफल 2027: शनि देव आपकी ही राशि में आ रहे हैं | Aries Horoscope 2027 #shorts",
       "kind": "Short",
-      "views": 184
+      "views": 188
     },
     {
-      "title": "मेष राशिफल 2027: शनि देव आपकी ही राशि में आ रहे हैं | Aries Horoscope 2027 #shorts",
+      "title": "Daily Gita: You are your own best friend—lift yourself up 🌅 #shorts",
       "kind": "Short",
       "views": 184
     },
@@ -404,12 +409,12 @@
     {
       "title": "Hippos CAN'T swim—they literally gallop underwater 🦛 #shorts",
       "kind": "Short",
-      "views": 169
+      "views": 170
     },
     {
       "title": "Can a giant python actually swallow a human whole? 🐍 #shorts",
       "kind": "Short",
-      "views": 152
+      "views": 153
     },
     {
       "title": "Phone at 100%. Me: still not leaving bed 🔋😴 #shorts",
@@ -449,12 +454,17 @@
     {
       "title": "वृषभ राशिफल 2027: शनि की साढ़ेसाती शुरू हो रही है | Taurus Horoscope 2027 #shorts",
       "kind": "Short",
-      "views": 72
+      "views": 73
     },
     {
       "title": "Playing board games can actually lower dementia risk 🎲 #shorts",
       "kind": "Short",
       "views": 70
+    },
+    {
+      "title": "The 101st Kaurava brother who switched sides for Dharma ⚖️ #shorts",
+      "kind": "Short",
+      "views": 68
     },
     {
       "title": "Hippopotomonstrosesquippedaliophobia #shorts",
@@ -562,14 +572,14 @@
       "views": 21
     },
     {
-      "title": "Cancer weekly horoscope #shorts",
-      "kind": "Short",
+      "title": "Bewajah (Full Song) | KhoslaRaghu",
+      "kind": "Video",
       "views": 18
     },
     {
-      "title": "Bewajah (Full Song) | KhoslaRaghu",
-      "kind": "Video",
-      "views": 17
+      "title": "Cancer weekly horoscope #shorts",
+      "kind": "Short",
+      "views": 18
     },
     {
       "title": "Who wrote the Mahabharat? #shorts",
@@ -648,6 +658,11 @@
     },
     {
       "title": "Ganga on his head, a snake round his neck… Bholenath 🔱 #shorts",
+      "kind": "Short",
+      "views": 4
+    },
+    {
+      "title": "Polar bears aren't actually white—their skin is pitch black 🐻‍❄️ #shorts",
       "kind": "Short",
       "views": 4
     },
@@ -733,11 +748,6 @@
     },
     {
       "title": "The Tortoise and the Hare | Kids story #shorts",
-      "kind": "Short",
-      "views": 0
-    },
-    {
-      "title": "Why Finland keeps winning \"World's Happiest Country\" 🇫🇮 #shorts",
       "kind": "Short",
       "views": 0
     },
@@ -910,14 +920,14 @@
       "subscribers": 1
     },
     "youtube": {
-      "updatedAt": "2026-12-23T12:49:05+05:30",
+      "updatedAt": "2026-12-23T18:41:30+05:30",
       "method": "public channel",
       "subscribers": 4,
       "subscribersShown": true,
-      "listed": 86,
-      "shorts": 82,
+      "listed": 88,
+      "shorts": 84,
       "fullVideos": 4,
-      "views": 7088
+      "views": 7377
     }
   }
 }
