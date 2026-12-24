@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-24T00:31:46+05:30",
-  "note": "YouTube’s public video list is fetched every 6 hours (public channel, 24 Dec, 12:31 am). This run found 91 videos and 7,941 views on them. Instagram’s 30-day dashboard was checked at 13 Dec, 10:19 pm. Facebook’s view totals were read at 13 Dec, 10:19 pm. YouTube Studio’s 28-day views, 48-hour views (727), watch time, and audience were read at 13 Dec, 10:19 pm. Watch time and the Instagram and Facebook 30-day views are not on a public page, so a signed-in token would be required to refresh those on the schedule. None is stored in this public site. A view is not the same thing on each app, and the same film can be listed more than once. Earnings are not shown.",
+  "asOf": "2026-12-24T06:44:29+05:30",
+  "note": "YouTube’s public video list is fetched every 6 hours (public channel, 24 Dec, 6:44 am). This run found 91 videos and 7,985 views on them. Instagram’s 30-day dashboard was checked at 13 Dec, 10:19 pm. Facebook’s view totals were read at 13 Dec, 10:19 pm. YouTube Studio’s 28-day views, 48-hour views (727), watch time, and audience were read at 13 Dec, 10:19 pm. Watch time and the Instagram and Facebook 30-day views are not on a public page, so a signed-in token would be required to refresh those on the schedule. None is stored in this public site. A view is not the same thing on each app, and the same film can be listed more than once. Earnings are not shown.",
   "instagramNote": "Instagram’s top reels by views, last 30 days, read 13 Dec, 10:19 pm from the signed-in dashboard. The dashboard did not show titles: 195, 147, 145, 126, 117.",
   "totals": [
     {
@@ -10,8 +10,8 @@
     },
     {
       "label": "Views",
-      "value": "9,676",
-      "detail": "YouTube 7,941 on 91 public videos + Instagram 974 (30 days, 13 Dec, 10:19 pm) + Facebook 761 (30 days, 13 Dec, 10:19 pm)"
+      "value": "9,720",
+      "detail": "YouTube 7,985 on 91 public videos + Instagram 974 (30 days, 13 Dec, 10:19 pm) + Facebook 761 (30 days, 13 Dec, 10:19 pm)"
     },
     {
       "label": "Interactions",
@@ -188,7 +188,7 @@
         },
         {
           "label": "Views on published videos",
-          "value": "7,941"
+          "value": "7,985"
         },
         {
           "label": "Videos listed",
@@ -329,7 +329,7 @@
     {
       "title": "The 1912 inventor who jumped off the Eiffel Tower in a homemade suit 🗼 #shorts",
       "kind": "Short",
-      "views": 872
+      "views": 871
     },
     {
       "title": "Aries weekly horoscope #shorts",
@@ -382,6 +382,11 @@
       "views": 191
     },
     {
+      "title": "मेष राशिफल 2027: शनि देव आपकी ही राशि में आ रहे हैं | Aries Horoscope 2027 #shorts",
+      "kind": "Short",
+      "views": 185
+    },
+    {
       "title": "Daily Gita: You are your own best friend—lift yourself up 🌅 #shorts",
       "kind": "Short",
       "views": 184
@@ -390,11 +395,6 @@
       "title": "How much of Kali Yuga is actually left? ⏳ #shorts",
       "kind": "Short",
       "views": 183
-    },
-    {
-      "title": "मेष राशिफल 2027: शनि देव आपकी ही राशि में आ रहे हैं | Aries Horoscope 2027 #shorts",
-      "kind": "Short",
-      "views": 182
     },
     {
       "title": "Polar bears aren't actually white—their skin is pitch black 🐻‍❄️ #shorts",
@@ -434,7 +434,7 @@
     {
       "title": "मिथुन राशिफल 2027: शनि आपके ग्यारहवें भाव में आ रहे हैं | Gemini Horoscope 2027 #shorts",
       "kind": "Short",
-      "views": 96
+      "views": 118
     },
     {
       "title": "All bacteria stacked = 10 billion light-years #shorts",
@@ -452,12 +452,12 @@
       "views": 80
     },
     {
-      "title": "Aquarius weekly horoscope #shorts",
+      "title": "वृषभ राशिफल 2027: शनि की साढ़ेसाती शुरू हो रही है | Taurus Horoscope 2027 #shorts",
       "kind": "Short",
-      "views": 79
+      "views": 80
     },
     {
-      "title": "वृषभ राशिफल 2027: शनि की साढ़ेसाती शुरू हो रही है | Taurus Horoscope 2027 #shorts",
+      "title": "Aquarius weekly horoscope #shorts",
       "kind": "Short",
       "views": 79
     },
@@ -497,12 +497,17 @@
       "views": 64
     },
     {
-      "title": "Daily Gita: One angry decision can cost you everything 🌊 #shorts",
+      "title": "Oldest dog Bluey 29.5 yrs #shorts",
       "kind": "Short",
-      "views": 57
+      "views": 58
     },
     {
-      "title": "Oldest dog Bluey 29.5 yrs #shorts",
+      "title": "कर्क राशिफल 2027: शनि आपके दसवें भाव में आ रहे हैं | Cancer Horoscope 2027 #shorts",
+      "kind": "Short",
+      "views": 58
+    },
+    {
+      "title": "Daily Gita: One angry decision can cost you everything 🌊 #shorts",
       "kind": "Short",
       "views": 57
     },
@@ -550,11 +555,6 @@
       "title": "Gemini weekly horoscope #shorts",
       "kind": "Short",
       "views": 42
-    },
-    {
-      "title": "कर्क राशिफल 2027: शनि आपके दसवें भाव में आ रहे हैं | Cancer Horoscope 2027 #shorts",
-      "kind": "Short",
-      "views": 40
     },
     {
       "title": "Scorpio weekly horoscope #shorts",
@@ -935,14 +935,14 @@
       "subscribers": 1
     },
     "youtube": {
-      "updatedAt": "2026-12-24T00:31:46+05:30",
+      "updatedAt": "2026-12-24T06:44:29+05:30",
       "method": "public channel",
       "subscribers": 5,
       "subscribersShown": true,
       "listed": 91,
       "shorts": 87,
       "fullVideos": 4,
-      "views": 7941
+      "views": 7985
     }
   }
 }
