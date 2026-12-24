@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-24T06:44:29+05:30",
-  "note": "YouTube’s public video list is fetched every 6 hours (public channel, 24 Dec, 6:44 am). This run found 91 videos and 7,985 views on them. Instagram’s 30-day dashboard was checked at 13 Dec, 10:19 pm. Facebook’s view totals were read at 13 Dec, 10:19 pm. YouTube Studio’s 28-day views, 48-hour views (727), watch time, and audience were read at 13 Dec, 10:19 pm. Watch time and the Instagram and Facebook 30-day views are not on a public page, so a signed-in token would be required to refresh those on the schedule. None is stored in this public site. A view is not the same thing on each app, and the same film can be listed more than once. Earnings are not shown.",
+  "asOf": "2026-12-24T12:48:42+05:30",
+  "note": "YouTube’s public video list is fetched every 6 hours (public channel, 24 Dec, 12:48 pm). This run found 91 videos and 7,994 views on them. Instagram’s 30-day dashboard was checked at 13 Dec, 10:19 pm. Facebook’s view totals were read at 13 Dec, 10:19 pm. YouTube Studio’s 28-day views, 48-hour views (727), watch time, and audience were read at 13 Dec, 10:19 pm. Watch time and the Instagram and Facebook 30-day views are not on a public page, so a signed-in token would be required to refresh those on the schedule. None is stored in this public site. A view is not the same thing on each app, and the same film can be listed more than once. Earnings are not shown.",
   "instagramNote": "Instagram’s top reels by views, last 30 days, read 13 Dec, 10:19 pm from the signed-in dashboard. The dashboard did not show titles: 195, 147, 145, 126, 117.",
   "totals": [
     {
@@ -10,8 +10,8 @@
     },
     {
       "label": "Views",
-      "value": "9,720",
-      "detail": "YouTube 7,985 on 91 public videos + Instagram 974 (30 days, 13 Dec, 10:19 pm) + Facebook 761 (30 days, 13 Dec, 10:19 pm)"
+      "value": "9,729",
+      "detail": "YouTube 7,994 on 91 public videos + Instagram 974 (30 days, 13 Dec, 10:19 pm) + Facebook 761 (30 days, 13 Dec, 10:19 pm)"
     },
     {
       "label": "Interactions",
@@ -188,7 +188,7 @@
         },
         {
           "label": "Views on published videos",
-          "value": "7,985"
+          "value": "7,994"
         },
         {
           "label": "Videos listed",
@@ -344,7 +344,7 @@
     {
       "title": "Karna asked Krishna: Why was life so unfair to me? 🏹 #shorts",
       "kind": "Short",
-      "views": 300
+      "views": 301
     },
     {
       "title": "Why didn't Krishna stop the Mahabharat dice game? 🎲 #shorts",
@@ -384,7 +384,7 @@
     {
       "title": "मेष राशिफल 2027: शनि देव आपकी ही राशि में आ रहे हैं | Aries Horoscope 2027 #shorts",
       "kind": "Short",
-      "views": 185
+      "views": 187
     },
     {
       "title": "Daily Gita: You are your own best friend—lift yourself up 🌅 #shorts",
@@ -434,7 +434,7 @@
     {
       "title": "मिथुन राशिफल 2027: शनि आपके ग्यारहवें भाव में आ रहे हैं | Gemini Horoscope 2027 #shorts",
       "kind": "Short",
-      "views": 118
+      "views": 119
     },
     {
       "title": "All bacteria stacked = 10 billion light-years #shorts",
@@ -497,12 +497,12 @@
       "views": 64
     },
     {
-      "title": "Oldest dog Bluey 29.5 yrs #shorts",
+      "title": "कर्क राशिफल 2027: शनि आपके दसवें भाव में आ रहे हैं | Cancer Horoscope 2027 #shorts",
       "kind": "Short",
-      "views": 58
+      "views": 62
     },
     {
-      "title": "कर्क राशिफल 2027: शनि आपके दसवें भाव में आ रहे हैं | Cancer Horoscope 2027 #shorts",
+      "title": "Oldest dog Bluey 29.5 yrs #shorts",
       "kind": "Short",
       "views": 58
     },
@@ -612,17 +612,17 @@
       "views": 13
     },
     {
+      "title": "Rangrez Mere (Full Song) | Tanu Weds Manu",
+      "kind": "Video",
+      "views": 13
+    },
+    {
       "title": "T. rex probably had feathers 🦖 #shorts",
       "kind": "Short",
       "views": 13
     },
     {
       "title": "Jab Zid Pe Aa Gayi Parvati | Cute Shiv Parvati Animation (Full Song) 🔱",
-      "kind": "Video",
-      "views": 12
-    },
-    {
-      "title": "Rangrez Mere (Full Song) | Tanu Weds Manu",
       "kind": "Video",
       "views": 12
     },
@@ -935,14 +935,14 @@
       "subscribers": 1
     },
     "youtube": {
-      "updatedAt": "2026-12-24T06:44:29+05:30",
+      "updatedAt": "2026-12-24T12:48:42+05:30",
       "method": "public channel",
       "subscribers": 5,
       "subscribersShown": true,
       "listed": 91,
       "shorts": 87,
       "fullVideos": 4,
-      "views": 7985
+      "views": 7994
     }
   }
 }
