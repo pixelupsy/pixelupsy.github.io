@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-24T18:39:43+05:30",
-  "note": "YouTube’s public video list is fetched every 6 hours (public channel, 24 Dec, 6:39 pm). This run found 94 videos and 8,080 views on them. Instagram’s 30-day dashboard was checked at 13 Dec, 10:19 pm. Facebook’s view totals were read at 13 Dec, 10:19 pm. YouTube Studio’s 28-day views, 48-hour views (727), watch time, and audience were read at 13 Dec, 10:19 pm. Watch time and the Instagram and Facebook 30-day views are not on a public page, so a signed-in token would be required to refresh those on the schedule. None is stored in this public site. A view is not the same thing on each app, and the same film can be listed more than once. Earnings are not shown.",
+  "asOf": "2026-12-25T00:28:04+05:30",
+  "note": "YouTube’s public video list is fetched every 6 hours (public channel, 25 Dec, 12:28 am). This run found 97 videos and 8,435 views on them. Instagram’s 30-day dashboard was checked at 13 Dec, 10:19 pm. Facebook’s view totals were read at 13 Dec, 10:19 pm. YouTube Studio’s 28-day views, 48-hour views (727), watch time, and audience were read at 13 Dec, 10:19 pm. Watch time and the Instagram and Facebook 30-day views are not on a public page, so a signed-in token would be required to refresh those on the schedule. None is stored in this public site. A view is not the same thing on each app, and the same film can be listed more than once. Earnings are not shown.",
   "instagramNote": "Instagram’s top reels by views, last 30 days, read 13 Dec, 10:19 pm from the signed-in dashboard. The dashboard did not show titles: 195, 147, 145, 126, 117.",
   "totals": [
     {
@@ -10,8 +10,8 @@
     },
     {
       "label": "Views",
-      "value": "9,815",
-      "detail": "YouTube 8,080 on 94 public videos + Instagram 974 (30 days, 13 Dec, 10:19 pm) + Facebook 761 (30 days, 13 Dec, 10:19 pm)"
+      "value": "10,170",
+      "detail": "YouTube 8,435 on 97 public videos + Instagram 974 (30 days, 13 Dec, 10:19 pm) + Facebook 761 (30 days, 13 Dec, 10:19 pm)"
     },
     {
       "label": "Interactions",
@@ -20,8 +20,8 @@
     },
     {
       "label": "Listings",
-      "value": "135",
-      "detail": "YouTube 94 + Instagram 16 posts + Facebook publishing activity 25"
+      "value": "138",
+      "detail": "YouTube 97 + Instagram 16 posts + Facebook publishing activity 25"
     },
     {
       "label": "Watch time",
@@ -188,15 +188,15 @@
         },
         {
           "label": "Views on published videos",
-          "value": "8,080"
+          "value": "8,435"
         },
         {
           "label": "Videos listed",
-          "value": "94"
+          "value": "97"
         },
         {
           "label": "Shorts",
-          "value": "90"
+          "value": "93"
         },
         {
           "label": "Full videos",
@@ -344,12 +344,12 @@
     {
       "title": "Karna asked Krishna: Why was life so unfair to me? 🏹 #shorts",
       "kind": "Short",
-      "views": 301
+      "views": 302
     },
     {
       "title": "Why didn't Krishna stop the Mahabharat dice game? 🎲 #shorts",
       "kind": "Short",
-      "views": 270
+      "views": 271
     },
     {
       "title": "Taurus weekly horoscope #shorts",
@@ -367,14 +367,14 @@
       "views": 249
     },
     {
-      "title": "He waited all day for ONE thing… and the chai finally arrived ☕✨ #shorts",
-      "kind": "Short",
-      "views": 240
-    },
-    {
       "title": "Why millions believe Lord Hanuman is still alive today 🚩🙏 #shorts",
       "kind": "Short",
-      "views": 211
+      "views": 210
+    },
+    {
+      "title": "He waited all day for ONE thing… and the chai finally arrived ☕✨ #shorts",
+      "kind": "Short",
+      "views": 205
     },
     {
       "title": "Did you know Lord Hanuman had a son? Makardhwaj 🚩 #shorts",
@@ -402,6 +402,11 @@
       "views": 180
     },
     {
+      "title": "\"Sheher mein hoon main tere\" 💌 drawn on paper #shorts",
+      "kind": "Short",
+      "views": 176
+    },
+    {
       "title": "She said \"just friends\"… he found happiness in her no 🤍 #shorts",
       "kind": "Short",
       "views": 176
@@ -410,11 +415,6 @@
       "title": "The Moon looks completely upside down in the Southern Hemisphere 🌙 #shorts",
       "kind": "Short",
       "views": 176
-    },
-    {
-      "title": "\"Sheher mein hoon main tere\" 💌 drawn on paper #shorts",
-      "kind": "Short",
-      "views": 175
     },
     {
       "title": "Hippos CAN'T swim—they literally gallop underwater 🦛 #shorts",
@@ -427,6 +427,11 @@
       "views": 153
     },
     {
+      "title": "Rangrez mere… rang de mohe apne hi rang mein 🎨🎵 #shorts",
+      "kind": "Short",
+      "views": 135
+    },
+    {
       "title": "Phone at 100%. Me: still not leaving bed 🔋😴 #shorts",
       "kind": "Short",
       "views": 134
@@ -434,12 +439,22 @@
     {
       "title": "मिथुन राशिफल 2027: शनि आपके ग्यारहवें भाव में आ रहे हैं | Gemini Horoscope 2027 #shorts",
       "kind": "Short",
-      "views": 120
+      "views": 119
+    },
+    {
+      "title": "Who actually wrote the Shiv Tandav Stotram? 🔱 #shorts",
+      "kind": "Short",
+      "views": 110
     },
     {
       "title": "All bacteria stacked = 10 billion light-years #shorts",
       "kind": "Short",
       "views": 87
+    },
+    {
+      "title": "Daily Gita: True yoga is excellence in everything you do 🌸 #shorts",
+      "kind": "Short",
+      "views": 83
     },
     {
       "title": "Orcas literally started wearing dead salmon as hats 🐋🎩 #shorts",
@@ -467,12 +482,12 @@
       "views": 75
     },
     {
-      "title": "A room so quiet the sound is NEGATIVE decibels (-20.6 dB) 🔇 #shorts",
+      "title": "The 101st Kaurava brother who switched sides for Dharma ⚖️ #shorts",
       "kind": "Short",
-      "views": 73
+      "views": 74
     },
     {
-      "title": "The 101st Kaurava brother who switched sides for Dharma ⚖️ #shorts",
+      "title": "A room so quiet the sound is NEGATIVE decibels (-20.6 dB) 🔇 #shorts",
       "kind": "Short",
       "views": 73
     },
@@ -504,7 +519,7 @@
     {
       "title": "कर्क राशिफल 2027: शनि आपके दसवें भाव में आ रहे हैं | Cancer Horoscope 2027 #shorts",
       "kind": "Short",
-      "views": 63
+      "views": 62
     },
     {
       "title": "Oldest dog Bluey 29.5 yrs #shorts",
@@ -552,6 +567,11 @@
       "views": 52
     },
     {
+      "title": "सिंह राशिफल 2027: शनि की ढैया ख़त्म हो रही है | Leo Horoscope 2027 #shorts",
+      "kind": "Short",
+      "views": 45
+    },
+    {
       "title": "Draupadi ka prashn 🪷 #shorts",
       "kind": "Short",
       "views": 43
@@ -578,6 +598,11 @@
     },
     {
       "title": "Tie cuts brain blood flow 7.5% #shorts",
+      "kind": "Short",
+      "views": 24
+    },
+    {
+      "title": "कन्या राशिफल 2027: शनि की ढैया शुरू हो रही है | Virgo Horoscope 2027 #shorts",
       "kind": "Short",
       "views": 24
     },
@@ -647,12 +672,12 @@
       "views": 10
     },
     {
-      "title": "Daily Gita: True yoga is excellence in everything you do 🌸 #shorts",
+      "title": "Earth's magnetic poles are overdue for a flip 🌍 #shorts",
       "kind": "Short",
-      "views": 9
+      "views": 7
     },
     {
-      "title": "Earth's magnetic poles are overdue for a flip 🌍 #shorts",
+      "title": "The night Ghatotkach forced Karna to use his last weapon 🌙 #shorts",
       "kind": "Short",
       "views": 7
     },
@@ -663,11 +688,6 @@
     },
     {
       "title": "Iravan: the Mahabharat warrior few remember #shorts",
-      "kind": "Short",
-      "views": 6
-    },
-    {
-      "title": "The night Ghatotkach forced Karna to use his last weapon 🌙 #shorts",
       "kind": "Short",
       "views": 6
     },
@@ -784,11 +804,6 @@
     {
       "title": "राशिफल 2027 | सभी 12 राशियों का पूरा वार्षिक भविष्यफल | Rashifal 2027",
       "kind": "Video",
-      "views": 0
-    },
-    {
-      "title": "सिंह राशिफल 2027: शनि की ढैया ख़त्म हो रही है | Leo Horoscope 2027 #shorts",
-      "kind": "Short",
       "views": 0
     },
     {
@@ -950,14 +965,14 @@
       "subscribers": 1
     },
     "youtube": {
-      "updatedAt": "2026-12-24T18:39:43+05:30",
+      "updatedAt": "2026-12-25T00:28:04+05:30",
       "method": "public channel",
       "subscribers": 5,
       "subscribersShown": true,
-      "listed": 94,
-      "shorts": 90,
+      "listed": 97,
+      "shorts": 93,
       "fullVideos": 4,
-      "views": 8080
+      "views": 8435
     }
   }
 }
