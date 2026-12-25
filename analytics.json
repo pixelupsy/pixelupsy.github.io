@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-25T06:46:16+05:30",
-  "note": "YouTube’s public video list is fetched every 6 hours (public channel, 25 Dec, 6:46 am). This run found 97 videos and 8,531 views on them. Instagram’s 30-day dashboard was checked at 13 Dec, 10:19 pm. Facebook’s view totals were read at 13 Dec, 10:19 pm. YouTube Studio’s 28-day views, 48-hour views (727), watch time, and audience were read at 13 Dec, 10:19 pm. Watch time and the Instagram and Facebook 30-day views are not on a public page, so a signed-in token would be required to refresh those on the schedule. None is stored in this public site. A view is not the same thing on each app, and the same film can be listed more than once. Earnings are not shown.",
+  "asOf": "2026-12-25T12:49:35+05:30",
+  "note": "YouTube’s public video list is fetched every 6 hours (public channel, 25 Dec, 12:49 pm). This run found 97 videos and 8,540 views on them. Instagram’s 30-day dashboard was checked at 13 Dec, 10:19 pm. Facebook’s view totals were read at 13 Dec, 10:19 pm. YouTube Studio’s 28-day views, 48-hour views (727), watch time, and audience were read at 13 Dec, 10:19 pm. Watch time and the Instagram and Facebook 30-day views are not on a public page, so a signed-in token would be required to refresh those on the schedule. None is stored in this public site. A view is not the same thing on each app, and the same film can be listed more than once. Earnings are not shown.",
   "instagramNote": "Instagram’s top reels by views, last 30 days, read 13 Dec, 10:19 pm from the signed-in dashboard. The dashboard did not show titles: 195, 147, 145, 126, 117.",
   "totals": [
     {
@@ -10,8 +10,8 @@
     },
     {
       "label": "Views",
-      "value": "10,266",
-      "detail": "YouTube 8,531 on 97 public videos + Instagram 974 (30 days, 13 Dec, 10:19 pm) + Facebook 761 (30 days, 13 Dec, 10:19 pm)"
+      "value": "10,275",
+      "detail": "YouTube 8,540 on 97 public videos + Instagram 974 (30 days, 13 Dec, 10:19 pm) + Facebook 761 (30 days, 13 Dec, 10:19 pm)"
     },
     {
       "label": "Interactions",
@@ -188,7 +188,7 @@
         },
         {
           "label": "Views on published videos",
-          "value": "8,531"
+          "value": "8,540"
         },
         {
           "label": "Videos listed",
@@ -364,7 +364,7 @@
     {
       "title": "The longest epic ever written in human history 📚 #shorts",
       "kind": "Short",
-      "views": 249
+      "views": 250
     },
     {
       "title": "Why millions believe Lord Hanuman is still alive today 🚩🙏 #shorts",
@@ -384,7 +384,7 @@
     {
       "title": "Who actually wrote the Shiv Tandav Stotram? 🔱 #shorts",
       "kind": "Short",
-      "views": 188
+      "views": 191
     },
     {
       "title": "मेष राशिफल 2027: शनि देव आपकी ही राशि में आ रहे हैं | Aries Horoscope 2027 #shorts",
@@ -592,14 +592,19 @@
       "views": 29
     },
     {
+      "title": "कन्या राशिफल 2027: शनि की ढैया शुरू हो रही है | Virgo Horoscope 2027 #shorts",
+      "kind": "Short",
+      "views": 29
+    },
+    {
       "title": "Libra weekly horoscope #shorts",
       "kind": "Short",
       "views": 27
     },
     {
-      "title": "कन्या राशिफल 2027: शनि की ढैया शुरू हो रही है | Virgo Horoscope 2027 #shorts",
+      "title": "People have literally died laughing 😂 #shorts",
       "kind": "Short",
-      "views": 27
+      "views": 24
     },
     {
       "title": "Tie cuts brain blood flow 7.5% #shorts",
@@ -608,11 +613,6 @@
     },
     {
       "title": "Capricorn weekly horoscope #shorts",
-      "kind": "Short",
-      "views": 21
-    },
-    {
-      "title": "People have literally died laughing 😂 #shorts",
       "kind": "Short",
       "views": 21
     },
@@ -965,14 +965,14 @@
       "subscribers": 1
     },
     "youtube": {
-      "updatedAt": "2026-12-25T06:46:16+05:30",
+      "updatedAt": "2026-12-25T12:49:35+05:30",
       "method": "public channel",
       "subscribers": 5,
       "subscribersShown": true,
       "listed": 97,
       "shorts": 93,
       "fullVideos": 4,
-      "views": 8531
+      "views": 8540
     }
   }
 }
