@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-25T00:28:04+05:30",
-  "note": "YouTube’s public video list is fetched every 6 hours (public channel, 25 Dec, 12:28 am). This run found 97 videos and 8,435 views on them. Instagram’s 30-day dashboard was checked at 13 Dec, 10:19 pm. Facebook’s view totals were read at 13 Dec, 10:19 pm. YouTube Studio’s 28-day views, 48-hour views (727), watch time, and audience were read at 13 Dec, 10:19 pm. Watch time and the Instagram and Facebook 30-day views are not on a public page, so a signed-in token would be required to refresh those on the schedule. None is stored in this public site. A view is not the same thing on each app, and the same film can be listed more than once. Earnings are not shown.",
+  "asOf": "2026-12-25T06:46:16+05:30",
+  "note": "YouTube’s public video list is fetched every 6 hours (public channel, 25 Dec, 6:46 am). This run found 97 videos and 8,531 views on them. Instagram’s 30-day dashboard was checked at 13 Dec, 10:19 pm. Facebook’s view totals were read at 13 Dec, 10:19 pm. YouTube Studio’s 28-day views, 48-hour views (727), watch time, and audience were read at 13 Dec, 10:19 pm. Watch time and the Instagram and Facebook 30-day views are not on a public page, so a signed-in token would be required to refresh those on the schedule. None is stored in this public site. A view is not the same thing on each app, and the same film can be listed more than once. Earnings are not shown.",
   "instagramNote": "Instagram’s top reels by views, last 30 days, read 13 Dec, 10:19 pm from the signed-in dashboard. The dashboard did not show titles: 195, 147, 145, 126, 117.",
   "totals": [
     {
@@ -10,8 +10,8 @@
     },
     {
       "label": "Views",
-      "value": "10,170",
-      "detail": "YouTube 8,435 on 97 public videos + Instagram 974 (30 days, 13 Dec, 10:19 pm) + Facebook 761 (30 days, 13 Dec, 10:19 pm)"
+      "value": "10,266",
+      "detail": "YouTube 8,531 on 97 public videos + Instagram 974 (30 days, 13 Dec, 10:19 pm) + Facebook 761 (30 days, 13 Dec, 10:19 pm)"
     },
     {
       "label": "Interactions",
@@ -188,7 +188,7 @@
         },
         {
           "label": "Views on published videos",
-          "value": "8,435"
+          "value": "8,531"
         },
         {
           "label": "Videos listed",
@@ -374,12 +374,17 @@
     {
       "title": "He waited all day for ONE thing… and the chai finally arrived ☕✨ #shorts",
       "kind": "Short",
-      "views": 205
+      "views": 206
     },
     {
       "title": "Did you know Lord Hanuman had a son? Makardhwaj 🚩 #shorts",
       "kind": "Short",
       "views": 191
+    },
+    {
+      "title": "Who actually wrote the Shiv Tandav Stotram? 🔱 #shorts",
+      "kind": "Short",
+      "views": 188
     },
     {
       "title": "मेष राशिफल 2027: शनि देव आपकी ही राशि में आ रहे हैं | Aries Horoscope 2027 #shorts",
@@ -419,7 +424,7 @@
     {
       "title": "Hippos CAN'T swim—they literally gallop underwater 🦛 #shorts",
       "kind": "Short",
-      "views": 170
+      "views": 171
     },
     {
       "title": "Can a giant python actually swallow a human whole? 🐍 #shorts",
@@ -442,11 +447,6 @@
       "views": 119
     },
     {
-      "title": "Who actually wrote the Shiv Tandav Stotram? 🔱 #shorts",
-      "kind": "Short",
-      "views": 110
-    },
-    {
       "title": "All bacteria stacked = 10 billion light-years #shorts",
       "kind": "Short",
       "views": 87
@@ -462,14 +462,14 @@
       "views": 82
     },
     {
-      "title": "वृषभ राशिफल 2027: शनि की साढ़ेसाती शुरू हो रही है | Taurus Horoscope 2027 #shorts",
+      "title": "Oldest cat Creme Puff 38 yrs #shorts",
       "kind": "Short",
       "views": 81
     },
     {
-      "title": "Oldest cat Creme Puff 38 yrs #shorts",
+      "title": "वृषभ राशिफल 2027: शनि की साढ़ेसाती शुरू हो रही है | Taurus Horoscope 2027 #shorts",
       "kind": "Short",
-      "views": 80
+      "views": 81
     },
     {
       "title": "Aquarius weekly horoscope #shorts",
@@ -482,14 +482,14 @@
       "views": 75
     },
     {
-      "title": "The 101st Kaurava brother who switched sides for Dharma ⚖️ #shorts",
+      "title": "A room so quiet the sound is NEGATIVE decibels (-20.6 dB) 🔇 #shorts",
       "kind": "Short",
       "views": 74
     },
     {
-      "title": "A room so quiet the sound is NEGATIVE decibels (-20.6 dB) 🔇 #shorts",
+      "title": "The 101st Kaurava brother who switched sides for Dharma ⚖️ #shorts",
       "kind": "Short",
-      "views": 73
+      "views": 74
     },
     {
       "title": "Playing board games can actually lower dementia risk 🎲 #shorts",
@@ -519,7 +519,7 @@
     {
       "title": "कर्क राशिफल 2027: शनि आपके दसवें भाव में आ रहे हैं | Cancer Horoscope 2027 #shorts",
       "kind": "Short",
-      "views": 62
+      "views": 63
     },
     {
       "title": "Oldest dog Bluey 29.5 yrs #shorts",
@@ -547,6 +547,11 @@
       "views": 55
     },
     {
+      "title": "सिंह राशिफल 2027: शनि की ढैया ख़त्म हो रही है | Leo Horoscope 2027 #shorts",
+      "kind": "Short",
+      "views": 55
+    },
+    {
       "title": "A single horse actually has up to 24 horsepower 🐎 #shorts",
       "kind": "Short",
       "views": 54
@@ -565,11 +570,6 @@
       "title": "Cut this worm in half and it regrows TWO whole worms 🤯 #shorts",
       "kind": "Short",
       "views": 52
-    },
-    {
-      "title": "सिंह राशिफल 2027: शनि की ढैया ख़त्म हो रही है | Leo Horoscope 2027 #shorts",
-      "kind": "Short",
-      "views": 45
     },
     {
       "title": "Draupadi ka prashn 🪷 #shorts",
@@ -597,12 +597,12 @@
       "views": 27
     },
     {
-      "title": "Tie cuts brain blood flow 7.5% #shorts",
+      "title": "कन्या राशिफल 2027: शनि की ढैया शुरू हो रही है | Virgo Horoscope 2027 #shorts",
       "kind": "Short",
-      "views": 24
+      "views": 27
     },
     {
-      "title": "कन्या राशिफल 2027: शनि की ढैया शुरू हो रही है | Virgo Horoscope 2027 #shorts",
+      "title": "Tie cuts brain blood flow 7.5% #shorts",
       "kind": "Short",
       "views": 24
     },
@@ -965,14 +965,14 @@
       "subscribers": 1
     },
     "youtube": {
-      "updatedAt": "2026-12-25T00:28:04+05:30",
+      "updatedAt": "2026-12-25T06:46:16+05:30",
       "method": "public channel",
       "subscribers": 5,
       "subscribersShown": true,
       "listed": 97,
       "shorts": 93,
       "fullVideos": 4,
-      "views": 8435
+      "views": 8531
     }
   }
 }
