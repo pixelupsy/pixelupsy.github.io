@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-25T12:49:35+05:30",
-  "note": "YouTube’s public video list is fetched every 6 hours (public channel, 25 Dec, 12:49 pm). This run found 97 videos and 8,540 views on them. Instagram’s 30-day dashboard was checked at 13 Dec, 10:19 pm. Facebook’s view totals were read at 13 Dec, 10:19 pm. YouTube Studio’s 28-day views, 48-hour views (727), watch time, and audience were read at 13 Dec, 10:19 pm. Watch time and the Instagram and Facebook 30-day views are not on a public page, so a signed-in token would be required to refresh those on the schedule. None is stored in this public site. A view is not the same thing on each app, and the same film can be listed more than once. Earnings are not shown.",
+  "asOf": "2026-12-25T18:30:26+05:30",
+  "note": "YouTube’s public video list is fetched every 6 hours (public channel, 25 Dec, 6:30 pm). This run found 101 videos and 8,689 views on them. Instagram’s 30-day dashboard was checked at 13 Dec, 10:19 pm. Facebook’s view totals were read at 13 Dec, 10:19 pm. YouTube Studio’s 28-day views, 48-hour views (727), watch time, and audience were read at 13 Dec, 10:19 pm. Watch time and the Instagram and Facebook 30-day views are not on a public page, so a signed-in token would be required to refresh those on the schedule. None is stored in this public site. A view is not the same thing on each app, and the same film can be listed more than once. Earnings are not shown.",
   "instagramNote": "Instagram’s top reels by views, last 30 days, read 13 Dec, 10:19 pm from the signed-in dashboard. The dashboard did not show titles: 195, 147, 145, 126, 117.",
   "totals": [
     {
@@ -10,8 +10,8 @@
     },
     {
       "label": "Views",
-      "value": "10,275",
-      "detail": "YouTube 8,540 on 97 public videos + Instagram 974 (30 days, 13 Dec, 10:19 pm) + Facebook 761 (30 days, 13 Dec, 10:19 pm)"
+      "value": "10,424",
+      "detail": "YouTube 8,689 on 101 public videos + Instagram 974 (30 days, 13 Dec, 10:19 pm) + Facebook 761 (30 days, 13 Dec, 10:19 pm)"
     },
     {
       "label": "Interactions",
@@ -20,8 +20,8 @@
     },
     {
       "label": "Listings",
-      "value": "138",
-      "detail": "YouTube 97 + Instagram 16 posts + Facebook publishing activity 25"
+      "value": "142",
+      "detail": "YouTube 101 + Instagram 16 posts + Facebook publishing activity 25"
     },
     {
       "label": "Watch time",
@@ -188,15 +188,15 @@
         },
         {
           "label": "Views on published videos",
-          "value": "8,540"
+          "value": "8,689"
         },
         {
           "label": "Videos listed",
-          "value": "97"
+          "value": "101"
         },
         {
           "label": "Shorts",
-          "value": "93"
+          "value": "97"
         },
         {
           "label": "Full videos",
@@ -339,7 +339,7 @@
     {
       "title": "Mango Shake vs Ganna Juice 🥭😎 Thanda Thanda Mango Shake | Bhuvan Bam #shorts",
       "kind": "Short",
-      "views": 665
+      "views": 666
     },
     {
       "title": "Karna asked Krishna: Why was life so unfair to me? 🏹 #shorts",
@@ -404,12 +404,12 @@
     {
       "title": "Polar bears aren't actually white—their skin is pitch black 🐻‍❄️ #shorts",
       "kind": "Short",
-      "views": 180
+      "views": 182
     },
     {
       "title": "\"Sheher mein hoon main tere\" 💌 drawn on paper #shorts",
       "kind": "Short",
-      "views": 176
+      "views": 178
     },
     {
       "title": "She said \"just friends\"… he found happiness in her no 🤍 #shorts",
@@ -440,6 +440,11 @@
       "title": "Phone at 100%. Me: still not leaving bed 🔋😴 #shorts",
       "kind": "Short",
       "views": 134
+    },
+    {
+      "title": "A single fluffy cloud weighs over 1 MILLION tonnes ☁️🤯 #shorts",
+      "kind": "Short",
+      "views": 129
     },
     {
       "title": "मिथुन राशिफल 2027: शनि आपके ग्यारहवें भाव में आ रहे हैं | Gemini Horoscope 2027 #shorts",
@@ -477,14 +482,14 @@
       "views": 79
     },
     {
-      "title": "He melted the moon into earrings… \"yun hi\" 🌙 #shorts",
+      "title": "A room so quiet the sound is NEGATIVE decibels (-20.6 dB) 🔇 #shorts",
       "kind": "Short",
       "views": 75
     },
     {
-      "title": "A room so quiet the sound is NEGATIVE decibels (-20.6 dB) 🔇 #shorts",
+      "title": "He melted the moon into earrings… \"yun hi\" 🌙 #shorts",
       "kind": "Short",
-      "views": 74
+      "views": 75
     },
     {
       "title": "The 101st Kaurava brother who switched sides for Dharma ⚖️ #shorts",
@@ -537,17 +542,17 @@
       "views": 56
     },
     {
+      "title": "सिंह राशिफल 2027: शनि की ढैया ख़त्म हो रही है | Leo Horoscope 2027 #shorts",
+      "kind": "Short",
+      "views": 56
+    },
+    {
       "title": "Painting ONE wind turbine blade black saves 70% of birds 🦅 #shorts",
       "kind": "Short",
       "views": 55
     },
     {
       "title": "Pisces weekly horoscope #shorts",
-      "kind": "Short",
-      "views": 55
-    },
-    {
-      "title": "सिंह राशिफल 2027: शनि की ढैया ख़त्म हो रही है | Leo Horoscope 2027 #shorts",
       "kind": "Short",
       "views": 55
     },
@@ -587,12 +592,12 @@
       "views": 38
     },
     {
-      "title": "Sagittarius weekly horoscope #shorts",
+      "title": "कन्या राशिफल 2027: शनि की ढैया शुरू हो रही है | Virgo Horoscope 2027 #shorts",
       "kind": "Short",
-      "views": 29
+      "views": 32
     },
     {
-      "title": "कन्या राशिफल 2027: शनि की ढैया शुरू हो रही है | Virgo Horoscope 2027 #shorts",
+      "title": "Sagittarius weekly horoscope #shorts",
       "kind": "Short",
       "views": 29
     },
@@ -604,7 +609,7 @@
     {
       "title": "People have literally died laughing 😂 #shorts",
       "kind": "Short",
-      "views": 24
+      "views": 25
     },
     {
       "title": "Tie cuts brain blood flow 7.5% #shorts",
@@ -624,12 +629,17 @@
     {
       "title": "Bewajah (Full Song) | KhoslaRaghu",
       "kind": "Video",
-      "views": 18
+      "views": 19
     },
     {
       "title": "Cancer weekly horoscope #shorts",
       "kind": "Short",
       "views": 18
+    },
+    {
+      "title": "Jab Zid Pe Aa Gayi Parvati | Cute Shiv Parvati Animation (Full Song) 🔱",
+      "kind": "Video",
+      "views": 14
     },
     {
       "title": "Who wrote the Mahabharat? #shorts",
@@ -639,11 +649,6 @@
     {
       "title": "33 crore gods or 33 types? The real Sanskrit meaning 🕉️ #shorts",
       "kind": "Short",
-      "views": 13
-    },
-    {
-      "title": "Jab Zid Pe Aa Gayi Parvati | Cute Shiv Parvati Animation (Full Song) 🔱",
-      "kind": "Video",
       "views": 13
     },
     {
@@ -672,12 +677,12 @@
       "views": 10
     },
     {
-      "title": "Earth's magnetic poles are overdue for a flip 🌍 #shorts",
+      "title": "The night Ghatotkach forced Karna to use his last weapon 🌙 #shorts",
       "kind": "Short",
-      "views": 7
+      "views": 9
     },
     {
-      "title": "The night Ghatotkach forced Karna to use his last weapon 🌙 #shorts",
+      "title": "Earth's magnetic poles are overdue for a flip 🌍 #shorts",
       "kind": "Short",
       "views": 7
     },
@@ -732,6 +737,11 @@
       "views": 3
     },
     {
+      "title": "The Goose That Laid Golden Eggs 🪿✨ | Kids Story #shorts",
+      "kind": "Short",
+      "views": 3
+    },
+    {
       "title": "The Three Little Pigs 🐷🐺 Bedtime Story for Kids in English #shorts",
       "kind": "Short",
       "views": 3
@@ -743,6 +753,11 @@
     },
     {
       "title": "Mauna Kea/Loa taller than Everest (10.2 km) #shorts",
+      "kind": "Short",
+      "views": 2
+    },
+    {
+      "title": "Why Finland keeps winning \"World's Happiest Country\" 🇫🇮 #shorts",
       "kind": "Short",
       "views": 2
     },
@@ -777,11 +792,6 @@
       "views": 0
     },
     {
-      "title": "The Goose That Laid Golden Eggs 🪿✨ | Kids Story #shorts",
-      "kind": "Short",
-      "views": 0
-    },
-    {
       "title": "The Lion and the Mouse | Kids story #shorts",
       "kind": "Short",
       "views": 0
@@ -797,7 +807,17 @@
       "views": 0
     },
     {
+      "title": "Why 3 out of 4 orange tabby cats are male 🐈🧡 #shorts",
+      "kind": "Short",
+      "views": 0
+    },
+    {
       "title": "Why teams wearing red actually win more matches 🔴 #shorts",
+      "kind": "Short",
+      "views": 0
+    },
+    {
+      "title": "तुला राशिफल 2027: शनि आपके सातवें भाव में आ रहे हैं | Libra Horoscope 2027 #shorts",
       "kind": "Short",
       "views": 0
     },
@@ -965,14 +985,14 @@
       "subscribers": 1
     },
     "youtube": {
-      "updatedAt": "2026-12-25T12:49:35+05:30",
+      "updatedAt": "2026-12-25T18:30:26+05:30",
       "method": "public channel",
       "subscribers": 5,
       "subscribersShown": true,
-      "listed": 97,
-      "shorts": 93,
+      "listed": 101,
+      "shorts": 97,
       "fullVideos": 4,
-      "views": 8540
+      "views": 8689
     }
   }
 }
