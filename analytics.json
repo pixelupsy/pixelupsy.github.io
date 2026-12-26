@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-26T12:38:29+05:30",
-  "note": "YouTube’s public video list is fetched every 6 hours (public channel, 26 Dec, 12:38 pm). This run found 102 videos and 9,050 views on them. Instagram’s 30-day dashboard was checked at 13 Dec, 10:19 pm. Facebook’s view totals were read at 13 Dec, 10:19 pm. YouTube Studio’s 28-day views, 48-hour views (727), watch time, and audience were read at 13 Dec, 10:19 pm. Watch time and the Instagram and Facebook 30-day views are not on a public page, so a signed-in token would be required to refresh those on the schedule. None is stored in this public site. A view is not the same thing on each app, and the same film can be listed more than once. Earnings are not shown.",
+  "asOf": "2026-12-26T18:27:53+05:30",
+  "note": "YouTube’s public video list is fetched every 6 hours (public channel, 26 Dec, 6:27 pm). This run found 105 videos and 9,232 views on them. Instagram’s 30-day dashboard was checked at 13 Dec, 10:19 pm. Facebook’s view totals were read at 13 Dec, 10:19 pm. YouTube Studio’s 28-day views, 48-hour views (727), watch time, and audience were read at 13 Dec, 10:19 pm. Watch time and the Instagram and Facebook 30-day views are not on a public page, so a signed-in token would be required to refresh those on the schedule. None is stored in this public site. A view is not the same thing on each app, and the same film can be listed more than once. Earnings are not shown.",
   "instagramNote": "Instagram’s top reels by views, last 30 days, read 13 Dec, 10:19 pm from the signed-in dashboard. The dashboard did not show titles: 195, 147, 145, 126, 117.",
   "totals": [
     {
@@ -10,8 +10,8 @@
     },
     {
       "label": "Views",
-      "value": "10,785",
-      "detail": "YouTube 9,050 on 102 public videos + Instagram 974 (30 days, 13 Dec, 10:19 pm) + Facebook 761 (30 days, 13 Dec, 10:19 pm)"
+      "value": "10,967",
+      "detail": "YouTube 9,232 on 105 public videos + Instagram 974 (30 days, 13 Dec, 10:19 pm) + Facebook 761 (30 days, 13 Dec, 10:19 pm)"
     },
     {
       "label": "Interactions",
@@ -20,8 +20,8 @@
     },
     {
       "label": "Listings",
-      "value": "143",
-      "detail": "YouTube 102 + Instagram 16 posts + Facebook publishing activity 25"
+      "value": "146",
+      "detail": "YouTube 105 + Instagram 16 posts + Facebook publishing activity 25"
     },
     {
       "label": "Watch time",
@@ -188,15 +188,15 @@
         },
         {
           "label": "Views on published videos",
-          "value": "9,050"
+          "value": "9,232"
         },
         {
           "label": "Videos listed",
-          "value": "102"
+          "value": "105"
         },
         {
           "label": "Shorts",
-          "value": "98"
+          "value": "101"
         },
         {
           "label": "Full videos",
@@ -339,7 +339,7 @@
     {
       "title": "Mango Shake vs Ganna Juice 🥭😎 Thanda Thanda Mango Shake | Bhuvan Bam #shorts",
       "kind": "Short",
-      "views": 673
+      "views": 675
     },
     {
       "title": "Karna asked Krishna: Why was life so unfair to me? 🏹 #shorts",
@@ -349,7 +349,7 @@
     {
       "title": "Why didn't Krishna stop the Mahabharat dice game? 🎲 #shorts",
       "kind": "Short",
-      "views": 271
+      "views": 273
     },
     {
       "title": "Taurus weekly horoscope #shorts",
@@ -369,7 +369,7 @@
     {
       "title": "How Abhimanyu learned the Chakravyuha BEFORE he was born 🌀 #shorts",
       "kind": "Short",
-      "views": 224
+      "views": 241
     },
     {
       "title": "Why millions believe Lord Hanuman is still alive today 🚩🙏 #shorts",
@@ -414,7 +414,7 @@
     {
       "title": "\"Sheher mein hoon main tere\" 💌 drawn on paper #shorts",
       "kind": "Short",
-      "views": 178
+      "views": 179
     },
     {
       "title": "The Moon looks completely upside down in the Southern Hemisphere 🌙 #shorts",
@@ -454,12 +454,17 @@
     {
       "title": "Rangrez mere… rang de mohe apne hi rang mein 🎨🎵 #shorts",
       "kind": "Short",
-      "views": 105
+      "views": 106
     },
     {
       "title": "All bacteria stacked = 10 billion light-years #shorts",
       "kind": "Short",
       "views": 87
+    },
+    {
+      "title": "Scientists found a real planet made largely of DIAMOND 💎🪐 #shorts",
+      "kind": "Short",
+      "views": 86
     },
     {
       "title": "Daily Gita: True yoga is excellence in everything you do 🌸 #shorts",
@@ -472,6 +477,16 @@
       "views": 83
     },
     {
+      "title": "तुला राशिफल 2027: शनि आपके सातवें भाव में आ रहे हैं | Libra Horoscope 2027 #shorts",
+      "kind": "Short",
+      "views": 83
+    },
+    {
+      "title": "वृश्चिक राशिफल 2027: शनि आपके छठे भाव में आ रहे हैं | Scorpio Horoscope 2027 #shorts",
+      "kind": "Short",
+      "views": 83
+    },
+    {
       "title": "Orcas literally started wearing dead salmon as hats 🐋🎩 #shorts",
       "kind": "Short",
       "views": 82
@@ -480,11 +495,6 @@
       "title": "वृषभ राशिफल 2027: शनि की साढ़ेसाती शुरू हो रही है | Taurus Horoscope 2027 #shorts",
       "kind": "Short",
       "views": 81
-    },
-    {
-      "title": "वृश्चिक राशिफल 2027: शनि आपके छठे भाव में आ रहे हैं | Scorpio Horoscope 2027 #shorts",
-      "kind": "Short",
-      "views": 80
     },
     {
       "title": "Aquarius weekly horoscope #shorts",
@@ -505,11 +515,6 @@
       "title": "The 101st Kaurava brother who switched sides for Dharma ⚖️ #shorts",
       "kind": "Short",
       "views": 74
-    },
-    {
-      "title": "तुला राशिफल 2027: शनि आपके सातवें भाव में आ रहे हैं | Libra Horoscope 2027 #shorts",
-      "kind": "Short",
-      "views": 73
     },
     {
       "title": "Playing board games can actually lower dementia risk 🎲 #shorts",
@@ -535,6 +540,11 @@
       "title": "कर्क राशिफल 2027: शनि आपके दसवें भाव में आ रहे हैं | Cancer Horoscope 2027 #shorts",
       "kind": "Short",
       "views": 64
+    },
+    {
+      "title": "Bumblebees can fly higher than Mount Everest's base camp 🐝🏔️ #shorts",
+      "kind": "Short",
+      "views": 60
     },
     {
       "title": "सिंह राशिफल 2027: शनि की ढैया ख़त्म हो रही है | Leo Horoscope 2027 #shorts",
@@ -797,6 +807,11 @@
       "views": 0
     },
     {
+      "title": "The creepiest love story in the deep ocean: Anglerfish 🐟😳 #shorts",
+      "kind": "Short",
+      "views": 0
+    },
+    {
       "title": "The day Lord Hanuman forgot his own superpowers 🌊🚩 #shorts",
       "kind": "Short",
       "views": 0
@@ -990,14 +1005,14 @@
       "subscribers": 1
     },
     "youtube": {
-      "updatedAt": "2026-12-26T12:38:29+05:30",
+      "updatedAt": "2026-12-26T18:27:53+05:30",
       "method": "public channel",
       "subscribers": 5,
       "subscribersShown": true,
-      "listed": 102,
-      "shorts": 98,
+      "listed": 105,
+      "shorts": 101,
       "fullVideos": 4,
-      "views": 9050
+      "views": 9232
     }
   }
 }
