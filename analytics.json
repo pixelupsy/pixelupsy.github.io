@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-26T06:42:42+05:30",
-  "note": "YouTube’s public video list is fetched every 6 hours (public channel, 26 Dec, 6:42 am). This run found 102 videos and 9,042 views on them. Instagram’s 30-day dashboard was checked at 13 Dec, 10:19 pm. Facebook’s view totals were read at 13 Dec, 10:19 pm. YouTube Studio’s 28-day views, 48-hour views (727), watch time, and audience were read at 13 Dec, 10:19 pm. Watch time and the Instagram and Facebook 30-day views are not on a public page, so a signed-in token would be required to refresh those on the schedule. None is stored in this public site. A view is not the same thing on each app, and the same film can be listed more than once. Earnings are not shown.",
+  "asOf": "2026-12-26T12:38:29+05:30",
+  "note": "YouTube’s public video list is fetched every 6 hours (public channel, 26 Dec, 12:38 pm). This run found 102 videos and 9,050 views on them. Instagram’s 30-day dashboard was checked at 13 Dec, 10:19 pm. Facebook’s view totals were read at 13 Dec, 10:19 pm. YouTube Studio’s 28-day views, 48-hour views (727), watch time, and audience were read at 13 Dec, 10:19 pm. Watch time and the Instagram and Facebook 30-day views are not on a public page, so a signed-in token would be required to refresh those on the schedule. None is stored in this public site. A view is not the same thing on each app, and the same film can be listed more than once. Earnings are not shown.",
   "instagramNote": "Instagram’s top reels by views, last 30 days, read 13 Dec, 10:19 pm from the signed-in dashboard. The dashboard did not show titles: 195, 147, 145, 126, 117.",
   "totals": [
     {
@@ -10,8 +10,8 @@
     },
     {
       "label": "Views",
-      "value": "10,777",
-      "detail": "YouTube 9,042 on 102 public videos + Instagram 974 (30 days, 13 Dec, 10:19 pm) + Facebook 761 (30 days, 13 Dec, 10:19 pm)"
+      "value": "10,785",
+      "detail": "YouTube 9,050 on 102 public videos + Instagram 974 (30 days, 13 Dec, 10:19 pm) + Facebook 761 (30 days, 13 Dec, 10:19 pm)"
     },
     {
       "label": "Interactions",
@@ -188,7 +188,7 @@
         },
         {
           "label": "Views on published videos",
-          "value": "9,042"
+          "value": "9,050"
         },
         {
           "label": "Videos listed",
@@ -369,7 +369,7 @@
     {
       "title": "How Abhimanyu learned the Chakravyuha BEFORE he was born 🌀 #shorts",
       "kind": "Short",
-      "views": 220
+      "views": 224
     },
     {
       "title": "Why millions believe Lord Hanuman is still alive today 🚩🙏 #shorts",
@@ -417,12 +417,12 @@
       "views": 178
     },
     {
-      "title": "She said \"just friends\"… he found happiness in her no 🤍 #shorts",
+      "title": "The Moon looks completely upside down in the Southern Hemisphere 🌙 #shorts",
       "kind": "Short",
-      "views": 176
+      "views": 177
     },
     {
-      "title": "The Moon looks completely upside down in the Southern Hemisphere 🌙 #shorts",
+      "title": "She said \"just friends\"… he found happiness in her no 🤍 #shorts",
       "kind": "Short",
       "views": 176
     },
@@ -454,7 +454,7 @@
     {
       "title": "Rangrez mere… rang de mohe apne hi rang mein 🎨🎵 #shorts",
       "kind": "Short",
-      "views": 104
+      "views": 105
     },
     {
       "title": "All bacteria stacked = 10 billion light-years #shorts",
@@ -509,7 +509,7 @@
     {
       "title": "तुला राशिफल 2027: शनि आपके सातवें भाव में आ रहे हैं | Libra Horoscope 2027 #shorts",
       "kind": "Short",
-      "views": 71
+      "views": 73
     },
     {
       "title": "Playing board games can actually lower dementia risk 🎲 #shorts",
@@ -990,14 +990,14 @@
       "subscribers": 1
     },
     "youtube": {
-      "updatedAt": "2026-12-26T06:42:42+05:30",
+      "updatedAt": "2026-12-26T12:38:29+05:30",
       "method": "public channel",
       "subscribers": 5,
       "subscribersShown": true,
       "listed": 102,
       "shorts": 98,
       "fullVideos": 4,
-      "views": 9042
+      "views": 9050
     }
   }
 }
