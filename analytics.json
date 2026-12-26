@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-26T00:26:51+05:30",
-  "note": "YouTube’s public video list is fetched every 6 hours (public channel, 26 Dec, 12:26 am). This run found 103 videos and 8,939 views on them. Instagram’s 30-day dashboard was checked at 13 Dec, 10:19 pm. Facebook’s view totals were read at 13 Dec, 10:19 pm. YouTube Studio’s 28-day views, 48-hour views (727), watch time, and audience were read at 13 Dec, 10:19 pm. Watch time and the Instagram and Facebook 30-day views are not on a public page, so a signed-in token would be required to refresh those on the schedule. None is stored in this public site. A view is not the same thing on each app, and the same film can be listed more than once. Earnings are not shown.",
+  "asOf": "2026-12-26T06:42:42+05:30",
+  "note": "YouTube’s public video list is fetched every 6 hours (public channel, 26 Dec, 6:42 am). This run found 102 videos and 9,042 views on them. Instagram’s 30-day dashboard was checked at 13 Dec, 10:19 pm. Facebook’s view totals were read at 13 Dec, 10:19 pm. YouTube Studio’s 28-day views, 48-hour views (727), watch time, and audience were read at 13 Dec, 10:19 pm. Watch time and the Instagram and Facebook 30-day views are not on a public page, so a signed-in token would be required to refresh those on the schedule. None is stored in this public site. A view is not the same thing on each app, and the same film can be listed more than once. Earnings are not shown.",
   "instagramNote": "Instagram’s top reels by views, last 30 days, read 13 Dec, 10:19 pm from the signed-in dashboard. The dashboard did not show titles: 195, 147, 145, 126, 117.",
   "totals": [
     {
@@ -10,8 +10,8 @@
     },
     {
       "label": "Views",
-      "value": "10,674",
-      "detail": "YouTube 8,939 on 103 public videos + Instagram 974 (30 days, 13 Dec, 10:19 pm) + Facebook 761 (30 days, 13 Dec, 10:19 pm)"
+      "value": "10,777",
+      "detail": "YouTube 9,042 on 102 public videos + Instagram 974 (30 days, 13 Dec, 10:19 pm) + Facebook 761 (30 days, 13 Dec, 10:19 pm)"
     },
     {
       "label": "Interactions",
@@ -20,8 +20,8 @@
     },
     {
       "label": "Listings",
-      "value": "144",
-      "detail": "YouTube 103 + Instagram 16 posts + Facebook publishing activity 25"
+      "value": "143",
+      "detail": "YouTube 102 + Instagram 16 posts + Facebook publishing activity 25"
     },
     {
       "label": "Watch time",
@@ -188,15 +188,15 @@
         },
         {
           "label": "Views on published videos",
-          "value": "8,939"
+          "value": "9,042"
         },
         {
           "label": "Videos listed",
-          "value": "103"
+          "value": "102"
         },
         {
           "label": "Shorts",
-          "value": "99"
+          "value": "98"
         },
         {
           "label": "Full videos",
@@ -367,6 +367,11 @@
       "views": 250
     },
     {
+      "title": "How Abhimanyu learned the Chakravyuha BEFORE he was born 🌀 #shorts",
+      "kind": "Short",
+      "views": 220
+    },
+    {
       "title": "Why millions believe Lord Hanuman is still alive today 🚩🙏 #shorts",
       "kind": "Short",
       "views": 211
@@ -379,7 +384,7 @@
     {
       "title": "Who actually wrote the Shiv Tandav Stotram? 🔱 #shorts",
       "kind": "Short",
-      "views": 194
+      "views": 195
     },
     {
       "title": "Did you know Lord Hanuman had a son? Makardhwaj 🚩 #shorts",
@@ -389,7 +394,7 @@
     {
       "title": "मेष राशिफल 2027: शनि देव आपकी ही राशि में आ रहे हैं | Aries Horoscope 2027 #shorts",
       "kind": "Short",
-      "views": 187
+      "views": 186
     },
     {
       "title": "Daily Gita: You are your own best friend—lift yourself up 🌅 #shorts",
@@ -427,11 +432,6 @@
       "views": 171
     },
     {
-      "title": "How Abhimanyu learned the Chakravyuha BEFORE he was born 🌀 #shorts",
-      "kind": "Short",
-      "views": 166
-    },
-    {
       "title": "Can a giant python actually swallow a human whole? 🐍 #shorts",
       "kind": "Short",
       "views": 153
@@ -467,19 +467,24 @@
       "views": 83
     },
     {
+      "title": "Oldest cat Creme Puff 38 yrs #shorts",
+      "kind": "Short",
+      "views": 83
+    },
+    {
       "title": "Orcas literally started wearing dead salmon as hats 🐋🎩 #shorts",
       "kind": "Short",
       "views": 82
     },
     {
-      "title": "Oldest cat Creme Puff 38 yrs #shorts",
+      "title": "वृषभ राशिफल 2027: शनि की साढ़ेसाती शुरू हो रही है | Taurus Horoscope 2027 #shorts",
       "kind": "Short",
       "views": 81
     },
     {
-      "title": "वृषभ राशिफल 2027: शनि की साढ़ेसाती शुरू हो रही है | Taurus Horoscope 2027 #shorts",
+      "title": "वृश्चिक राशिफल 2027: शनि आपके छठे भाव में आ रहे हैं | Scorpio Horoscope 2027 #shorts",
       "kind": "Short",
-      "views": 81
+      "views": 80
     },
     {
       "title": "Aquarius weekly horoscope #shorts",
@@ -500,6 +505,11 @@
       "title": "The 101st Kaurava brother who switched sides for Dharma ⚖️ #shorts",
       "kind": "Short",
       "views": 74
+    },
+    {
+      "title": "तुला राशिफल 2027: शनि आपके सातवें भाव में आ रहे हैं | Libra Horoscope 2027 #shorts",
+      "kind": "Short",
+      "views": 71
     },
     {
       "title": "Playing board games can actually lower dementia risk 🎲 #shorts",
@@ -527,12 +537,12 @@
       "views": 64
     },
     {
-      "title": "Oldest dog Bluey 29.5 yrs #shorts",
+      "title": "सिंह राशिफल 2027: शनि की ढैया ख़त्म हो रही है | Leo Horoscope 2027 #shorts",
       "kind": "Short",
-      "views": 58
+      "views": 59
     },
     {
-      "title": "सिंह राशिफल 2027: शनि की ढैया ख़त्म हो रही है | Leo Horoscope 2027 #shorts",
+      "title": "Oldest dog Bluey 29.5 yrs #shorts",
       "kind": "Short",
       "views": 58
     },
@@ -557,11 +567,6 @@
       "views": 55
     },
     {
-      "title": "तुला राशिफल 2027: शनि आपके सातवें भाव में आ रहे हैं | Libra Horoscope 2027 #shorts",
-      "kind": "Short",
-      "views": 55
-    },
-    {
       "title": "A single horse actually has up to 24 horsepower 🐎 #shorts",
       "kind": "Short",
       "views": 54
@@ -578,11 +583,6 @@
     },
     {
       "title": "Cut this worm in half and it regrows TWO whole worms 🤯 #shorts",
-      "kind": "Short",
-      "views": 52
-    },
-    {
-      "title": "वृश्चिक राशिफल 2027: शनि आपके छठे भाव में आ रहे हैं | Scorpio Horoscope 2027 #shorts",
       "kind": "Short",
       "views": 52
     },
@@ -609,7 +609,7 @@
     {
       "title": "कन्या राशिफल 2027: शनि की ढैया शुरू हो रही है | Virgo Horoscope 2027 #shorts",
       "kind": "Short",
-      "views": 34
+      "views": 36
     },
     {
       "title": "Sagittarius weekly horoscope #shorts",
@@ -822,11 +822,6 @@
       "views": 0
     },
     {
-      "title": "Why 3 out of 4 orange tabby cats are male 🐈🧡 #shorts",
-      "kind": "Short",
-      "views": 0
-    },
-    {
       "title": "Why teams wearing red actually win more matches 🔴 #shorts",
       "kind": "Short",
       "views": 0
@@ -995,14 +990,14 @@
       "subscribers": 1
     },
     "youtube": {
-      "updatedAt": "2026-12-26T00:26:51+05:30",
+      "updatedAt": "2026-12-26T06:42:42+05:30",
       "method": "public channel",
       "subscribers": 5,
       "subscribersShown": true,
-      "listed": 103,
-      "shorts": 99,
+      "listed": 102,
+      "shorts": 98,
       "fullVideos": 4,
-      "views": 8939
+      "views": 9042
     }
   }
 }
