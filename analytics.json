@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-28T00:24:04+05:30",
-  "note": "YouTube’s public video list is fetched every 6 hours (public channel, 28 Dec, 12:24 am). This run found 113 videos and 9,622 views on them. Instagram’s 30-day dashboard was checked at 13 Dec, 10:19 pm. Facebook’s view totals were read at 13 Dec, 10:19 pm. YouTube Studio’s 28-day views, 48-hour views (727), watch time, and audience were read at 13 Dec, 10:19 pm. Watch time and the Instagram and Facebook 30-day views are not on a public page, so a signed-in token would be required to refresh those on the schedule. None is stored in this public site. A view is not the same thing on each app, and the same film can be listed more than once. Earnings are not shown.",
+  "asOf": "2026-12-28T06:51:58+05:30",
+  "note": "YouTube’s public video list is fetched every 6 hours (public channel, 28 Dec, 6:51 am). This run found 114 videos and 9,657 views on them. Instagram’s 30-day dashboard was checked at 13 Dec, 10:19 pm. Facebook’s view totals were read at 13 Dec, 10:19 pm. YouTube Studio’s 28-day views, 48-hour views (727), watch time, and audience were read at 13 Dec, 10:19 pm. Watch time and the Instagram and Facebook 30-day views are not on a public page, so a signed-in token would be required to refresh those on the schedule. None is stored in this public site. A view is not the same thing on each app, and the same film can be listed more than once. Earnings are not shown.",
   "instagramNote": "Instagram’s top reels by views, last 30 days, read 13 Dec, 10:19 pm from the signed-in dashboard. The dashboard did not show titles: 195, 147, 145, 126, 117.",
   "totals": [
     {
@@ -10,8 +10,8 @@
     },
     {
       "label": "Views",
-      "value": "11,357",
-      "detail": "YouTube 9,622 on 113 public videos + Instagram 974 (30 days, 13 Dec, 10:19 pm) + Facebook 761 (30 days, 13 Dec, 10:19 pm)"
+      "value": "11,392",
+      "detail": "YouTube 9,657 on 114 public videos + Instagram 974 (30 days, 13 Dec, 10:19 pm) + Facebook 761 (30 days, 13 Dec, 10:19 pm)"
     },
     {
       "label": "Interactions",
@@ -20,8 +20,8 @@
     },
     {
       "label": "Listings",
-      "value": "154",
-      "detail": "YouTube 113 + Instagram 16 posts + Facebook publishing activity 25"
+      "value": "155",
+      "detail": "YouTube 114 + Instagram 16 posts + Facebook publishing activity 25"
     },
     {
       "label": "Watch time",
@@ -188,15 +188,15 @@
         },
         {
           "label": "Views on published videos",
-          "value": "9,622"
+          "value": "9,657"
         },
         {
           "label": "Videos listed",
-          "value": "113"
+          "value": "114"
         },
         {
           "label": "Shorts",
-          "value": "109"
+          "value": "110"
         },
         {
           "label": "Full videos",
@@ -339,7 +339,7 @@
     {
       "title": "Mango Shake vs Ganna Juice 🥭😎 Thanda Thanda Mango Shake | Bhuvan Bam #shorts",
       "kind": "Short",
-      "views": 681
+      "views": 685
     },
     {
       "title": "Karna asked Krishna: Why was life so unfair to me? 🏹 #shorts",
@@ -389,7 +389,7 @@
     {
       "title": "Who actually wrote the Shiv Tandav Stotram? 🔱 #shorts",
       "kind": "Short",
-      "views": 195
+      "views": 192
     },
     {
       "title": "Did you know Lord Hanuman had a son? Makardhwaj 🚩 #shorts",
@@ -482,12 +482,12 @@
       "views": 83
     },
     {
-      "title": "Orcas literally started wearing dead salmon as hats 🐋🎩 #shorts",
+      "title": "वृश्चिक राशिफल 2027: शनि आपके छठे भाव में आ रहे हैं | Scorpio Horoscope 2027 #shorts",
       "kind": "Short",
-      "views": 82
+      "views": 83
     },
     {
-      "title": "वृश्चिक राशिफल 2027: शनि आपके छठे भाव में आ रहे हैं | Scorpio Horoscope 2027 #shorts",
+      "title": "Orcas literally started wearing dead salmon as hats 🐋🎩 #shorts",
       "kind": "Short",
       "views": 82
     },
@@ -497,19 +497,19 @@
       "views": 81
     },
     {
-      "title": "Aquarius weekly horoscope #shorts",
+      "title": "Scientists found a real planet made largely of DIAMOND 💎🪐 #shorts",
       "kind": "Short",
-      "views": 79
+      "views": 80
     },
     {
-      "title": "Scientists found a real planet made largely of DIAMOND 💎🪐 #shorts",
+      "title": "Aquarius weekly horoscope #shorts",
       "kind": "Short",
       "views": 79
     },
     {
       "title": "मकर राशिफल 2027: शनि की ढैया शुरू हो रही है | Capricorn Horoscope 2027 #shorts",
       "kind": "Short",
-      "views": 78
+      "views": 79
     },
     {
       "title": "A room so quiet the sound is NEGATIVE decibels (-20.6 dB) 🔇 #shorts",
@@ -617,6 +617,11 @@
       "views": 43
     },
     {
+      "title": "कुंभ राशिफल 2027: साढ़ेसाती से राहत मिलने वाली है | Aquarius Horoscope 2027 #shorts",
+      "kind": "Short",
+      "views": 43
+    },
+    {
       "title": "Gemini weekly horoscope #shorts",
       "kind": "Short",
       "views": 42
@@ -637,7 +642,7 @@
       "views": 29
     },
     {
-      "title": "कुंभ राशिफल 2027: साढ़ेसाती से राहत मिलने वाली है | Aquarius Horoscope 2027 #shorts",
+      "title": "देवव्रत कैसे बने भीष्म? | महाभारत भाग 2: भीष्म प्रतिज्ञा #shorts",
       "kind": "Short",
       "views": 28
     },
@@ -649,17 +654,12 @@
     {
       "title": "People have literally died laughing 😂 #shorts",
       "kind": "Short",
-      "views": 25
+      "views": 26
     },
     {
       "title": "Tie cuts brain blood flow 7.5% #shorts",
       "kind": "Short",
       "views": 24
-    },
-    {
-      "title": "देवव्रत कैसे बने भीष्म? | महाभारत भाग 2: भीष्म प्रतिज्ञा #shorts",
-      "kind": "Short",
-      "views": 22
     },
     {
       "title": "Capricorn weekly horoscope #shorts",
@@ -678,6 +678,11 @@
     },
     {
       "title": "Cancer weekly horoscope #shorts",
+      "kind": "Short",
+      "views": 18
+    },
+    {
+      "title": "मीन राशिफल 2027: साढ़ेसाती का आख़िरी चरण शुरू होगा | Pisces Horoscope 2027 #shorts",
       "kind": "Short",
       "views": 18
     },
@@ -708,11 +713,6 @@
     },
     {
       "title": "You do NOT lose most body heat through your head ❄️ #shorts",
-      "kind": "Short",
-      "views": 12
-    },
-    {
-      "title": "मीन राशिफल 2027: साढ़ेसाती का आख़िरी चरण शुरू होगा | Pisces Horoscope 2027 #shorts",
       "kind": "Short",
       "views": 12
     },
@@ -752,6 +752,11 @@
       "views": 6
     },
     {
+      "title": "The Three Little Pigs 🐷🐺 Bedtime Story for Kids in English #shorts",
+      "kind": "Short",
+      "views": 6
+    },
+    {
       "title": "धनु राशिफल 2027: शनि की ढैया ख़त्म हो रही है | Sagittarius Horoscope 2027 #shorts",
       "kind": "Short",
       "views": 6
@@ -773,11 +778,6 @@
     },
     {
       "title": "She takes the long way… past his door 🙈 Bewajah #shorts",
-      "kind": "Short",
-      "views": 5
-    },
-    {
-      "title": "The Three Little Pigs 🐷🐺 Bedtime Story for Kids in English #shorts",
       "kind": "Short",
       "views": 5
     },
@@ -805,6 +805,11 @@
       "title": "जब हनुमान ने सूरज को फल समझा | बाल हनुमान भाग 1",
       "kind": "Short",
       "views": 3
+    },
+    {
+      "title": "An Emperor penguin dove 550 meters deep on ONE breath 🐧🌊 #shorts",
+      "kind": "Short",
+      "views": 2
     },
     {
       "title": "Chainsaws were NOT invented for trees 😳 #shorts",
@@ -1045,14 +1050,14 @@
       "subscribers": 1
     },
     "youtube": {
-      "updatedAt": "2026-12-28T00:24:04+05:30",
+      "updatedAt": "2026-12-28T06:51:58+05:30",
       "method": "public channel",
       "subscribers": 5,
       "subscribersShown": true,
-      "listed": 113,
-      "shorts": 109,
+      "listed": 114,
+      "shorts": 110,
       "fullVideos": 4,
-      "views": 9622
+      "views": 9657
     }
   }
 }
