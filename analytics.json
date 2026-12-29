@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-29T13:01:14+05:30",
-  "note": "YouTube’s public video list is fetched every 6 hours (public channel, 29 Dec, 1:01 pm). This run found 118 videos and 10,293 views on them. Instagram’s 30-day dashboard was checked at 13 Dec, 10:19 pm. Facebook’s view totals were read at 13 Dec, 10:19 pm. YouTube Studio’s 28-day views, 48-hour views (727), watch time, and audience were read at 13 Dec, 10:19 pm. Watch time and the Instagram and Facebook 30-day views are not on a public page, so a signed-in token would be required to refresh those on the schedule. None is stored in this public site. A view is not the same thing on each app, and the same film can be listed more than once. Earnings are not shown.",
+  "asOf": "2026-12-29T18:39:08+05:30",
+  "note": "YouTube’s public video list is fetched every 6 hours (public channel, 29 Dec, 6:39 pm). This run found 121 videos and 10,323 views on them. Instagram’s 30-day dashboard was checked at 13 Dec, 10:19 pm. Facebook’s view totals were read at 13 Dec, 10:19 pm. YouTube Studio’s 28-day views, 48-hour views (727), watch time, and audience were read at 13 Dec, 10:19 pm. Watch time and the Instagram and Facebook 30-day views are not on a public page, so a signed-in token would be required to refresh those on the schedule. None is stored in this public site. A view is not the same thing on each app, and the same film can be listed more than once. Earnings are not shown.",
   "instagramNote": "Instagram’s top reels by views, last 30 days, read 13 Dec, 10:19 pm from the signed-in dashboard. The dashboard did not show titles: 195, 147, 145, 126, 117.",
   "totals": [
     {
@@ -10,8 +10,8 @@
     },
     {
       "label": "Views",
-      "value": "12,028",
-      "detail": "YouTube 10,293 on 118 public videos + Instagram 974 (30 days, 13 Dec, 10:19 pm) + Facebook 761 (30 days, 13 Dec, 10:19 pm)"
+      "value": "12,058",
+      "detail": "YouTube 10,323 on 121 public videos + Instagram 974 (30 days, 13 Dec, 10:19 pm) + Facebook 761 (30 days, 13 Dec, 10:19 pm)"
     },
     {
       "label": "Interactions",
@@ -20,8 +20,8 @@
     },
     {
       "label": "Listings",
-      "value": "159",
-      "detail": "YouTube 118 + Instagram 16 posts + Facebook publishing activity 25"
+      "value": "162",
+      "detail": "YouTube 121 + Instagram 16 posts + Facebook publishing activity 25"
     },
     {
       "label": "Watch time",
@@ -188,15 +188,15 @@
         },
         {
           "label": "Views on published videos",
-          "value": "10,293"
+          "value": "10,323"
         },
         {
           "label": "Videos listed",
-          "value": "118"
+          "value": "121"
         },
         {
           "label": "Shorts",
-          "value": "114"
+          "value": "117"
         },
         {
           "label": "Full videos",
@@ -339,12 +339,12 @@
     {
       "title": "Mango Shake vs Ganna Juice 🥭😎 Thanda Thanda Mango Shake | Bhuvan Bam #shorts",
       "kind": "Short",
-      "views": 691
+      "views": 692
     },
     {
       "title": "Every single day on Earth is slowly getting LONGER ⏳🌍 #shorts",
       "kind": "Short",
-      "views": 566
+      "views": 590
     },
     {
       "title": "Karna asked Krishna: Why was life so unfair to me? 🏹 #shorts",
@@ -417,14 +417,14 @@
       "views": 183
     },
     {
+      "title": "Identical twins share 100% DNA… but NOT the same fingerprints 🧬 #shorts",
+      "kind": "Short",
+      "views": 183
+    },
+    {
       "title": "Polar bears aren't actually white—their skin is pitch black 🐻‍❄️ #shorts",
       "kind": "Short",
       "views": 182
-    },
-    {
-      "title": "Identical twins share 100% DNA… but NOT the same fingerprints 🧬 #shorts",
-      "kind": "Short",
-      "views": 181
     },
     {
       "title": "The Moon looks completely upside down in the Southern Hemisphere 🌙 #shorts",
@@ -444,7 +444,7 @@
     {
       "title": "Can a giant python actually swallow a human whole? 🐍 #shorts",
       "kind": "Short",
-      "views": 156
+      "views": 157
     },
     {
       "title": "Phone at 100%. Me: still not leaving bed 🔋😴 #shorts",
@@ -747,12 +747,17 @@
       "views": 8
     },
     {
+      "title": "The Goose That Laid Golden Eggs 🪿✨ | Kids Story #shorts",
+      "kind": "Short",
+      "views": 8
+    },
+    {
       "title": "Earth's magnetic poles are overdue for a flip 🌍 #shorts",
       "kind": "Short",
       "views": 7
     },
     {
-      "title": "The Goose That Laid Golden Eggs 🪿✨ | Kids Story #shorts",
+      "title": "The Three Little Pigs 🐷🐺 Bedtime Story for Kids in English #shorts",
       "kind": "Short",
       "views": 7
     },
@@ -768,11 +773,6 @@
     },
     {
       "title": "Iravan: the Mahabharat warrior few remember #shorts",
-      "kind": "Short",
-      "views": 6
-    },
-    {
-      "title": "The Three Little Pigs 🐷🐺 Bedtime Story for Kids in English #shorts",
       "kind": "Short",
       "views": 6
     },
@@ -872,6 +872,11 @@
       "views": 0
     },
     {
+      "title": "The bizarre \"rainbow\" spotted in the clouds of Venus 🌈🪐 #shorts",
+      "kind": "Short",
+      "views": 0
+    },
+    {
       "title": "The day even Lord Ram's arrows couldn't touch Hanuman 🏹🚩 #shorts",
       "kind": "Short",
       "views": 0
@@ -897,12 +902,22 @@
       "views": 0
     },
     {
+      "title": "When Gandhari cursed Lord Krishna… and He smiled and said \"Tathastu\" 🙏 #shorts",
+      "kind": "Short",
+      "views": 0
+    },
+    {
       "title": "Why it's almost impossible to eat \"too much\" sugar from whole fruit 🍎 #shorts",
       "kind": "Short",
       "views": 0
     },
     {
       "title": "Why teams wearing red actually win more matches 🔴 #shorts",
+      "kind": "Short",
+      "views": 0
+    },
+    {
+      "title": "Why you HATE the sound of your own voice on recordings 🎙️😬 #shorts",
       "kind": "Short",
       "views": 0
     },
@@ -1070,14 +1085,14 @@
       "subscribers": 1
     },
     "youtube": {
-      "updatedAt": "2026-12-29T13:01:14+05:30",
+      "updatedAt": "2026-12-29T18:39:08+05:30",
       "method": "public channel",
       "subscribers": 5,
       "subscribersShown": true,
-      "listed": 118,
-      "shorts": 114,
+      "listed": 121,
+      "shorts": 117,
       "fullVideos": 4,
-      "views": 10293
+      "views": 10323
     }
   }
 }
