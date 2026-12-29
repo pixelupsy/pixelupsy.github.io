@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-29T00:30:18+05:30",
-  "note": "YouTube’s public video list is fetched every 6 hours (public channel, 29 Dec, 12:30 am). This run found 118 videos and 9,950 views on them. Instagram’s 30-day dashboard was checked at 13 Dec, 10:19 pm. Facebook’s view totals were read at 13 Dec, 10:19 pm. YouTube Studio’s 28-day views, 48-hour views (727), watch time, and audience were read at 13 Dec, 10:19 pm. Watch time and the Instagram and Facebook 30-day views are not on a public page, so a signed-in token would be required to refresh those on the schedule. None is stored in this public site. A view is not the same thing on each app, and the same film can be listed more than once. Earnings are not shown.",
+  "asOf": "2026-12-29T07:29:06+05:30",
+  "note": "YouTube’s public video list is fetched every 6 hours (public channel, 29 Dec, 7:29 am). This run found 118 videos and 10,248 views on them. Instagram’s 30-day dashboard was checked at 13 Dec, 10:19 pm. Facebook’s view totals were read at 13 Dec, 10:19 pm. YouTube Studio’s 28-day views, 48-hour views (727), watch time, and audience were read at 13 Dec, 10:19 pm. Watch time and the Instagram and Facebook 30-day views are not on a public page, so a signed-in token would be required to refresh those on the schedule. None is stored in this public site. A view is not the same thing on each app, and the same film can be listed more than once. Earnings are not shown.",
   "instagramNote": "Instagram’s top reels by views, last 30 days, read 13 Dec, 10:19 pm from the signed-in dashboard. The dashboard did not show titles: 195, 147, 145, 126, 117.",
   "totals": [
     {
@@ -10,8 +10,8 @@
     },
     {
       "label": "Views",
-      "value": "11,685",
-      "detail": "YouTube 9,950 on 118 public videos + Instagram 974 (30 days, 13 Dec, 10:19 pm) + Facebook 761 (30 days, 13 Dec, 10:19 pm)"
+      "value": "11,983",
+      "detail": "YouTube 10,248 on 118 public videos + Instagram 974 (30 days, 13 Dec, 10:19 pm) + Facebook 761 (30 days, 13 Dec, 10:19 pm)"
     },
     {
       "label": "Interactions",
@@ -188,7 +188,7 @@
         },
         {
           "label": "Views on published videos",
-          "value": "9,950"
+          "value": "10,248"
         },
         {
           "label": "Videos listed",
@@ -342,6 +342,11 @@
       "views": 691
     },
     {
+      "title": "Every single day on Earth is slowly getting LONGER ⏳🌍 #shorts",
+      "kind": "Short",
+      "views": 526
+    },
+    {
       "title": "Karna asked Krishna: Why was life so unfair to me? 🏹 #shorts",
       "kind": "Short",
       "views": 303
@@ -359,7 +364,7 @@
     {
       "title": "How Abhimanyu learned the Chakravyuha BEFORE he was born 🌀 #shorts",
       "kind": "Short",
-      "views": 266
+      "views": 267
     },
     {
       "title": "Leo weekly horoscope #shorts",
@@ -370,11 +375,6 @@
       "title": "The longest epic ever written in human history 📚 #shorts",
       "kind": "Short",
       "views": 250
-    },
-    {
-      "title": "Every single day on Earth is slowly getting LONGER ⏳🌍 #shorts",
-      "kind": "Short",
-      "views": 240
     },
     {
       "title": "Why millions believe Lord Hanuman is still alive today 🚩🙏 #shorts",
@@ -424,7 +424,7 @@
     {
       "title": "Identical twins share 100% DNA… but NOT the same fingerprints 🧬 #shorts",
       "kind": "Short",
-      "views": 180
+      "views": 181
     },
     {
       "title": "The Moon looks completely upside down in the Southern Hemisphere 🌙 #shorts",
@@ -439,7 +439,7 @@
     {
       "title": "Hippos CAN'T swim—they literally gallop underwater 🦛 #shorts",
       "kind": "Short",
-      "views": 171
+      "views": 173
     },
     {
       "title": "Can a giant python actually swallow a human whole? 🐍 #shorts",
@@ -469,7 +469,7 @@
     {
       "title": "तुला राशिफल 2027: शनि आपके सातवें भाव में आ रहे हैं | Libra Horoscope 2027 #shorts",
       "kind": "Short",
-      "views": 98
+      "views": 99
     },
     {
       "title": "All bacteria stacked = 10 billion light-years #shorts",
@@ -487,12 +487,12 @@
       "views": 83
     },
     {
-      "title": "वृश्चिक राशिफल 2027: शनि आपके छठे भाव में आ रहे हैं | Scorpio Horoscope 2027 #shorts",
+      "title": "Orcas literally started wearing dead salmon as hats 🐋🎩 #shorts",
       "kind": "Short",
-      "views": 83
+      "views": 82
     },
     {
-      "title": "Orcas literally started wearing dead salmon as hats 🐋🎩 #shorts",
+      "title": "वृश्चिक राशिफल 2027: शनि आपके छठे भाव में आ रहे हैं | Scorpio Horoscope 2027 #shorts",
       "kind": "Short",
       "views": 82
     },
@@ -572,6 +572,11 @@
       "views": 57
     },
     {
+      "title": "A single LEGO brick is stronger than concrete under pressure 🧱🤯 #shorts",
+      "kind": "Short",
+      "views": 56
+    },
+    {
       "title": "Body's raw ingredients cost £116k #shorts",
       "kind": "Short",
       "views": 56
@@ -602,22 +607,17 @@
       "views": 53
     },
     {
-      "title": "A single LEGO brick is stronger than concrete under pressure 🧱🤯 #shorts",
-      "kind": "Short",
-      "views": 52
-    },
-    {
       "title": "Cut this worm in half and it regrows TWO whole worms 🤯 #shorts",
       "kind": "Short",
       "views": 52
     },
     {
-      "title": "You travel 2.5 MILLION km every single day without moving 🚀🌍 #shorts",
+      "title": "कुंभ राशिफल 2027: साढ़ेसाती से राहत मिलने वाली है | Aquarius Horoscope 2027 #shorts",
       "kind": "Short",
-      "views": 49
+      "views": 51
     },
     {
-      "title": "कुंभ राशिफल 2027: साढ़ेसाती से राहत मिलने वाली है | Aquarius Horoscope 2027 #shorts",
+      "title": "You travel 2.5 MILLION km every single day without moving 🚀🌍 #shorts",
       "kind": "Short",
       "views": 49
     },
@@ -837,6 +837,11 @@
       "views": 2
     },
     {
+      "title": "Platypuses don't have nipples—they literally SWEAT milk 🤯 #shorts",
+      "kind": "Short",
+      "views": 2
+    },
+    {
       "title": "Why 3 out of 4 orange tabby cats are male 🐈🧡 #shorts",
       "kind": "Short",
       "views": 2
@@ -850,11 +855,6 @@
       "title": "Why MMA fighters who smile at weigh-ins lose MORE fights 🥊 #shorts",
       "kind": "Short",
       "views": 2
-    },
-    {
-      "title": "Animals that can literally live off sunlight like plants ☀️🌿 #shorts",
-      "kind": "Short",
-      "views": 0
     },
     {
       "title": "Does a yo-yo actually work in zero gravity? 🪀🚀 #shorts",
@@ -1070,14 +1070,14 @@
       "subscribers": 1
     },
     "youtube": {
-      "updatedAt": "2026-12-29T00:30:18+05:30",
+      "updatedAt": "2026-12-29T07:29:06+05:30",
       "method": "public channel",
       "subscribers": 5,
       "subscribersShown": true,
       "listed": 118,
       "shorts": 114,
       "fullVideos": 4,
-      "views": 9950
+      "views": 10248
     }
   }
 }
