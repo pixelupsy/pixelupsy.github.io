@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-29T07:29:06+05:30",
-  "note": "YouTube’s public video list is fetched every 6 hours (public channel, 29 Dec, 7:29 am). This run found 118 videos and 10,248 views on them. Instagram’s 30-day dashboard was checked at 13 Dec, 10:19 pm. Facebook’s view totals were read at 13 Dec, 10:19 pm. YouTube Studio’s 28-day views, 48-hour views (727), watch time, and audience were read at 13 Dec, 10:19 pm. Watch time and the Instagram and Facebook 30-day views are not on a public page, so a signed-in token would be required to refresh those on the schedule. None is stored in this public site. A view is not the same thing on each app, and the same film can be listed more than once. Earnings are not shown.",
+  "asOf": "2026-12-29T13:01:14+05:30",
+  "note": "YouTube’s public video list is fetched every 6 hours (public channel, 29 Dec, 1:01 pm). This run found 118 videos and 10,293 views on them. Instagram’s 30-day dashboard was checked at 13 Dec, 10:19 pm. Facebook’s view totals were read at 13 Dec, 10:19 pm. YouTube Studio’s 28-day views, 48-hour views (727), watch time, and audience were read at 13 Dec, 10:19 pm. Watch time and the Instagram and Facebook 30-day views are not on a public page, so a signed-in token would be required to refresh those on the schedule. None is stored in this public site. A view is not the same thing on each app, and the same film can be listed more than once. Earnings are not shown.",
   "instagramNote": "Instagram’s top reels by views, last 30 days, read 13 Dec, 10:19 pm from the signed-in dashboard. The dashboard did not show titles: 195, 147, 145, 126, 117.",
   "totals": [
     {
@@ -10,8 +10,8 @@
     },
     {
       "label": "Views",
-      "value": "11,983",
-      "detail": "YouTube 10,248 on 118 public videos + Instagram 974 (30 days, 13 Dec, 10:19 pm) + Facebook 761 (30 days, 13 Dec, 10:19 pm)"
+      "value": "12,028",
+      "detail": "YouTube 10,293 on 118 public videos + Instagram 974 (30 days, 13 Dec, 10:19 pm) + Facebook 761 (30 days, 13 Dec, 10:19 pm)"
     },
     {
       "label": "Interactions",
@@ -188,7 +188,7 @@
         },
         {
           "label": "Views on published videos",
-          "value": "10,248"
+          "value": "10,293"
         },
         {
           "label": "Videos listed",
@@ -344,7 +344,7 @@
     {
       "title": "Every single day on Earth is slowly getting LONGER ⏳🌍 #shorts",
       "kind": "Short",
-      "views": 526
+      "views": 566
     },
     {
       "title": "Karna asked Krishna: Why was life so unfair to me? 🏹 #shorts",
@@ -354,7 +354,7 @@
     {
       "title": "Why didn't Krishna stop the Mahabharat dice game? 🎲 #shorts",
       "kind": "Short",
-      "views": 274
+      "views": 275
     },
     {
       "title": "Taurus weekly horoscope #shorts",
@@ -407,12 +407,12 @@
       "views": 184
     },
     {
-      "title": "\"Sheher mein hoon main tere\" 💌 drawn on paper #shorts",
+      "title": "How much of Kali Yuga is actually left? ⏳ #shorts",
       "kind": "Short",
-      "views": 183
+      "views": 184
     },
     {
-      "title": "How much of Kali Yuga is actually left? ⏳ #shorts",
+      "title": "\"Sheher mein hoon main tere\" 💌 drawn on paper #shorts",
       "kind": "Short",
       "views": 183
     },
@@ -519,7 +519,7 @@
     {
       "title": "A room so quiet the sound is NEGATIVE decibels (-20.6 dB) 🔇 #shorts",
       "kind": "Short",
-      "views": 75
+      "views": 76
     },
     {
       "title": "He melted the moon into earrings… \"yun hi\" 🌙 #shorts",
@@ -529,7 +529,7 @@
     {
       "title": "The 101st Kaurava brother who switched sides for Dharma ⚖️ #shorts",
       "kind": "Short",
-      "views": 74
+      "views": 75
     },
     {
       "title": "Playing board games can actually lower dementia risk 🎲 #shorts",
@@ -822,6 +822,11 @@
       "views": 3
     },
     {
+      "title": "Platypuses don't have nipples—they literally SWEAT milk 🤯 #shorts",
+      "kind": "Short",
+      "views": 3
+    },
+    {
       "title": "जब हनुमान ने सूरज को फल समझा | बाल हनुमान भाग 1",
       "kind": "Short",
       "views": 3
@@ -833,11 +838,6 @@
     },
     {
       "title": "Mauna Kea/Loa taller than Everest (10.2 km) #shorts",
-      "kind": "Short",
-      "views": 2
-    },
-    {
-      "title": "Platypuses don't have nipples—they literally SWEAT milk 🤯 #shorts",
       "kind": "Short",
       "views": 2
     },
@@ -1070,14 +1070,14 @@
       "subscribers": 1
     },
     "youtube": {
-      "updatedAt": "2026-12-29T07:29:06+05:30",
+      "updatedAt": "2026-12-29T13:01:14+05:30",
       "method": "public channel",
       "subscribers": 5,
       "subscribersShown": true,
       "listed": 118,
       "shorts": 114,
       "fullVideos": 4,
-      "views": 10248
+      "views": 10293
     }
   }
 }
