@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-29T18:39:08+05:30",
-  "note": "YouTube’s public video list is fetched every 6 hours (public channel, 29 Dec, 6:39 pm). This run found 121 videos and 10,323 views on them. Instagram’s 30-day dashboard was checked at 13 Dec, 10:19 pm. Facebook’s view totals were read at 13 Dec, 10:19 pm. YouTube Studio’s 28-day views, 48-hour views (727), watch time, and audience were read at 13 Dec, 10:19 pm. Watch time and the Instagram and Facebook 30-day views are not on a public page, so a signed-in token would be required to refresh those on the schedule. None is stored in this public site. A view is not the same thing on each app, and the same film can be listed more than once. Earnings are not shown.",
+  "asOf": "2026-12-30T00:34:19+05:30",
+  "note": "YouTube’s public video list is fetched every 6 hours (public channel, 30 Dec, 12:34 am). This run found 124 videos and 10,464 views on them. Instagram’s 30-day dashboard was checked at 13 Dec, 10:19 pm. Facebook’s view totals were read at 13 Dec, 10:19 pm. YouTube Studio’s 28-day views, 48-hour views (727), watch time, and audience were read at 13 Dec, 10:19 pm. Watch time and the Instagram and Facebook 30-day views are not on a public page, so a signed-in token would be required to refresh those on the schedule. None is stored in this public site. A view is not the same thing on each app, and the same film can be listed more than once. Earnings are not shown.",
   "instagramNote": "Instagram’s top reels by views, last 30 days, read 13 Dec, 10:19 pm from the signed-in dashboard. The dashboard did not show titles: 195, 147, 145, 126, 117.",
   "totals": [
     {
@@ -10,8 +10,8 @@
     },
     {
       "label": "Views",
-      "value": "12,058",
-      "detail": "YouTube 10,323 on 121 public videos + Instagram 974 (30 days, 13 Dec, 10:19 pm) + Facebook 761 (30 days, 13 Dec, 10:19 pm)"
+      "value": "12,199",
+      "detail": "YouTube 10,464 on 124 public videos + Instagram 974 (30 days, 13 Dec, 10:19 pm) + Facebook 761 (30 days, 13 Dec, 10:19 pm)"
     },
     {
       "label": "Interactions",
@@ -20,8 +20,8 @@
     },
     {
       "label": "Listings",
-      "value": "162",
-      "detail": "YouTube 121 + Instagram 16 posts + Facebook publishing activity 25"
+      "value": "165",
+      "detail": "YouTube 124 + Instagram 16 posts + Facebook publishing activity 25"
     },
     {
       "label": "Watch time",
@@ -188,15 +188,15 @@
         },
         {
           "label": "Views on published videos",
-          "value": "10,323"
+          "value": "10,464"
         },
         {
           "label": "Videos listed",
-          "value": "121"
+          "value": "124"
         },
         {
           "label": "Shorts",
-          "value": "117"
+          "value": "120"
         },
         {
           "label": "Full videos",
@@ -339,12 +339,12 @@
     {
       "title": "Mango Shake vs Ganna Juice 🥭😎 Thanda Thanda Mango Shake | Bhuvan Bam #shorts",
       "kind": "Short",
-      "views": 692
+      "views": 693
     },
     {
       "title": "Every single day on Earth is slowly getting LONGER ⏳🌍 #shorts",
       "kind": "Short",
-      "views": 590
+      "views": 626
     },
     {
       "title": "Karna asked Krishna: Why was life so unfair to me? 🏹 #shorts",
@@ -552,6 +552,11 @@
       "views": 64
     },
     {
+      "title": "When Gandhari cursed Lord Krishna… and He smiled and said \"Tathastu\" 🙏 #shorts",
+      "kind": "Short",
+      "views": 64
+    },
+    {
       "title": "कर्क राशिफल 2027: शनि आपके दसवें भाव में आ रहे हैं | Cancer Horoscope 2027 #shorts",
       "kind": "Short",
       "views": 64
@@ -614,7 +619,7 @@
     {
       "title": "कुंभ राशिफल 2027: साढ़ेसाती से राहत मिलने वाली है | Aquarius Horoscope 2027 #shorts",
       "kind": "Short",
-      "views": 51
+      "views": 52
     },
     {
       "title": "You travel 2.5 MILLION km every single day without moving 🚀🌍 #shorts",
@@ -635,6 +640,11 @@
       "title": "Gemini weekly horoscope #shorts",
       "kind": "Short",
       "views": 42
+    },
+    {
+      "title": "Two mirrors facing each other do NOT reflect forever 🪞🤯 #shorts",
+      "kind": "Short",
+      "views": 39
     },
     {
       "title": "Scorpio weekly horoscope #shorts",
@@ -687,6 +697,11 @@
       "views": 20
     },
     {
+      "title": "Rangrez Mere (Full Song) | Tanu Weds Manu",
+      "kind": "Video",
+      "views": 19
+    },
+    {
       "title": "मीन राशिफल 2027: साढ़ेसाती का आख़िरी चरण शुरू होगा | Pisces Horoscope 2027 #shorts",
       "kind": "Short",
       "views": 19
@@ -695,11 +710,6 @@
       "title": "Cancer weekly horoscope #shorts",
       "kind": "Short",
       "views": 18
-    },
-    {
-      "title": "Rangrez Mere (Full Song) | Tanu Weds Manu",
-      "kind": "Video",
-      "views": 17
     },
     {
       "title": "Jab Zid Pe Aa Gayi Parvati | Cute Shiv Parvati Animation (Full Song) 🔱",
@@ -742,11 +752,6 @@
       "views": 9
     },
     {
-      "title": "How your immune system tells good bacteria from bad ones 🦠🛡️ #shorts",
-      "kind": "Short",
-      "views": 8
-    },
-    {
       "title": "The Goose That Laid Golden Eggs 🪿✨ | Kids Story #shorts",
       "kind": "Short",
       "views": 8
@@ -768,6 +773,11 @@
     },
     {
       "title": "Comets smell like rotten eggs #shorts",
+      "kind": "Short",
+      "views": 6
+    },
+    {
+      "title": "How your immune system tells good bacteria from bad ones 🦠🛡️ #shorts",
       "kind": "Short",
       "views": 6
     },
@@ -857,12 +867,22 @@
       "views": 2
     },
     {
+      "title": "Can therapy actually treat psychopathy? What new research found 🧠 #shorts",
+      "kind": "Short",
+      "views": 0
+    },
+    {
       "title": "Does a yo-yo actually work in zero gravity? 🪀🚀 #shorts",
       "kind": "Short",
       "views": 0
     },
     {
       "title": "Empty first. Then it bloomed. #shorts",
+      "kind": "Short",
+      "views": 0
+    },
+    {
+      "title": "Protons aren't actually tiny round balls—they shape-shift ⚛️🤯 #shorts",
       "kind": "Short",
       "views": 0
     },
@@ -898,11 +918,6 @@
     },
     {
       "title": "The Tortoise and the Hare | Kids story #shorts",
-      "kind": "Short",
-      "views": 0
-    },
-    {
-      "title": "When Gandhari cursed Lord Krishna… and He smiled and said \"Tathastu\" 🙏 #shorts",
       "kind": "Short",
       "views": 0
     },
@@ -1085,14 +1100,14 @@
       "subscribers": 1
     },
     "youtube": {
-      "updatedAt": "2026-12-29T18:39:08+05:30",
+      "updatedAt": "2026-12-30T00:34:19+05:30",
       "method": "public channel",
       "subscribers": 5,
       "subscribersShown": true,
-      "listed": 121,
-      "shorts": 117,
+      "listed": 124,
+      "shorts": 120,
       "fullVideos": 4,
-      "views": 10323
+      "views": 10464
     }
   }
 }
