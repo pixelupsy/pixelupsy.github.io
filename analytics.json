@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-30T18:36:28+05:30",
-  "note": "YouTube’s public video list is fetched every 6 hours (public channel, 30 Dec, 6:36 pm). This run found 125 videos and 10,488 views on them. Instagram’s 30-day dashboard was checked at 13 Dec, 10:19 pm. Facebook’s view totals were read at 13 Dec, 10:19 pm. YouTube Studio’s 28-day views, 48-hour views (727), watch time, and audience were read at 13 Dec, 10:19 pm. Watch time and the Instagram and Facebook 30-day views are not on a public page, so a signed-in token would be required to refresh those on the schedule. None is stored in this public site. A view is not the same thing on each app, and the same film can be listed more than once. Earnings are not shown.",
+  "asOf": "2026-12-31T00:30:17+05:30",
+  "note": "YouTube’s public video list is fetched every 6 hours (public channel, 31 Dec, 12:30 am). This run found 128 videos and 10,496 views on them. Instagram’s 30-day dashboard was checked at 13 Dec, 10:19 pm. Facebook’s view totals were read at 13 Dec, 10:19 pm. YouTube Studio’s 28-day views, 48-hour views (727), watch time, and audience were read at 13 Dec, 10:19 pm. Watch time and the Instagram and Facebook 30-day views are not on a public page, so a signed-in token would be required to refresh those on the schedule. None is stored in this public site. A view is not the same thing on each app, and the same film can be listed more than once. Earnings are not shown.",
   "instagramNote": "Instagram’s top reels by views, last 30 days, read 13 Dec, 10:19 pm from the signed-in dashboard. The dashboard did not show titles: 195, 147, 145, 126, 117.",
   "totals": [
     {
@@ -10,8 +10,8 @@
     },
     {
       "label": "Views",
-      "value": "12,223",
-      "detail": "YouTube 10,488 on 125 public videos + Instagram 974 (30 days, 13 Dec, 10:19 pm) + Facebook 761 (30 days, 13 Dec, 10:19 pm)"
+      "value": "12,231",
+      "detail": "YouTube 10,496 on 128 public videos + Instagram 974 (30 days, 13 Dec, 10:19 pm) + Facebook 761 (30 days, 13 Dec, 10:19 pm)"
     },
     {
       "label": "Interactions",
@@ -20,8 +20,8 @@
     },
     {
       "label": "Listings",
-      "value": "166",
-      "detail": "YouTube 125 + Instagram 16 posts + Facebook publishing activity 25"
+      "value": "169",
+      "detail": "YouTube 128 + Instagram 16 posts + Facebook publishing activity 25"
     },
     {
       "label": "Watch time",
@@ -188,15 +188,15 @@
         },
         {
           "label": "Views on published videos",
-          "value": "10,488"
+          "value": "10,496"
         },
         {
           "label": "Videos listed",
-          "value": "125"
+          "value": "128"
         },
         {
           "label": "Shorts",
-          "value": "121"
+          "value": "124"
         },
         {
           "label": "Full videos",
@@ -344,7 +344,7 @@
     {
       "title": "Every single day on Earth is slowly getting LONGER ⏳🌍 #shorts",
       "kind": "Short",
-      "views": 637
+      "views": 635
     },
     {
       "title": "Karna asked Krishna: Why was life so unfair to me? 🏹 #shorts",
@@ -402,6 +402,11 @@
       "views": 186
     },
     {
+      "title": "\"Sheher mein hoon main tere\" 💌 drawn on paper #shorts",
+      "kind": "Short",
+      "views": 184
+    },
+    {
       "title": "Daily Gita: You are your own best friend—lift yourself up 🌅 #shorts",
       "kind": "Short",
       "views": 184
@@ -410,11 +415,6 @@
       "title": "How much of Kali Yuga is actually left? ⏳ #shorts",
       "kind": "Short",
       "views": 184
-    },
-    {
-      "title": "\"Sheher mein hoon main tere\" 💌 drawn on paper #shorts",
-      "kind": "Short",
-      "views": 183
     },
     {
       "title": "Identical twins share 100% DNA… but NOT the same fingerprints 🧬 #shorts",
@@ -539,7 +539,7 @@
     {
       "title": "When Gandhari cursed Lord Krishna… and He smiled and said \"Tathastu\" 🙏 #shorts",
       "kind": "Short",
-      "views": 68
+      "views": 69
     },
     {
       "title": "Hippopotomonstrosesquippedaliophobia #shorts",
@@ -597,6 +597,11 @@
       "views": 55
     },
     {
+      "title": "The moment Hanuman left Arjuna's chariot, it burst into flames 🔥 #shorts",
+      "kind": "Short",
+      "views": 55
+    },
+    {
       "title": "A single horse actually has up to 24 horsepower 🐎 #shorts",
       "kind": "Short",
       "views": 54
@@ -605,11 +610,6 @@
       "title": "माँ ने 7 बच्चे नदी में क्यों बहाए? | महाभारत भाग 1: गंगा और शांतनु #shorts",
       "kind": "Short",
       "views": 54
-    },
-    {
-      "title": "The moment Hanuman left Arjuna's chariot, it burst into flames 🔥 #shorts",
-      "kind": "Short",
-      "views": 53
     },
     {
       "title": "Cut this worm in half and it regrows TWO whole worms 🤯 #shorts",
@@ -627,12 +627,12 @@
       "views": 49
     },
     {
-      "title": "Bumblebees can fly higher than Mount Everest's base camp 🐝🏔️ #shorts",
+      "title": "Two mirrors facing each other do NOT reflect forever 🪞🤯 #shorts",
       "kind": "Short",
-      "views": 44
+      "views": 46
     },
     {
-      "title": "Two mirrors facing each other do NOT reflect forever 🪞🤯 #shorts",
+      "title": "Bumblebees can fly higher than Mount Everest's base camp 🐝🏔️ #shorts",
       "kind": "Short",
       "views": 44
     },
@@ -772,6 +772,11 @@
       "views": 7
     },
     {
+      "title": "Can therapy actually treat psychopathy? What new research found 🧠 #shorts",
+      "kind": "Short",
+      "views": 6
+    },
+    {
       "title": "Comets smell like rotten eggs #shorts",
       "kind": "Short",
       "views": 6
@@ -842,11 +847,6 @@
       "views": 3
     },
     {
-      "title": "Can therapy actually treat psychopathy? What new research found 🧠 #shorts",
-      "kind": "Short",
-      "views": 2
-    },
-    {
       "title": "Chainsaws were NOT invented for trees 😳 #shorts",
       "kind": "Short",
       "views": 2
@@ -882,7 +882,17 @@
       "views": 0
     },
     {
+      "title": "Leftover cold pasta actually changes its structure overnight 🍝🤯 #shorts",
+      "kind": "Short",
+      "views": 0
+    },
+    {
       "title": "Protons aren't actually tiny round balls—they shape-shift ⚛️🤯 #shorts",
+      "kind": "Short",
+      "views": 0
+    },
+    {
+      "title": "Remembering vivid dreams every morning might mean THIS about your sleep 💤 #shorts",
       "kind": "Short",
       "views": 0
     },
@@ -923,6 +933,11 @@
     },
     {
       "title": "The weird scientific reason footballers spit so much during matches ⚽💧 #shorts",
+      "kind": "Short",
+      "views": 0
+    },
+    {
+      "title": "The world's largest butterfly has a wingspan wider than a dinner plate 🦋🤯 #shorts",
       "kind": "Short",
       "views": 0
     },
@@ -1105,14 +1120,14 @@
       "subscribers": 1
     },
     "youtube": {
-      "updatedAt": "2026-12-30T18:36:28+05:30",
+      "updatedAt": "2026-12-31T00:30:17+05:30",
       "method": "public channel",
       "subscribers": 5,
       "subscribersShown": true,
-      "listed": 125,
-      "shorts": 121,
+      "listed": 128,
+      "shorts": 124,
       "fullVideos": 4,
-      "views": 10488
+      "views": 10496
     }
   }
 }
