@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-30T00:34:19+05:30",
-  "note": "YouTube’s public video list is fetched every 6 hours (public channel, 30 Dec, 12:34 am). This run found 124 videos and 10,464 views on them. Instagram’s 30-day dashboard was checked at 13 Dec, 10:19 pm. Facebook’s view totals were read at 13 Dec, 10:19 pm. YouTube Studio’s 28-day views, 48-hour views (727), watch time, and audience were read at 13 Dec, 10:19 pm. Watch time and the Instagram and Facebook 30-day views are not on a public page, so a signed-in token would be required to refresh those on the schedule. None is stored in this public site. A view is not the same thing on each app, and the same film can be listed more than once. Earnings are not shown.",
+  "asOf": "2026-12-30T06:42:29+05:30",
+  "note": "YouTube’s public video list is fetched every 6 hours (public channel, 30 Dec, 6:42 am). This run found 121 videos and 10,481 views on them. Instagram’s 30-day dashboard was checked at 13 Dec, 10:19 pm. Facebook’s view totals were read at 13 Dec, 10:19 pm. YouTube Studio’s 28-day views, 48-hour views (727), watch time, and audience were read at 13 Dec, 10:19 pm. Watch time and the Instagram and Facebook 30-day views are not on a public page, so a signed-in token would be required to refresh those on the schedule. None is stored in this public site. A view is not the same thing on each app, and the same film can be listed more than once. Earnings are not shown.",
   "instagramNote": "Instagram’s top reels by views, last 30 days, read 13 Dec, 10:19 pm from the signed-in dashboard. The dashboard did not show titles: 195, 147, 145, 126, 117.",
   "totals": [
     {
@@ -10,8 +10,8 @@
     },
     {
       "label": "Views",
-      "value": "12,199",
-      "detail": "YouTube 10,464 on 124 public videos + Instagram 974 (30 days, 13 Dec, 10:19 pm) + Facebook 761 (30 days, 13 Dec, 10:19 pm)"
+      "value": "12,216",
+      "detail": "YouTube 10,481 on 121 public videos + Instagram 974 (30 days, 13 Dec, 10:19 pm) + Facebook 761 (30 days, 13 Dec, 10:19 pm)"
     },
     {
       "label": "Interactions",
@@ -20,8 +20,8 @@
     },
     {
       "label": "Listings",
-      "value": "165",
-      "detail": "YouTube 124 + Instagram 16 posts + Facebook publishing activity 25"
+      "value": "162",
+      "detail": "YouTube 121 + Instagram 16 posts + Facebook publishing activity 25"
     },
     {
       "label": "Watch time",
@@ -188,15 +188,15 @@
         },
         {
           "label": "Views on published videos",
-          "value": "10,464"
+          "value": "10,481"
         },
         {
           "label": "Videos listed",
-          "value": "124"
+          "value": "121"
         },
         {
           "label": "Shorts",
-          "value": "120"
+          "value": "117"
         },
         {
           "label": "Full videos",
@@ -344,7 +344,7 @@
     {
       "title": "Every single day on Earth is slowly getting LONGER ⏳🌍 #shorts",
       "kind": "Short",
-      "views": 626
+      "views": 636
     },
     {
       "title": "Karna asked Krishna: Why was life so unfair to me? 🏹 #shorts",
@@ -429,7 +429,7 @@
     {
       "title": "The Moon looks completely upside down in the Southern Hemisphere 🌙 #shorts",
       "kind": "Short",
-      "views": 177
+      "views": 178
     },
     {
       "title": "She said \"just friends\"… he found happiness in her no 🤍 #shorts",
@@ -547,12 +547,12 @@
       "views": 66
     },
     {
-      "title": "Virgo weekly horoscope #shorts",
+      "title": "When Gandhari cursed Lord Krishna… and He smiled and said \"Tathastu\" 🙏 #shorts",
       "kind": "Short",
-      "views": 64
+      "views": 66
     },
     {
-      "title": "When Gandhari cursed Lord Krishna… and He smiled and said \"Tathastu\" 🙏 #shorts",
+      "title": "Virgo weekly horoscope #shorts",
       "kind": "Short",
       "views": 64
     },
@@ -637,14 +637,14 @@
       "views": 43
     },
     {
+      "title": "Two mirrors facing each other do NOT reflect forever 🪞🤯 #shorts",
+      "kind": "Short",
+      "views": 43
+    },
+    {
       "title": "Gemini weekly horoscope #shorts",
       "kind": "Short",
       "views": 42
-    },
-    {
-      "title": "Two mirrors facing each other do NOT reflect forever 🪞🤯 #shorts",
-      "kind": "Short",
-      "views": 39
     },
     {
       "title": "Scorpio weekly horoscope #shorts",
@@ -867,11 +867,6 @@
       "views": 2
     },
     {
-      "title": "Can therapy actually treat psychopathy? What new research found 🧠 #shorts",
-      "kind": "Short",
-      "views": 0
-    },
-    {
       "title": "Does a yo-yo actually work in zero gravity? 🪀🚀 #shorts",
       "kind": "Short",
       "views": 0
@@ -888,11 +883,6 @@
     },
     {
       "title": "The Ant and the Grasshopper 🐜🎻 | Kids Story #shorts",
-      "kind": "Short",
-      "views": 0
-    },
-    {
-      "title": "The bizarre \"rainbow\" spotted in the clouds of Venus 🌈🪐 #shorts",
       "kind": "Short",
       "views": 0
     },
@@ -928,11 +918,6 @@
     },
     {
       "title": "Why teams wearing red actually win more matches 🔴 #shorts",
-      "kind": "Short",
-      "views": 0
-    },
-    {
-      "title": "Why you HATE the sound of your own voice on recordings 🎙️😬 #shorts",
       "kind": "Short",
       "views": 0
     },
@@ -1100,14 +1085,14 @@
       "subscribers": 1
     },
     "youtube": {
-      "updatedAt": "2026-12-30T00:34:19+05:30",
+      "updatedAt": "2026-12-30T06:42:29+05:30",
       "method": "public channel",
       "subscribers": 5,
       "subscribersShown": true,
-      "listed": 124,
-      "shorts": 120,
+      "listed": 121,
+      "shorts": 117,
       "fullVideos": 4,
-      "views": 10464
+      "views": 10481
     }
   }
 }
