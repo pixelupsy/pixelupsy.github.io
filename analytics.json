@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-30T06:42:29+05:30",
-  "note": "YouTube’s public video list is fetched every 6 hours (public channel, 30 Dec, 6:42 am). This run found 121 videos and 10,481 views on them. Instagram’s 30-day dashboard was checked at 13 Dec, 10:19 pm. Facebook’s view totals were read at 13 Dec, 10:19 pm. YouTube Studio’s 28-day views, 48-hour views (727), watch time, and audience were read at 13 Dec, 10:19 pm. Watch time and the Instagram and Facebook 30-day views are not on a public page, so a signed-in token would be required to refresh those on the schedule. None is stored in this public site. A view is not the same thing on each app, and the same film can be listed more than once. Earnings are not shown.",
+  "asOf": "2026-12-30T12:49:55+05:30",
+  "note": "YouTube’s public video list is fetched every 6 hours (public channel, 30 Dec, 12:49 pm). This run found 121 videos and 10,484 views on them. Instagram’s 30-day dashboard was checked at 13 Dec, 10:19 pm. Facebook’s view totals were read at 13 Dec, 10:19 pm. YouTube Studio’s 28-day views, 48-hour views (727), watch time, and audience were read at 13 Dec, 10:19 pm. Watch time and the Instagram and Facebook 30-day views are not on a public page, so a signed-in token would be required to refresh those on the schedule. None is stored in this public site. A view is not the same thing on each app, and the same film can be listed more than once. Earnings are not shown.",
   "instagramNote": "Instagram’s top reels by views, last 30 days, read 13 Dec, 10:19 pm from the signed-in dashboard. The dashboard did not show titles: 195, 147, 145, 126, 117.",
   "totals": [
     {
@@ -10,8 +10,8 @@
     },
     {
       "label": "Views",
-      "value": "12,216",
-      "detail": "YouTube 10,481 on 121 public videos + Instagram 974 (30 days, 13 Dec, 10:19 pm) + Facebook 761 (30 days, 13 Dec, 10:19 pm)"
+      "value": "12,219",
+      "detail": "YouTube 10,484 on 121 public videos + Instagram 974 (30 days, 13 Dec, 10:19 pm) + Facebook 761 (30 days, 13 Dec, 10:19 pm)"
     },
     {
       "label": "Interactions",
@@ -188,7 +188,7 @@
         },
         {
           "label": "Views on published videos",
-          "value": "10,481"
+          "value": "10,484"
         },
         {
           "label": "Videos listed",
@@ -542,12 +542,12 @@
       "views": 67
     },
     {
-      "title": "Newborns see some colour, esp. red #shorts",
+      "title": "When Gandhari cursed Lord Krishna… and He smiled and said \"Tathastu\" 🙏 #shorts",
       "kind": "Short",
-      "views": 66
+      "views": 67
     },
     {
-      "title": "When Gandhari cursed Lord Krishna… and He smiled and said \"Tathastu\" 🙏 #shorts",
+      "title": "Newborns see some colour, esp. red #shorts",
       "kind": "Short",
       "views": 66
     },
@@ -632,12 +632,12 @@
       "views": 44
     },
     {
-      "title": "Draupadi ka prashn 🪷 #shorts",
+      "title": "Two mirrors facing each other do NOT reflect forever 🪞🤯 #shorts",
       "kind": "Short",
-      "views": 43
+      "views": 44
     },
     {
-      "title": "Two mirrors facing each other do NOT reflect forever 🪞🤯 #shorts",
+      "title": "Draupadi ka prashn 🪷 #shorts",
       "kind": "Short",
       "views": 43
     },
@@ -757,12 +757,12 @@
       "views": 8
     },
     {
-      "title": "Earth's magnetic poles are overdue for a flip 🌍 #shorts",
+      "title": "The Three Little Pigs 🐷🐺 Bedtime Story for Kids in English #shorts",
       "kind": "Short",
-      "views": 7
+      "views": 8
     },
     {
-      "title": "The Three Little Pigs 🐷🐺 Bedtime Story for Kids in English #shorts",
+      "title": "Earth's magnetic poles are overdue for a flip 🌍 #shorts",
       "kind": "Short",
       "views": 7
     },
@@ -1085,14 +1085,14 @@
       "subscribers": 1
     },
     "youtube": {
-      "updatedAt": "2026-12-30T06:42:29+05:30",
+      "updatedAt": "2026-12-30T12:49:55+05:30",
       "method": "public channel",
       "subscribers": 5,
       "subscribersShown": true,
       "listed": 121,
       "shorts": 117,
       "fullVideos": 4,
-      "views": 10481
+      "views": 10484
     }
   }
 }
