@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-30T12:49:55+05:30",
-  "note": "YouTube’s public video list is fetched every 6 hours (public channel, 30 Dec, 12:49 pm). This run found 121 videos and 10,484 views on them. Instagram’s 30-day dashboard was checked at 13 Dec, 10:19 pm. Facebook’s view totals were read at 13 Dec, 10:19 pm. YouTube Studio’s 28-day views, 48-hour views (727), watch time, and audience were read at 13 Dec, 10:19 pm. Watch time and the Instagram and Facebook 30-day views are not on a public page, so a signed-in token would be required to refresh those on the schedule. None is stored in this public site. A view is not the same thing on each app, and the same film can be listed more than once. Earnings are not shown.",
+  "asOf": "2026-12-30T18:36:28+05:30",
+  "note": "YouTube’s public video list is fetched every 6 hours (public channel, 30 Dec, 6:36 pm). This run found 125 videos and 10,488 views on them. Instagram’s 30-day dashboard was checked at 13 Dec, 10:19 pm. Facebook’s view totals were read at 13 Dec, 10:19 pm. YouTube Studio’s 28-day views, 48-hour views (727), watch time, and audience were read at 13 Dec, 10:19 pm. Watch time and the Instagram and Facebook 30-day views are not on a public page, so a signed-in token would be required to refresh those on the schedule. None is stored in this public site. A view is not the same thing on each app, and the same film can be listed more than once. Earnings are not shown.",
   "instagramNote": "Instagram’s top reels by views, last 30 days, read 13 Dec, 10:19 pm from the signed-in dashboard. The dashboard did not show titles: 195, 147, 145, 126, 117.",
   "totals": [
     {
@@ -10,8 +10,8 @@
     },
     {
       "label": "Views",
-      "value": "12,219",
-      "detail": "YouTube 10,484 on 121 public videos + Instagram 974 (30 days, 13 Dec, 10:19 pm) + Facebook 761 (30 days, 13 Dec, 10:19 pm)"
+      "value": "12,223",
+      "detail": "YouTube 10,488 on 125 public videos + Instagram 974 (30 days, 13 Dec, 10:19 pm) + Facebook 761 (30 days, 13 Dec, 10:19 pm)"
     },
     {
       "label": "Interactions",
@@ -20,8 +20,8 @@
     },
     {
       "label": "Listings",
-      "value": "162",
-      "detail": "YouTube 121 + Instagram 16 posts + Facebook publishing activity 25"
+      "value": "166",
+      "detail": "YouTube 125 + Instagram 16 posts + Facebook publishing activity 25"
     },
     {
       "label": "Watch time",
@@ -188,15 +188,15 @@
         },
         {
           "label": "Views on published videos",
-          "value": "10,484"
+          "value": "10,488"
         },
         {
           "label": "Videos listed",
-          "value": "121"
+          "value": "125"
         },
         {
           "label": "Shorts",
-          "value": "117"
+          "value": "121"
         },
         {
           "label": "Full videos",
@@ -344,7 +344,7 @@
     {
       "title": "Every single day on Earth is slowly getting LONGER ⏳🌍 #shorts",
       "kind": "Short",
-      "views": 636
+      "views": 637
     },
     {
       "title": "Karna asked Krishna: Why was life so unfair to me? 🏹 #shorts",
@@ -537,12 +537,12 @@
       "views": 70
     },
     {
-      "title": "Hippopotomonstrosesquippedaliophobia #shorts",
+      "title": "When Gandhari cursed Lord Krishna… and He smiled and said \"Tathastu\" 🙏 #shorts",
       "kind": "Short",
-      "views": 67
+      "views": 68
     },
     {
-      "title": "When Gandhari cursed Lord Krishna… and He smiled and said \"Tathastu\" 🙏 #shorts",
+      "title": "Hippopotomonstrosesquippedaliophobia #shorts",
       "kind": "Short",
       "views": 67
     },
@@ -842,6 +842,11 @@
       "views": 3
     },
     {
+      "title": "Can therapy actually treat psychopathy? What new research found 🧠 #shorts",
+      "kind": "Short",
+      "views": 2
+    },
+    {
       "title": "Chainsaws were NOT invented for trees 😳 #shorts",
       "kind": "Short",
       "views": 2
@@ -882,6 +887,11 @@
       "views": 0
     },
     {
+      "title": "Scientists noticed autism-like social traits in animals too 🐾🧠 #shorts",
+      "kind": "Short",
+      "views": 0
+    },
+    {
       "title": "The Ant and the Grasshopper 🐜🎻 | Kids Story #shorts",
       "kind": "Short",
       "views": 0
@@ -908,6 +918,16 @@
     },
     {
       "title": "The Tortoise and the Hare | Kids story #shorts",
+      "kind": "Short",
+      "views": 0
+    },
+    {
+      "title": "The weird scientific reason footballers spit so much during matches ⚽💧 #shorts",
+      "kind": "Short",
+      "views": 0
+    },
+    {
+      "title": "Why EVERY mammal on Earth gets goosebumps (even whales?!) 🐾 #shorts",
       "kind": "Short",
       "views": 0
     },
@@ -1085,14 +1105,14 @@
       "subscribers": 1
     },
     "youtube": {
-      "updatedAt": "2026-12-30T12:49:55+05:30",
+      "updatedAt": "2026-12-30T18:36:28+05:30",
       "method": "public channel",
       "subscribers": 5,
       "subscribersShown": true,
-      "listed": 121,
-      "shorts": 117,
+      "listed": 125,
+      "shorts": 121,
       "fullVideos": 4,
-      "views": 10484
+      "views": 10488
     }
   }
 }
