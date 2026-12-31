@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-31T12:53:08+05:30",
-  "note": "YouTube’s public video list is fetched every 6 hours (public channel, 31 Dec, 12:53 pm). This run found 126 videos and 10,517 views on them. Instagram’s 30-day dashboard was checked at 13 Dec, 10:19 pm. Facebook’s view totals were read at 13 Dec, 10:19 pm. YouTube Studio’s 28-day views, 48-hour views (727), watch time, and audience were read at 13 Dec, 10:19 pm. Watch time and the Instagram and Facebook 30-day views are not on a public page, so a signed-in token would be required to refresh those on the schedule. None is stored in this public site. A view is not the same thing on each app, and the same film can be listed more than once. Earnings are not shown.",
+  "asOf": "2026-12-31T18:35:19+05:30",
+  "note": "YouTube’s public video list is fetched every 6 hours (public channel, 31 Dec, 6:35 pm). This run found 129 videos and 10,524 views on them. Instagram’s 30-day dashboard was checked at 13 Dec, 10:19 pm. Facebook’s view totals were read at 13 Dec, 10:19 pm. YouTube Studio’s 28-day views, 48-hour views (727), watch time, and audience were read at 13 Dec, 10:19 pm. Watch time and the Instagram and Facebook 30-day views are not on a public page, so a signed-in token would be required to refresh those on the schedule. None is stored in this public site. A view is not the same thing on each app, and the same film can be listed more than once. Earnings are not shown.",
   "instagramNote": "Instagram’s top reels by views, last 30 days, read 13 Dec, 10:19 pm from the signed-in dashboard. The dashboard did not show titles: 195, 147, 145, 126, 117.",
   "totals": [
     {
@@ -10,8 +10,8 @@
     },
     {
       "label": "Views",
-      "value": "12,252",
-      "detail": "YouTube 10,517 on 126 public videos + Instagram 974 (30 days, 13 Dec, 10:19 pm) + Facebook 761 (30 days, 13 Dec, 10:19 pm)"
+      "value": "12,259",
+      "detail": "YouTube 10,524 on 129 public videos + Instagram 974 (30 days, 13 Dec, 10:19 pm) + Facebook 761 (30 days, 13 Dec, 10:19 pm)"
     },
     {
       "label": "Interactions",
@@ -20,8 +20,8 @@
     },
     {
       "label": "Listings",
-      "value": "167",
-      "detail": "YouTube 126 + Instagram 16 posts + Facebook publishing activity 25"
+      "value": "170",
+      "detail": "YouTube 129 + Instagram 16 posts + Facebook publishing activity 25"
     },
     {
       "label": "Watch time",
@@ -188,15 +188,15 @@
         },
         {
           "label": "Views on published videos",
-          "value": "10,517"
+          "value": "10,524"
         },
         {
           "label": "Videos listed",
-          "value": "126"
+          "value": "129"
         },
         {
           "label": "Shorts",
-          "value": "122"
+          "value": "125"
         },
         {
           "label": "Full videos",
@@ -339,7 +339,7 @@
     {
       "title": "Mango Shake vs Ganna Juice 🥭😎 Thanda Thanda Mango Shake | Bhuvan Bam #shorts",
       "kind": "Short",
-      "views": 694
+      "views": 695
     },
     {
       "title": "Every single day on Earth is slowly getting LONGER ⏳🌍 #shorts",
@@ -464,7 +464,7 @@
     {
       "title": "Rangrez mere… rang de mohe apne hi rang mein 🎨🎵 #shorts",
       "kind": "Short",
-      "views": 108
+      "views": 109
     },
     {
       "title": "तुला राशिफल 2027: शनि आपके सातवें भाव में आ रहे हैं | Libra Horoscope 2027 #shorts",
@@ -534,7 +534,7 @@
     {
       "title": "When Gandhari cursed Lord Krishna… and He smiled and said \"Tathastu\" 🙏 #shorts",
       "kind": "Short",
-      "views": 71
+      "views": 74
     },
     {
       "title": "Playing board games can actually lower dementia risk 🎲 #shorts",
@@ -827,6 +827,11 @@
       "views": 4
     },
     {
+      "title": "Leftover cold pasta actually changes its structure overnight 🍝🤯 #shorts",
+      "kind": "Short",
+      "views": 3
+    },
+    {
       "title": "Mercator maps wrong (Greenland 14x) #shorts",
       "kind": "Short",
       "views": 3
@@ -842,6 +847,11 @@
       "views": 3
     },
     {
+      "title": "Why 3 out of 4 orange tabby cats are male 🐈🧡 #shorts",
+      "kind": "Short",
+      "views": 3
+    },
+    {
       "title": "जब हनुमान ने सूरज को फल समझा | बाल हनुमान भाग 1",
       "kind": "Short",
       "views": 3
@@ -852,17 +862,7 @@
       "views": 2
     },
     {
-      "title": "Leftover cold pasta actually changes its structure overnight 🍝🤯 #shorts",
-      "kind": "Short",
-      "views": 2
-    },
-    {
       "title": "Mauna Kea/Loa taller than Everest (10.2 km) #shorts",
-      "kind": "Short",
-      "views": 2
-    },
-    {
-      "title": "Why 3 out of 4 orange tabby cats are male 🐈🧡 #shorts",
       "kind": "Short",
       "views": 2
     },
@@ -877,12 +877,22 @@
       "views": 2
     },
     {
+      "title": "A bolt of lightning is 5x HOTTER than the surface of the Sun ⚡☀️ #shorts",
+      "kind": "Short",
+      "views": 0
+    },
+    {
       "title": "Does a yo-yo actually work in zero gravity? 🪀🚀 #shorts",
       "kind": "Short",
       "views": 0
     },
     {
       "title": "Empty first. Then it bloomed. #shorts",
+      "kind": "Short",
+      "views": 0
+    },
+    {
+      "title": "Other people's brains can literally SMELL when you're anxious 🧠😳 #shorts",
       "kind": "Short",
       "views": 0
     },
@@ -923,6 +933,11 @@
     },
     {
       "title": "The Tortoise and the Hare | Kids story #shorts",
+      "kind": "Short",
+      "views": 0
+    },
+    {
+      "title": "The world record for holding your breath underwater is 24 MINUTES 37 SECONDS 🌊🤯 #shorts",
       "kind": "Short",
       "views": 0
     },
@@ -1110,14 +1125,14 @@
       "subscribers": 1
     },
     "youtube": {
-      "updatedAt": "2026-12-31T12:53:08+05:30",
+      "updatedAt": "2026-12-31T18:35:19+05:30",
       "method": "public channel",
       "subscribers": 5,
       "subscribersShown": true,
-      "listed": 126,
-      "shorts": 122,
+      "listed": 129,
+      "shorts": 125,
       "fullVideos": 4,
-      "views": 10517
+      "views": 10524
     }
   }
 }
