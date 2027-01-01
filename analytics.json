@@ -1,6 +1,6 @@
 {
-  "asOf": "2027-01-01T18:34:48+05:30",
-  "note": "YouTube’s public video list is fetched every 6 hours (public channel, 1 Jan, 6:34 pm). This run found 136 videos and 10,677 views on them. Instagram’s 30-day dashboard was checked at 13 Dec, 10:19 pm. Facebook’s view totals were read at 13 Dec, 10:19 pm. YouTube Studio’s 28-day views, 48-hour views (727), watch time, and audience were read at 13 Dec, 10:19 pm. Watch time and the Instagram and Facebook 30-day views are not on a public page, so a signed-in token would be required to refresh those on the schedule. None is stored in this public site. A view is not the same thing on each app, and the same film can be listed more than once. Earnings are not shown.",
+  "asOf": "2027-01-02T00:27:20+05:30",
+  "note": "YouTube’s public video list is fetched every 6 hours (public channel, 2 Jan, 12:27 am). This run found 141 videos and 10,687 views on them. Instagram’s 30-day dashboard was checked at 13 Dec, 10:19 pm. Facebook’s view totals were read at 13 Dec, 10:19 pm. YouTube Studio’s 28-day views, 48-hour views (727), watch time, and audience were read at 13 Dec, 10:19 pm. Watch time and the Instagram and Facebook 30-day views are not on a public page, so a signed-in token would be required to refresh those on the schedule. None is stored in this public site. A view is not the same thing on each app, and the same film can be listed more than once. Earnings are not shown.",
   "instagramNote": "Instagram’s top reels by views, last 30 days, read 13 Dec, 10:19 pm from the signed-in dashboard. The dashboard did not show titles: 195, 147, 145, 126, 117.",
   "totals": [
     {
@@ -10,8 +10,8 @@
     },
     {
       "label": "Views",
-      "value": "12,412",
-      "detail": "YouTube 10,677 on 136 public videos + Instagram 974 (30 days, 13 Dec, 10:19 pm) + Facebook 761 (30 days, 13 Dec, 10:19 pm)"
+      "value": "12,422",
+      "detail": "YouTube 10,687 on 141 public videos + Instagram 974 (30 days, 13 Dec, 10:19 pm) + Facebook 761 (30 days, 13 Dec, 10:19 pm)"
     },
     {
       "label": "Interactions",
@@ -20,8 +20,8 @@
     },
     {
       "label": "Listings",
-      "value": "177",
-      "detail": "YouTube 136 + Instagram 16 posts + Facebook publishing activity 25"
+      "value": "182",
+      "detail": "YouTube 141 + Instagram 16 posts + Facebook publishing activity 25"
     },
     {
       "label": "Watch time",
@@ -188,15 +188,15 @@
         },
         {
           "label": "Views on published videos",
-          "value": "10,677"
+          "value": "10,687"
         },
         {
           "label": "Videos listed",
-          "value": "136"
+          "value": "141"
         },
         {
           "label": "Shorts",
-          "value": "132"
+          "value": "137"
         },
         {
           "label": "Full videos",
@@ -339,7 +339,7 @@
     {
       "title": "Mango Shake vs Ganna Juice 🥭😎 Thanda Thanda Mango Shake | Bhuvan Bam #shorts",
       "kind": "Short",
-      "views": 695
+      "views": 696
     },
     {
       "title": "Every single day on Earth is slowly getting LONGER ⏳🌍 #shorts",
@@ -389,7 +389,7 @@
     {
       "title": "\"Sheher mein hoon main tere\" 💌 drawn on paper #shorts",
       "kind": "Short",
-      "views": 195
+      "views": 196
     },
     {
       "title": "Who actually wrote the Shiv Tandav Stotram? 🔱 #shorts",
@@ -627,14 +627,14 @@
       "views": 52
     },
     {
-      "title": "You travel 2.5 MILLION km every single day without moving 🚀🌍 #shorts",
+      "title": "Two mirrors facing each other do NOT reflect forever 🪞🤯 #shorts",
       "kind": "Short",
       "views": 49
     },
     {
-      "title": "Two mirrors facing each other do NOT reflect forever 🪞🤯 #shorts",
+      "title": "You travel 2.5 MILLION km every single day without moving 🚀🌍 #shorts",
       "kind": "Short",
-      "views": 48
+      "views": 49
     },
     {
       "title": "Bumblebees can fly higher than Mount Everest's base camp 🐝🏔️ #shorts",
@@ -737,6 +737,11 @@
       "views": 13
     },
     {
+      "title": "The world record for holding your breath underwater is 24 MINUTES 37 SECONDS 🌊🤯 #shorts",
+      "kind": "Short",
+      "views": 13
+    },
+    {
       "title": "You do NOT lose most body heat through your head ❄️ #shorts",
       "kind": "Short",
       "views": 12
@@ -748,11 +753,6 @@
     },
     {
       "title": "The Three Little Pigs 🐷🐺 Bedtime Story for Kids in English #shorts",
-      "kind": "Short",
-      "views": 11
-    },
-    {
-      "title": "The world record for holding your breath underwater is 24 MINUTES 37 SECONDS 🌊🤯 #shorts",
       "kind": "Short",
       "views": 11
     },
@@ -857,12 +857,17 @@
       "views": 3
     },
     {
-      "title": "The adorable reason dogs tilt their heads when you talk to them 🐶💛 #shorts",
+      "title": "Remembering vivid dreams every morning might mean THIS about your sleep 💤 #shorts",
       "kind": "Short",
       "views": 3
     },
     {
       "title": "The weird scientific reason footballers spit so much during matches ⚽💧 #shorts",
+      "kind": "Short",
+      "views": 3
+    },
+    {
+      "title": "Wait—can YOU smell ants? Some people smell chocolate or lemon 🐜🍋 #shorts",
       "kind": "Short",
       "views": 3
     },
@@ -882,7 +887,12 @@
       "views": 2
     },
     {
-      "title": "Remembering vivid dreams every morning might mean THIS about your sleep 💤 #shorts",
+      "title": "The adorable reason dogs tilt their heads when you talk to them 🐶💛 #shorts",
+      "kind": "Short",
+      "views": 2
+    },
+    {
+      "title": "The Monkey and the Crocodile 🐒🐊 | Kids Story #shorts",
       "kind": "Short",
       "views": 2
     },
@@ -937,6 +947,11 @@
       "views": 0
     },
     {
+      "title": "Plot twist: People who stay slim while eating a lot often have SLOWER metabolisms 🍽️🤯 #shorts",
+      "kind": "Short",
+      "views": 0
+    },
+    {
       "title": "Protons aren't actually tiny round balls—they shape-shift ⚛️🤯 #shorts",
       "kind": "Short",
       "views": 0
@@ -972,7 +987,17 @@
       "views": 0
     },
     {
+      "title": "The scientist who let 150 insects STING him to rank the world's worst pain 🐜⚡ #shorts",
+      "kind": "Short",
+      "views": 0
+    },
+    {
       "title": "The Tortoise and the Hare | Kids story #shorts",
+      "kind": "Short",
+      "views": 0
+    },
+    {
+      "title": "The world's largest butterfly has a wingspan wider than a dinner plate 🦋🤯 #shorts",
       "kind": "Short",
       "views": 0
     },
@@ -1160,14 +1185,14 @@
       "subscribers": 1
     },
     "youtube": {
-      "updatedAt": "2027-01-01T18:34:48+05:30",
+      "updatedAt": "2027-01-02T00:27:20+05:30",
       "method": "public channel",
       "subscribers": 5,
       "subscribersShown": true,
-      "listed": 136,
-      "shorts": 132,
+      "listed": 141,
+      "shorts": 137,
       "fullVideos": 4,
-      "views": 10677
+      "views": 10687
     }
   }
 }
