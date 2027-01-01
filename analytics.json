@@ -1,6 +1,6 @@
 {
-  "asOf": "2027-01-01T12:54:31+05:30",
-  "note": "YouTube’s public video list is fetched every 6 hours (public channel, 1 Jan, 12:54 pm). This run found 133 videos and 10,662 views on them. Instagram’s 30-day dashboard was checked at 13 Dec, 10:19 pm. Facebook’s view totals were read at 13 Dec, 10:19 pm. YouTube Studio’s 28-day views, 48-hour views (727), watch time, and audience were read at 13 Dec, 10:19 pm. Watch time and the Instagram and Facebook 30-day views are not on a public page, so a signed-in token would be required to refresh those on the schedule. None is stored in this public site. A view is not the same thing on each app, and the same film can be listed more than once. Earnings are not shown.",
+  "asOf": "2027-01-01T18:34:48+05:30",
+  "note": "YouTube’s public video list is fetched every 6 hours (public channel, 1 Jan, 6:34 pm). This run found 136 videos and 10,677 views on them. Instagram’s 30-day dashboard was checked at 13 Dec, 10:19 pm. Facebook’s view totals were read at 13 Dec, 10:19 pm. YouTube Studio’s 28-day views, 48-hour views (727), watch time, and audience were read at 13 Dec, 10:19 pm. Watch time and the Instagram and Facebook 30-day views are not on a public page, so a signed-in token would be required to refresh those on the schedule. None is stored in this public site. A view is not the same thing on each app, and the same film can be listed more than once. Earnings are not shown.",
   "instagramNote": "Instagram’s top reels by views, last 30 days, read 13 Dec, 10:19 pm from the signed-in dashboard. The dashboard did not show titles: 195, 147, 145, 126, 117.",
   "totals": [
     {
@@ -10,8 +10,8 @@
     },
     {
       "label": "Views",
-      "value": "12,397",
-      "detail": "YouTube 10,662 on 133 public videos + Instagram 974 (30 days, 13 Dec, 10:19 pm) + Facebook 761 (30 days, 13 Dec, 10:19 pm)"
+      "value": "12,412",
+      "detail": "YouTube 10,677 on 136 public videos + Instagram 974 (30 days, 13 Dec, 10:19 pm) + Facebook 761 (30 days, 13 Dec, 10:19 pm)"
     },
     {
       "label": "Interactions",
@@ -20,8 +20,8 @@
     },
     {
       "label": "Listings",
-      "value": "174",
-      "detail": "YouTube 133 + Instagram 16 posts + Facebook publishing activity 25"
+      "value": "177",
+      "detail": "YouTube 136 + Instagram 16 posts + Facebook publishing activity 25"
     },
     {
       "label": "Watch time",
@@ -188,15 +188,15 @@
         },
         {
           "label": "Views on published videos",
-          "value": "10,662"
+          "value": "10,677"
         },
         {
           "label": "Videos listed",
-          "value": "133"
+          "value": "136"
         },
         {
           "label": "Shorts",
-          "value": "129"
+          "value": "132"
         },
         {
           "label": "Full videos",
@@ -389,7 +389,7 @@
     {
       "title": "\"Sheher mein hoon main tere\" 💌 drawn on paper #shorts",
       "kind": "Short",
-      "views": 194
+      "views": 195
     },
     {
       "title": "Who actually wrote the Shiv Tandav Stotram? 🔱 #shorts",
@@ -522,12 +522,12 @@
       "views": 79
     },
     {
-      "title": "A room so quiet the sound is NEGATIVE decibels (-20.6 dB) 🔇 #shorts",
+      "title": "When Gandhari cursed Lord Krishna… and He smiled and said \"Tathastu\" 🙏 #shorts",
       "kind": "Short",
-      "views": 76
+      "views": 77
     },
     {
-      "title": "When Gandhari cursed Lord Krishna… and He smiled and said \"Tathastu\" 🙏 #shorts",
+      "title": "A room so quiet the sound is NEGATIVE decibels (-20.6 dB) 🔇 #shorts",
       "kind": "Short",
       "views": 76
     },
@@ -747,6 +747,16 @@
       "views": 11
     },
     {
+      "title": "The Three Little Pigs 🐷🐺 Bedtime Story for Kids in English #shorts",
+      "kind": "Short",
+      "views": 11
+    },
+    {
+      "title": "The world record for holding your breath underwater is 24 MINUTES 37 SECONDS 🌊🤯 #shorts",
+      "kind": "Short",
+      "views": 11
+    },
+    {
       "title": "Why cats prefer sleeping on their left side 🐱 #shorts",
       "kind": "Short",
       "views": 10
@@ -758,11 +768,6 @@
     },
     {
       "title": "The night Ghatotkach forced Karna to use his last weapon 🌙 #shorts",
-      "kind": "Short",
-      "views": 9
-    },
-    {
-      "title": "The Three Little Pigs 🐷🐺 Bedtime Story for Kids in English #shorts",
       "kind": "Short",
       "views": 9
     },
@@ -787,6 +792,11 @@
       "views": 7
     },
     {
+      "title": "An Emperor penguin dove 550 meters deep on ONE breath 🐧🌊 #shorts",
+      "kind": "Short",
+      "views": 6
+    },
+    {
       "title": "Comets smell like rotten eggs #shorts",
       "kind": "Short",
       "views": 6
@@ -798,11 +808,6 @@
     },
     {
       "title": "Iravan: the Mahabharat warrior few remember #shorts",
-      "kind": "Short",
-      "views": 6
-    },
-    {
-      "title": "The world record for holding your breath underwater is 24 MINUTES 37 SECONDS 🌊🤯 #shorts",
       "kind": "Short",
       "views": 6
     },
@@ -825,11 +830,6 @@
       "title": "She takes the long way… past his door 🙈 Bewajah #shorts",
       "kind": "Short",
       "views": 5
-    },
-    {
-      "title": "An Emperor penguin dove 550 meters deep on ONE breath 🐧🌊 #shorts",
-      "kind": "Short",
-      "views": 4
     },
     {
       "title": "Ganga on his head, a snake round his neck… Bholenath 🔱 #shorts",
@@ -857,6 +857,16 @@
       "views": 3
     },
     {
+      "title": "The adorable reason dogs tilt their heads when you talk to them 🐶💛 #shorts",
+      "kind": "Short",
+      "views": 3
+    },
+    {
+      "title": "The weird scientific reason footballers spit so much during matches ⚽💧 #shorts",
+      "kind": "Short",
+      "views": 3
+    },
+    {
       "title": "जब हनुमान ने सूरज को फल समझा | बाल हनुमान भाग 1",
       "kind": "Short",
       "views": 3
@@ -872,12 +882,7 @@
       "views": 2
     },
     {
-      "title": "The adorable reason dogs tilt their heads when you talk to them 🐶💛 #shorts",
-      "kind": "Short",
-      "views": 2
-    },
-    {
-      "title": "The weird scientific reason footballers spit so much during matches ⚽💧 #shorts",
+      "title": "Remembering vivid dreams every morning might mean THIS about your sleep 💤 #shorts",
       "kind": "Short",
       "views": 2
     },
@@ -912,7 +917,22 @@
       "views": 0
     },
     {
+      "title": "Flamingos aren't born pink—they're born completely GREY 🦩 #shorts",
+      "kind": "Short",
+      "views": 0
+    },
+    {
+      "title": "Mercury is actually the closest planet to EVERY planet in our solar system 🪐🤯 #shorts",
+      "kind": "Short",
+      "views": 0
+    },
+    {
       "title": "Other people's brains can literally SMELL when you're anxious 🧠😳 #shorts",
+      "kind": "Short",
+      "views": 0
+    },
+    {
+      "title": "Parents report less daily joy… yet WAY more meaning in life ❤️ #shorts",
       "kind": "Short",
       "views": 0
     },
@@ -953,11 +973,6 @@
     },
     {
       "title": "The Tortoise and the Hare | Kids story #shorts",
-      "kind": "Short",
-      "views": 0
-    },
-    {
-      "title": "The world's largest butterfly has a wingspan wider than a dinner plate 🦋🤯 #shorts",
       "kind": "Short",
       "views": 0
     },
@@ -1145,14 +1160,14 @@
       "subscribers": 1
     },
     "youtube": {
-      "updatedAt": "2027-01-01T12:54:31+05:30",
+      "updatedAt": "2027-01-01T18:34:48+05:30",
       "method": "public channel",
       "subscribers": 5,
       "subscribersShown": true,
-      "listed": 133,
-      "shorts": 129,
+      "listed": 136,
+      "shorts": 132,
       "fullVideos": 4,
-      "views": 10662
+      "views": 10677
     }
   }
 }
