@@ -1,6 +1,6 @@
 {
-  "asOf": "2027-01-01T06:49:44+05:30",
-  "note": "YouTube’s public video list is fetched every 6 hours (public channel, 1 Jan, 6:49 am). This run found 132 videos and 10,653 views on them. Instagram’s 30-day dashboard was checked at 13 Dec, 10:19 pm. Facebook’s view totals were read at 13 Dec, 10:19 pm. YouTube Studio’s 28-day views, 48-hour views (727), watch time, and audience were read at 13 Dec, 10:19 pm. Watch time and the Instagram and Facebook 30-day views are not on a public page, so a signed-in token would be required to refresh those on the schedule. None is stored in this public site. A view is not the same thing on each app, and the same film can be listed more than once. Earnings are not shown.",
+  "asOf": "2027-01-01T12:54:31+05:30",
+  "note": "YouTube’s public video list is fetched every 6 hours (public channel, 1 Jan, 12:54 pm). This run found 133 videos and 10,662 views on them. Instagram’s 30-day dashboard was checked at 13 Dec, 10:19 pm. Facebook’s view totals were read at 13 Dec, 10:19 pm. YouTube Studio’s 28-day views, 48-hour views (727), watch time, and audience were read at 13 Dec, 10:19 pm. Watch time and the Instagram and Facebook 30-day views are not on a public page, so a signed-in token would be required to refresh those on the schedule. None is stored in this public site. A view is not the same thing on each app, and the same film can be listed more than once. Earnings are not shown.",
   "instagramNote": "Instagram’s top reels by views, last 30 days, read 13 Dec, 10:19 pm from the signed-in dashboard. The dashboard did not show titles: 195, 147, 145, 126, 117.",
   "totals": [
     {
@@ -10,8 +10,8 @@
     },
     {
       "label": "Views",
-      "value": "12,388",
-      "detail": "YouTube 10,653 on 132 public videos + Instagram 974 (30 days, 13 Dec, 10:19 pm) + Facebook 761 (30 days, 13 Dec, 10:19 pm)"
+      "value": "12,397",
+      "detail": "YouTube 10,662 on 133 public videos + Instagram 974 (30 days, 13 Dec, 10:19 pm) + Facebook 761 (30 days, 13 Dec, 10:19 pm)"
     },
     {
       "label": "Interactions",
@@ -20,8 +20,8 @@
     },
     {
       "label": "Listings",
-      "value": "173",
-      "detail": "YouTube 132 + Instagram 16 posts + Facebook publishing activity 25"
+      "value": "174",
+      "detail": "YouTube 133 + Instagram 16 posts + Facebook publishing activity 25"
     },
     {
       "label": "Watch time",
@@ -188,15 +188,15 @@
         },
         {
           "label": "Views on published videos",
-          "value": "10,653"
+          "value": "10,662"
         },
         {
           "label": "Videos listed",
-          "value": "132"
+          "value": "133"
         },
         {
           "label": "Shorts",
-          "value": "128"
+          "value": "129"
         },
         {
           "label": "Full videos",
@@ -752,6 +752,11 @@
       "views": 10
     },
     {
+      "title": "Can therapy actually treat psychopathy? What new research found 🧠 #shorts",
+      "kind": "Short",
+      "views": 9
+    },
+    {
       "title": "The night Ghatotkach forced Karna to use his last weapon 🌙 #shorts",
       "kind": "Short",
       "views": 9
@@ -762,7 +767,7 @@
       "views": 9
     },
     {
-      "title": "Can therapy actually treat psychopathy? What new research found 🧠 #shorts",
+      "title": "Leftover cold pasta actually changes its structure overnight 🍝🤯 #shorts",
       "kind": "Short",
       "views": 8
     },
@@ -797,17 +802,17 @@
       "views": 6
     },
     {
+      "title": "The world record for holding your breath underwater is 24 MINUTES 37 SECONDS 🌊🤯 #shorts",
+      "kind": "Short",
+      "views": 6
+    },
+    {
       "title": "Daily Gita: However deep the dark, light always returns ✨ #shorts",
       "kind": "Short",
       "views": 5
     },
     {
       "title": "Daily Gita: The soul cannot be destroyed 🙏 #shorts",
-      "kind": "Short",
-      "views": 5
-    },
-    {
-      "title": "Leftover cold pasta actually changes its structure overnight 🍝🤯 #shorts",
       "kind": "Short",
       "views": 5
     },
@@ -852,11 +857,6 @@
       "views": 3
     },
     {
-      "title": "The world record for holding your breath underwater is 24 MINUTES 37 SECONDS 🌊🤯 #shorts",
-      "kind": "Short",
-      "views": 3
-    },
-    {
       "title": "जब हनुमान ने सूरज को फल समझा | बाल हनुमान भाग 1",
       "kind": "Short",
       "views": 3
@@ -873,6 +873,11 @@
     },
     {
       "title": "The adorable reason dogs tilt their heads when you talk to them 🐶💛 #shorts",
+      "kind": "Short",
+      "views": 2
+    },
+    {
+      "title": "The weird scientific reason footballers spit so much during matches ⚽💧 #shorts",
       "kind": "Short",
       "views": 2
     },
@@ -1140,14 +1145,14 @@
       "subscribers": 1
     },
     "youtube": {
-      "updatedAt": "2027-01-01T06:49:44+05:30",
+      "updatedAt": "2027-01-01T12:54:31+05:30",
       "method": "public channel",
       "subscribers": 5,
       "subscribersShown": true,
-      "listed": 132,
-      "shorts": 128,
+      "listed": 133,
+      "shorts": 129,
       "fullVideos": 4,
-      "views": 10653
+      "views": 10662
     }
   }
 }
