@@ -1,6 +1,6 @@
 {
-  "asOf": "2027-01-02T00:27:20+05:30",
-  "note": "YouTube’s public video list is fetched every 6 hours (public channel, 2 Jan, 12:27 am). This run found 141 videos and 10,687 views on them. Instagram’s 30-day dashboard was checked at 13 Dec, 10:19 pm. Facebook’s view totals were read at 13 Dec, 10:19 pm. YouTube Studio’s 28-day views, 48-hour views (727), watch time, and audience were read at 13 Dec, 10:19 pm. Watch time and the Instagram and Facebook 30-day views are not on a public page, so a signed-in token would be required to refresh those on the schedule. None is stored in this public site. A view is not the same thing on each app, and the same film can be listed more than once. Earnings are not shown.",
+  "asOf": "2027-01-02T06:39:36+05:30",
+  "note": "YouTube’s public video list is fetched every 6 hours (public channel, 2 Jan, 6:39 am). This run found 139 videos and 10,693 views on them. Instagram’s 30-day dashboard was checked at 13 Dec, 10:19 pm. Facebook’s view totals were read at 13 Dec, 10:19 pm. YouTube Studio’s 28-day views, 48-hour views (727), watch time, and audience were read at 13 Dec, 10:19 pm. Watch time and the Instagram and Facebook 30-day views are not on a public page, so a signed-in token would be required to refresh those on the schedule. None is stored in this public site. A view is not the same thing on each app, and the same film can be listed more than once. Earnings are not shown.",
   "instagramNote": "Instagram’s top reels by views, last 30 days, read 13 Dec, 10:19 pm from the signed-in dashboard. The dashboard did not show titles: 195, 147, 145, 126, 117.",
   "totals": [
     {
@@ -10,8 +10,8 @@
     },
     {
       "label": "Views",
-      "value": "12,422",
-      "detail": "YouTube 10,687 on 141 public videos + Instagram 974 (30 days, 13 Dec, 10:19 pm) + Facebook 761 (30 days, 13 Dec, 10:19 pm)"
+      "value": "12,428",
+      "detail": "YouTube 10,693 on 139 public videos + Instagram 974 (30 days, 13 Dec, 10:19 pm) + Facebook 761 (30 days, 13 Dec, 10:19 pm)"
     },
     {
       "label": "Interactions",
@@ -20,8 +20,8 @@
     },
     {
       "label": "Listings",
-      "value": "182",
-      "detail": "YouTube 141 + Instagram 16 posts + Facebook publishing activity 25"
+      "value": "180",
+      "detail": "YouTube 139 + Instagram 16 posts + Facebook publishing activity 25"
     },
     {
       "label": "Watch time",
@@ -188,15 +188,15 @@
         },
         {
           "label": "Views on published videos",
-          "value": "10,687"
+          "value": "10,693"
         },
         {
           "label": "Videos listed",
-          "value": "141"
+          "value": "139"
         },
         {
           "label": "Shorts",
-          "value": "137"
+          "value": "135"
         },
         {
           "label": "Full videos",
@@ -339,12 +339,12 @@
     {
       "title": "Mango Shake vs Ganna Juice 🥭😎 Thanda Thanda Mango Shake | Bhuvan Bam #shorts",
       "kind": "Short",
-      "views": 696
+      "views": 697
     },
     {
       "title": "Every single day on Earth is slowly getting LONGER ⏳🌍 #shorts",
       "kind": "Short",
-      "views": 633
+      "views": 634
     },
     {
       "title": "Karna asked Krishna: Why was life so unfair to me? 🏹 #shorts",
@@ -464,7 +464,7 @@
     {
       "title": "गंगा के किनारे: जब कोई नहीं था, तब कृष्ण आए | Krishna Anime Short",
       "kind": "Short",
-      "views": 117
+      "views": 118
     },
     {
       "title": "Rangrez mere… rang de mohe apne hi rang mein 🎨🎵 #shorts",
@@ -722,6 +722,11 @@
       "views": 16
     },
     {
+      "title": "The world record for holding your breath underwater is 24 MINUTES 37 SECONDS 🌊🤯 #shorts",
+      "kind": "Short",
+      "views": 15
+    },
+    {
       "title": "Who wrote the Mahabharat? #shorts",
       "kind": "Short",
       "views": 14
@@ -733,11 +738,6 @@
     },
     {
       "title": "T. rex probably had feathers 🦖 #shorts",
-      "kind": "Short",
-      "views": 13
-    },
-    {
-      "title": "The world record for holding your breath underwater is 24 MINUTES 37 SECONDS 🌊🤯 #shorts",
       "kind": "Short",
       "views": 13
     },
@@ -767,14 +767,14 @@
       "views": 9
     },
     {
-      "title": "The night Ghatotkach forced Karna to use his last weapon 🌙 #shorts",
+      "title": "Leftover cold pasta actually changes its structure overnight 🍝🤯 #shorts",
       "kind": "Short",
       "views": 9
     },
     {
-      "title": "Leftover cold pasta actually changes its structure overnight 🍝🤯 #shorts",
+      "title": "The night Ghatotkach forced Karna to use his last weapon 🌙 #shorts",
       "kind": "Short",
-      "views": 8
+      "views": 9
     },
     {
       "title": "The Goose That Laid Golden Eggs 🪿✨ | Kids Story #shorts",
@@ -912,22 +912,12 @@
       "views": 2
     },
     {
-      "title": "A bolt of lightning is 5x HOTTER than the surface of the Sun ⚡☀️ #shorts",
-      "kind": "Short",
-      "views": 0
-    },
-    {
       "title": "Does a yo-yo actually work in zero gravity? 🪀🚀 #shorts",
       "kind": "Short",
       "views": 0
     },
     {
       "title": "Empty first. Then it bloomed. #shorts",
-      "kind": "Short",
-      "views": 0
-    },
-    {
-      "title": "Flamingos aren't born pink—they're born completely GREY 🦩 #shorts",
       "kind": "Short",
       "views": 0
     },
@@ -1185,14 +1175,14 @@
       "subscribers": 1
     },
     "youtube": {
-      "updatedAt": "2027-01-02T00:27:20+05:30",
+      "updatedAt": "2027-01-02T06:39:36+05:30",
       "method": "public channel",
       "subscribers": 5,
       "subscribersShown": true,
-      "listed": 141,
-      "shorts": 137,
+      "listed": 139,
+      "shorts": 135,
       "fullVideos": 4,
-      "views": 10687
+      "views": 10693
     }
   }
 }
